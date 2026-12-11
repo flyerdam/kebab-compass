@@ -3,7 +3,7 @@
  "attribution": "© OpenStreetMap contributors",
  "license": "ODbL 1.0 — https://opendatacommons.org/licenses/odbl/1-0/",
  "source": "https://www.openstreetmap.org/copyright",
- "generated": "2026-12-11T20:18:37.075Z",
+ "generated": "2026-12-11T20:45:27Z",
  "areas": [
   {
    "id": "a1",
@@ -13,9 +13,18 @@
    "radiusKm": 50,
    "generated": "2026-12-11T20:18:37.075Z",
    "osmBaseTimestamp": "2026-12-11T20:17:05Z"
+  },
+  {
+   "id": "a62b794",
+   "name": "Lodz",
+   "lat": 51.765585,
+   "lon": 19.456949,
+   "radiusKm": 18,
+   "generated": "2026-12-11T20:45:27Z",
+   "osmBaseTimestamp": "2026-12-11T20:37:36Z"
   }
  ],
- "count": 289,
+ "count": 386,
  "places": [
   {
    "id": "n10033951907",
@@ -46,6 +55,24 @@
    ]
   },
   {
+   "id": "n10186076726",
+   "name": "Przekebsik",
+   "lat": 51.789453,
+   "lon": 19.435303,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n10186076727",
+   "name": "Zahir Kebab",
+   "lat": 51.789429,
+   "lon": 19.435445,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n10253594444",
    "name": "Kebab u Pajdy",
    "lat": 50.137019,
@@ -54,6 +81,17 @@
    "hours": "Mo-Fr 11:00-21:00; Sa 12:00-22:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10286535500",
+   "name": "India Kebab",
+   "lat": 51.81615,
+   "lon": 19.421629,
+   "addr": "11 Listopada",
+   "hours": "Mo-Fr 11:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -98,12 +136,31 @@
    ]
   },
   {
+   "id": "n10719094205",
+   "name": "Kebab Stary Rynek",
+   "lat": 51.663003,
+   "lon": 19.363446,
+   "hours": "Mo-Fr 12:00-20:00; Sa 12:00-19:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n10770831945",
    "name": "Shawerma",
    "lat": 50.061088,
    "lon": 19.935106,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10792729125",
+   "name": "Badis",
+   "lat": 51.746284,
+   "lon": 19.399997,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -114,6 +171,17 @@
    "hours": "09:00-24:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10856178869",
+   "name": "Zahir Kebab",
+   "lat": 51.751999,
+   "lon": 19.452043,
+   "addr": "Radwańska 32, Łódź",
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -148,6 +216,26 @@
    ]
   },
   {
+   "id": "n10984464155",
+   "name": "Gorom Kebab",
+   "lat": 51.736438,
+   "lon": 19.488329,
+   "hours": "Mo-Sa 11:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n10995005072",
+   "name": "Arianos Döner Kebab",
+   "lat": 51.765116,
+   "lon": 19.49555,
+   "hours": "Mo-Sa 09:00-21:00; Su 10:00-19:00; PH off",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n11010993907",
    "name": "Mama's Kebab & Tacos",
    "lat": 50.060304,
@@ -165,6 +253,37 @@
    "hours": "Mo-Fr 12:00-20:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11053150751",
+   "name": "Smile Kebab",
+   "lat": 51.732992,
+   "lon": 19.472327,
+   "hours": "Mo-Th 10:30-23:00; Fr 10:30-00:00; Sa 11:00-00:00; Su 11:00-22:30",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n11080826646",
+   "name": "Nojoom Kebab",
+   "lat": 51.734983,
+   "lon": 19.453188,
+   "addr": "Cieszyńska 15, Łódź",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n11132489105",
+   "name": "Sułtan Kebab",
+   "lat": 51.822326,
+   "lon": 19.430918,
+   "addr": "Zgierska 229, Łódź",
+   "hours": "Mo-Su 11:30-22:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -210,6 +329,17 @@
    ]
   },
   {
+   "id": "n11412534455",
+   "name": "Zahir Kebab",
+   "lat": 51.775528,
+   "lon": 19.523517,
+   "addr": "Krokusowa 3, Łódź",
+   "hours": "Mo-Sa 11:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n11423001796",
    "name": "Layali",
    "lat": 50.070154,
@@ -248,12 +378,30 @@
    ]
   },
   {
+   "id": "n11530337743",
+   "name": "Kebab King",
+   "lat": 51.769089,
+   "lon": 19.456195,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n11544764961",
    "name": "Petarda u Aliego",
    "lat": 50.053397,
    "lon": 19.946831,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11554205798",
+   "name": "Zahir Kebab",
+   "lat": 51.769244,
+   "lon": 19.456127,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -301,12 +449,69 @@
    ]
   },
   {
+   "id": "n11691016047",
+   "name": "Zahir Kebab",
+   "lat": 51.759929,
+   "lon": 19.458603,
+   "hours": "Mo-Th 10:00-02:00; Fr-Sa 10:00-04:00; Su 10:00-24:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n11691016053",
+   "name": "Yemy Kebab",
+   "lat": 51.760915,
+   "lon": 19.458375,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n11691105268",
+   "name": "Kebab",
+   "lat": 51.76366,
+   "lon": 19.457362,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n11691200098",
+   "name": "Istanbul Kebab",
+   "lat": 51.764719,
+   "lon": 19.457107,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n11692087471",
+   "name": "Zahir Kebab",
+   "lat": 51.748297,
+   "lon": 19.40762,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n11745877747",
    "name": "Kebab",
    "lat": 50.060045,
    "lon": 19.539155,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11775251102",
+   "name": "PePe Kebab",
+   "lat": 51.752209,
+   "lon": 19.321334,
+   "addr": "Majora Henryka Sucharskiego 8F, Konstantynów Łódzki",
+   "hours": "Tu-Su 11:00-end_of_meat",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -339,6 +544,17 @@
    ]
   },
   {
+   "id": "n11883847432",
+   "name": "Kebab",
+   "lat": 51.649438,
+   "lon": 19.360738,
+   "addr": "Jutrzkowicka 44, Pabianice",
+   "hours": "Mo-Fr 12:00-21:00; Sa 12:00-18:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n11904641980",
    "name": "Keblab",
    "lat": 50.071107,
@@ -367,12 +583,58 @@
    ]
   },
   {
+   "id": "n12053621305",
+   "name": "Zahir Kebab",
+   "lat": 51.773151,
+   "lon": 19.455304,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n1205570944",
+   "name": "Doner Kebab",
+   "lat": 51.770721,
+   "lon": 19.456192,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n12057881421",
    "name": "Mersin",
    "lat": 50.062312,
    "lon": 19.941355,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12060706963",
+   "name": "Bafra Kebab",
+   "lat": 51.764251,
+   "lon": 19.440546,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n12060796946",
+   "name": "Wesoły czeburek",
+   "lat": 51.768193,
+   "lon": 19.446071,
+   "hours": "10:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n12061254872",
+   "name": "Kebab u Pajdy",
+   "lat": 51.760169,
+   "lon": 19.458568,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -445,12 +707,30 @@
    ]
   },
   {
+   "id": "n12188718064",
+   "name": "Zahir Kebab",
+   "lat": 51.656529,
+   "lon": 19.36632,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n12192933790",
    "name": "Etihas Kebab",
    "lat": 49.832535,
    "lon": 19.94438,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12205254937",
+   "name": "Fenix",
+   "lat": 51.744582,
+   "lon": 19.438647,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -529,6 +809,34 @@
    ]
   },
   {
+   "id": "n12406988064",
+   "name": "Royal Kebab",
+   "lat": 51.660647,
+   "lon": 19.491434,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n12416781293",
+   "name": "KEBAB BADIS",
+   "lat": 51.726572,
+   "lon": 19.636254,
+   "addr": "Rokicińska 132, Andrespol",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n12433058764",
+   "name": "Kebab",
+   "lat": 51.773072,
+   "lon": 19.458125,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n12455487355",
    "name": "Drwal Taste Food",
    "lat": 50.127167,
@@ -601,6 +909,15 @@
    ]
   },
   {
+   "id": "n12606493670",
+   "name": "Harbi Kebab",
+   "lat": 51.749722,
+   "lon": 19.4485,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n12636170011",
    "name": "Arhum",
    "lat": 50.135525,
@@ -659,6 +976,16 @@
    "lon": 19.993018,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12830211392",
+   "name": "Gorom Kebab",
+   "lat": 51.728197,
+   "lon": 19.455208,
+   "addr": "Zaolziańska 35b, Łódź",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -809,6 +1136,15 @@
    ]
   },
   {
+   "id": "n13176688070",
+   "name": "Kebab House",
+   "lat": 51.762767,
+   "lon": 19.413287,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n13196320906",
    "name": "Byczek Kebab",
    "lat": 50.009565,
@@ -826,6 +1162,43 @@
    "lon": 20.008282,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n1329125969",
+   "name": "Hello Kebab",
+   "lat": 51.798137,
+   "lon": 19.45575,
+   "hours": "Mo-Su 09:00-02:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n13323822554",
+   "name": "Hejdi",
+   "lat": 51.860556,
+   "lon": 19.393569,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n13323822555",
+   "name": "BM King",
+   "lat": 51.861373,
+   "lon": 19.3949,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n13345571490",
+   "name": "Badis Kebab",
+   "lat": 51.699521,
+   "lon": 19.439083,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -982,6 +1355,33 @@
    ]
   },
   {
+   "id": "n13720414084",
+   "name": "Roy's",
+   "lat": 51.786846,
+   "lon": 19.448868,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n13720449385",
+   "name": "Aladin",
+   "lat": 51.786315,
+   "lon": 19.44894,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n13753000538",
+   "name": "BM KinG KEBAB",
+   "lat": 51.758747,
+   "lon": 19.544568,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n13771572992",
    "name": "Before Craft",
    "lat": 50.125643,
@@ -990,6 +1390,44 @@
    "hours": "Mo-Su 12:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n13815588101",
+   "name": "Tab Kebab",
+   "lat": 51.765399,
+   "lon": 19.456296,
+   "addr": "Andrzeja Struga 2",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n13821062237",
+   "name": "BM King kebab",
+   "lat": 51.788338,
+   "lon": 19.428249,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n13840870702",
+   "name": "Tab Kebab",
+   "lat": 51.775983,
+   "lon": 19.447828,
+   "addr": "Legionów 32",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n13875677345",
+   "name": "Bafra Kebab",
+   "lat": 51.656779,
+   "lon": 19.370677,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1048,12 +1486,30 @@
    ]
   },
   {
+   "id": "n14053477556",
+   "name": "Sambal",
+   "lat": 51.732787,
+   "lon": 19.4925,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n14121311833",
    "name": "GO KEBAB",
    "lat": 50.467836,
    "lon": 19.656599,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n14135939083",
+   "name": "Kartagina Kebab",
+   "lat": 51.789894,
+   "lon": 19.320132,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1090,6 +1546,15 @@
    "lon": 20.073527,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n14349852901",
+   "name": "Little Beirut",
+   "lat": 51.765672,
+   "lon": 19.454586,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1137,6 +1602,16 @@
    ]
   },
   {
+   "id": "n1772918177",
+   "name": "Kebab",
+   "lat": 51.660551,
+   "lon": 19.326595,
+   "addr": "Pabianice",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n1776142036",
    "name": "Orient Express",
    "lat": 50.15547,
@@ -1159,6 +1634,16 @@
    ]
   },
   {
+   "id": "n1794796397",
+   "name": "Scarabeus",
+   "lat": 51.62374,
+   "lon": 19.514363,
+   "addr": "Aleja Jana Pawła II 113",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n1819649746",
    "name": "Piastów Kebab",
    "lat": 50.101601,
@@ -1168,12 +1653,42 @@
    ]
   },
   {
+   "id": "n1820217367",
+   "name": "Sphinx",
+   "lat": 51.780578,
+   "lon": 19.447186,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n1848851958",
+   "name": "Mc'Doners Kebab",
+   "lat": 51.663768,
+   "lon": 19.368323,
+   "addr": "Pabianice",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n1862001165",
    "name": "Ali Baba",
    "lat": 50.063425,
    "lon": 19.931724,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n1875635391",
+   "name": "Zahir Kebab",
+   "lat": 51.743994,
+   "lon": 19.569449,
+   "addr": "Piasta Kołodzieja 14A, Łódź",
+   "hours": "Mo-Fr 10:00-22:00; Sa,Su 10:00-00:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1215,6 +1730,15 @@
    "addr": "Krakowska 81, Andrychów",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n2389210526",
+   "name": "Kebab, Pierogi, Kurczak",
+   "lat": 51.792645,
+   "lon": 19.590929,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1272,6 +1796,16 @@
    "hours": "24/7",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n2607337484",
+   "name": "Kisan Kebab",
+   "lat": 51.73543,
+   "lon": 19.495249,
+   "addr": "Lucjana Rydla 15D, Łódź",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1374,6 +1908,28 @@
    ]
   },
   {
+   "id": "n3450975661",
+   "name": "Smile kebab",
+   "lat": 51.740852,
+   "lon": 19.568548,
+   "addr": "Zakładowa 64, Łódź",
+   "hours": "Mo-Th 11:00-23:00, Fr-Sa 11:00-00:00, Su 12:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n3746981054",
+   "name": "Tab Kebab",
+   "lat": 51.74395,
+   "lon": 19.494817,
+   "addr": "Tatrzańska 78, Łódź",
+   "hours": "We-Su 13:00-18:00; Mo,Tu Off",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n3751880978",
    "name": "Azteka Kebab",
    "lat": 50.000934,
@@ -1390,6 +1946,17 @@
    "addr": "Kraków",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n3793370985",
+   "name": "Kebab House",
+   "lat": 51.766033,
+   "lon": 19.456846,
+   "addr": "Piotrkowska 91, Łódź",
+   "hours": "Mo-Sa 12:00-21:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1441,6 +2008,87 @@
    ]
   },
   {
+   "id": "n4102395492",
+   "name": "Kebap Fenix Express",
+   "lat": 51.803439,
+   "lon": 19.426401,
+   "addr": "Aleja Włókniarzy 38, Łódź",
+   "hours": "Mo-Su 11:00-21:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n4262413156",
+   "name": "Zahir Kebab",
+   "lat": 51.77453,
+   "lon": 19.451979,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n4332019858",
+   "name": "Gorom Kebab",
+   "lat": 51.717866,
+   "lon": 19.48175,
+   "hours": "Mo-Sa 11:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n4420706661",
+   "name": "Phenix",
+   "lat": 51.757702,
+   "lon": 19.458633,
+   "addr": "Piotrkowska 175A/177, Łódź",
+   "hours": "Mo-Th,Su 11:00-21:00; Fr-Sa 11:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n4447658244",
+   "name": "Kebab",
+   "lat": 51.710798,
+   "lon": 19.490664,
+   "addr": "Łódź",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n4462799389",
+   "name": "U Kochanków",
+   "lat": 51.748793,
+   "lon": 19.321914,
+   "addr": "Jana Pawła II 11/13, Konstantynów Łódzki",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n4476228291",
+   "name": "Zahir Kebab",
+   "lat": 51.757415,
+   "lon": 19.537215,
+   "addr": "Księdza Zdzisława Wujaka 4, Łódź",
+   "hours": "Mo-Su 12:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n4497457889",
+   "name": "Sphinx",
+   "lat": 51.749617,
+   "lon": 19.439761,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n4511680075",
    "name": "Lion Kebab",
    "lat": 50.039875,
@@ -1460,6 +2108,17 @@
    ]
   },
   {
+   "id": "n475373797",
+   "name": "Sphinx",
+   "lat": 51.765841,
+   "lon": 19.456871,
+   "addr": "Piotrkowska 93, Łódź",
+   "hours": "Mo - Th 12:00 - 21:00, Fr - Sa 12:00 - 00:00, Su 12:00 - 21:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n4755491127",
    "name": "Kebab",
    "lat": 49.905389,
@@ -1469,12 +2128,32 @@
    ]
   },
   {
+   "id": "n4760299424",
+   "name": "Zahir Kebab",
+   "lat": 51.765449,
+   "lon": 19.455156,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n4769647870",
    "name": "Kebab",
    "lat": 49.833492,
    "lon": 19.938562,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n4798977523",
+   "name": "Zahir Kebab",
+   "lat": 51.787696,
+   "lon": 19.454651,
+   "addr": "Łagiewnicka, Łódź",
+   "hours": "Mo-Sa 10:00-24:00, Su 12:00-24:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1513,6 +2192,25 @@
    "lon": 19.937906,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n5046483021",
+   "name": "Samiul",
+   "lat": 51.664501,
+   "lon": 19.345392,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n5064637611",
+   "name": "Arianos",
+   "lat": 51.769722,
+   "lon": 19.456436,
+   "addr": "Piotrkowska 62, Łódź",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1577,6 +2275,25 @@
    ]
   },
   {
+   "id": "n5752715782",
+   "name": "Arianos",
+   "lat": 51.780189,
+   "lon": 19.450101,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n5764621577",
+   "name": "Cochise",
+   "lat": 51.759769,
+   "lon": 19.539743,
+   "hours": "Mo-Th 12:00-21:30; Fr,Sa 12:00-23:30; Su 12:00-21:30",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n5849692185",
    "name": "Sevi Kebab",
    "lat": 50.028562,
@@ -1592,6 +2309,17 @@
    "lon": 19.675285,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6126450799",
+   "name": "Zahir Kebab",
+   "lat": 51.744807,
+   "lon": 19.471771,
+   "addr": "Stanisława Przybyszewskiego 36, Łódź",
+   "hours": "Su-Th 10:00-23:30; Fr-Sa 10:00-00:30",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1616,6 +2344,15 @@
    ]
   },
   {
+   "id": "n6280810900",
+   "name": "Kebab All Sahara",
+   "lat": 51.724719,
+   "lon": 19.64023,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n6321742708",
    "name": "Istambuł",
    "lat": 49.996427,
@@ -1624,6 +2361,15 @@
    "hours": "Mo-Fr 10:00-21:30; Sa 13:00-21:30",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6398264762",
+   "name": "Kebab Salim",
+   "lat": 51.819207,
+   "lon": 19.431857,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1652,6 +2398,16 @@
    "lon": 19.944974,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6564869685",
+   "name": "Pasta Go!",
+   "lat": 51.769308,
+   "lon": 19.460717,
+   "hours": "Mo-Sa 10:00-22:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -1881,6 +2637,15 @@
    ]
   },
   {
+   "id": "n7945810342",
+   "name": "Safir Kebab",
+   "lat": 51.747726,
+   "lon": 19.492213,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n7983121821",
    "name": "Beirut Shawarma Kebab & Falafel",
    "lat": 50.064428,
@@ -1993,6 +2758,24 @@
    ]
   },
   {
+   "id": "n8777177143",
+   "name": "Garni Kebab",
+   "lat": 51.752578,
+   "lon": 19.418951,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n8779184884",
+   "name": "Zahir Kebab",
+   "lat": 51.793444,
+   "lon": 19.387703,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n8787180328",
    "name": "Sofram Döner & Kebab",
    "lat": 50.064147,
@@ -2044,6 +2827,24 @@
    ]
   },
   {
+   "id": "n9114433711",
+   "name": "Kebab Cziposzka",
+   "lat": 51.757164,
+   "lon": 19.432087,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n9125934245",
+   "name": "Kebab Badis",
+   "lat": 51.756745,
+   "lon": 19.53417,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n9200004349",
    "name": "Kebab Maas",
    "lat": 50.076917,
@@ -2084,6 +2885,15 @@
    ]
   },
   {
+   "id": "n9433162328",
+   "name": "Zahir Kebab",
+   "lat": 51.718859,
+   "lon": 19.48516,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "n9600759296",
    "name": "Fast Food Corner & Kebab",
    "lat": 50.01667,
@@ -2101,6 +2911,17 @@
    "lon": 19.602184,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n9643909596",
+   "name": "Zahir Kebab",
+   "lat": 51.768688,
+   "lon": 19.44599,
+   "addr": "Stefana Żeromskiego 43, Łódź",
+   "hours": "Mo-Sa 10:00-23:00; Su 11:00-23:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -2168,6 +2989,25 @@
    "lon": 19.943505,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n9947802333",
+   "name": "Do.Orso",
+   "lat": 51.799941,
+   "lon": 19.470914,
+   "hours": "Mo-Su 12:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "n9950801620",
+   "name": "Badis Kebab",
+   "lat": 51.663633,
+   "lon": 19.332988,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -2298,6 +3138,26 @@
    ]
   },
   {
+   "id": "w132573934",
+   "name": "Zahir Kebab",
+   "lat": 51.772717,
+   "lon": 19.481143,
+   "addr": "Prezydenta Gabriela Narutowicza 83",
+   "hours": "Mo-Sa 10:00-22:00; Su 11:00-22:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "w1327283524",
+   "name": "Kebab Badis",
+   "lat": 51.732592,
+   "lon": 19.504988,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "w1344552563",
    "name": "Kebab",
    "lat": 49.974454,
@@ -2353,6 +3213,16 @@
    "hours": "Su-Fr 11:00-01:00, Sa 11:00-24:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w1408268583",
+   "name": "Kebab House",
+   "lat": 51.647558,
+   "lon": 19.488379,
+   "hours": "Mo-Fr 10:00-21:00, Sa 09:00-21:00",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -2412,12 +3282,30 @@
    ]
   },
   {
+   "id": "w1534817573",
+   "name": "Kebab",
+   "lat": 51.803481,
+   "lon": 19.42191,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "w1546132135",
    "name": "U Szwagra",
    "lat": 50.056078,
    "lon": 19.928592,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w1554246136",
+   "name": "Kebab Sułtan",
+   "lat": 51.805336,
+   "lon": 19.32265,
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -2438,6 +3326,27 @@
    "hours": "Mo-Su 09:00-12:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w180392742",
+   "name": "Berlin Döner Kebap",
+   "lat": 51.780541,
+   "lon": 19.446314,
+   "addr": "Drewnowska 58, Łódź",
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-20:00",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "w196292570",
+   "name": "Berlin Döner Kebap",
+   "lat": 51.703643,
+   "lon": 19.415131,
+   "addr": "Łódź",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -2687,6 +3596,34 @@
    ]
   },
   {
+   "id": "w458407577",
+   "name": "Wrapiarnia",
+   "lat": 51.792935,
+   "lon": 19.465671,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "w469081843",
+   "name": "Kebab",
+   "lat": 51.816277,
+   "lon": 19.314683,
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
+   "id": "w470524889",
+   "name": "Kebab",
+   "lat": 51.817921,
+   "lon": 19.3028,
+   "addr": "11 Listopada 11, Aleksandrów Łódzki",
+   "areas": [
+    "a62b794"
+   ]
+  },
+  {
    "id": "w475556410",
    "name": "Diamond Kebab",
    "lat": 50.071544,
@@ -2759,6 +3696,16 @@
    "hours": "Mo off; Tu-Su 11:00-20:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w761049744",
+   "name": "Smile Kraft Doner",
+   "lat": 51.737187,
+   "lon": 19.489481,
+   "addr": "Generała Jarosława Dąbrowskiego 67, Łódź",
+   "areas": [
+    "a62b794"
    ]
   },
   {
@@ -2852,5 +3799,6 @@
     "a1"
    ]
   }
- ]
+ ],
+ "osmBaseTimestamp": "2026-12-11T20:37:36Z"
 }
