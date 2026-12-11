@@ -3,7 +3,7 @@
  "attribution": "© OpenStreetMap contributors",
  "license": "ODbL 1.0 — https://opendatacommons.org/licenses/odbl/1-0/",
  "source": "https://www.openstreetmap.org/copyright",
- "generated": "2026-12-11T20:45:27Z",
+ "generated": "2026-12-11T20:50:51Z",
  "areas": [
   {
    "id": "a1",
@@ -22,9 +22,18 @@
    "radiusKm": 18,
    "generated": "2026-12-11T20:45:27Z",
    "osmBaseTimestamp": "2026-12-11T20:37:36Z"
+  },
+  {
+   "id": "ab73634",
+   "name": "Tirana",
+   "lat": 41.338732,
+   "lon": 19.815716,
+   "radiusKm": 36,
+   "generated": "2026-12-11T20:50:51Z",
+   "osmBaseTimestamp": "2026-12-11T20:48:52Z"
   }
  ],
- "count": 386,
+ "count": 408,
  "places": [
   {
    "id": "n10033951907",
@@ -33,6 +42,15 @@
    "lon": 19.937638,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10101347128",
+   "name": "Lu & Fla",
+   "lat": 41.337846,
+   "lon": 19.825927,
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -205,6 +223,16 @@
    ]
   },
   {
+   "id": "n10965412807",
+   "name": "Sufllaqe",
+   "lat": 41.329307,
+   "lon": 19.825561,
+   "addr": "Tirana",
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "n10969397308",
    "name": "Polenez",
    "lat": 50.064033,
@@ -246,6 +274,16 @@
    ]
   },
   {
+   "id": "n11011301373",
+   "name": "Zgara 5 Maj",
+   "lat": 41.344843,
+   "lon": 19.825511,
+   "addr": "Rruga 5 Maji, Tirana",
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "n11012982780",
    "name": "Kebab Asia",
    "lat": 50.073658,
@@ -273,6 +311,15 @@
    "addr": "Cieszyńska 15, Łódź",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n11108318018",
+   "name": "Antioch Doner",
+   "lat": 41.331133,
+   "lon": 19.812411,
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -350,6 +397,15 @@
    ]
   },
   {
+   "id": "n11463134816",
+   "name": "Merakliu",
+   "lat": 41.325741,
+   "lon": 19.802735,
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "n11472803244",
    "name": "Pamukkale",
    "lat": 49.883396,
@@ -375,6 +431,15 @@
    "lon": 19.922116,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11495576821",
+   "name": "Chic's",
+   "lat": 41.326068,
+   "lon": 19.803906,
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -492,6 +557,17 @@
    "lon": 19.40762,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n11742830630",
+   "name": "Ajni",
+   "lat": 41.339516,
+   "lon": 19.828485,
+   "addr": "Rruga e Dibrës, Tirana",
+   "hours": "Mo-Su 09:30-23:30",
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -869,6 +945,15 @@
    ]
   },
   {
+   "id": "n12500392192",
+   "name": "1000 Buzëqeshje",
+   "lat": 41.321987,
+   "lon": 19.804868,
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "n12518004396",
    "name": "BIF Kebab",
    "lat": 50.126454,
@@ -979,6 +1064,15 @@
    ]
   },
   {
+   "id": "n12784185879",
+   "name": "Fast Food Vollga",
+   "lat": 41.313036,
+   "lon": 19.433798,
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "n12830211392",
    "name": "Gorom Kebab",
    "lat": 51.728197,
@@ -1056,6 +1150,15 @@
    "hours": "Mo-Sa 12:00-22:00; Su 11:00-21:50",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n13004788921",
+   "name": "Capitol",
+   "lat": 41.340342,
+   "lon": 19.829161,
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -1449,6 +1552,15 @@
    ]
   },
   {
+   "id": "n13972050940",
+   "name": "Turkish Doner 24",
+   "lat": 41.327072,
+   "lon": 19.808184,
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "n13980817210",
    "name": "Umay Kebab",
    "lat": 50.036252,
@@ -1528,6 +1640,15 @@
    "lon": 20.219124,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n14255861782",
+   "name": "Yami Street Food",
+   "lat": 41.271827,
+   "lon": 19.517469,
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -2019,6 +2140,17 @@
    ]
   },
   {
+   "id": "n4171179401",
+   "name": "Sufllaqe te Brryli",
+   "lat": 41.330701,
+   "lon": 19.834092,
+   "addr": "Bulevardi Zhan d'Ark",
+   "hours": "Mo-Su 08:00-22:00",
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "n4262413156",
    "name": "Zahir Kebab",
    "lat": 51.77453,
@@ -2105,6 +2237,25 @@
    "lon": 19.733847,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n4538197456",
+   "name": "Naldi",
+   "lat": 41.324041,
+   "lon": 19.806594,
+   "addr": "Rruga Myslym Shyri",
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
+   "id": "n4538201307",
+   "name": "Ali Babba",
+   "lat": 41.323559,
+   "lon": 19.805537,
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -2275,6 +2426,16 @@
    ]
   },
   {
+   "id": "n5562435721",
+   "name": "Zgara Familjare",
+   "lat": 41.334392,
+   "lon": 19.834958,
+   "addr": "Rruga Xhanfize Keko",
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "n5752715782",
    "name": "Arianos",
    "lat": 51.780189,
@@ -2439,6 +2600,44 @@
    "hours": "Mo-Sa 09:00-22:00; Su 10:00-20:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6844724288",
+   "name": "Turkish Doner",
+   "lat": 41.322065,
+   "lon": 19.489439,
+   "addr": "Rruga Martin Camaj",
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
+   "id": "n6851519701",
+   "name": "Rehat Kebab",
+   "lat": 41.314445,
+   "lon": 19.44722,
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
+   "id": "n6853942041",
+   "name": "Souflaki-Gyros",
+   "lat": 41.317028,
+   "lon": 19.451486,
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
+   "id": "n6861610525",
+   "name": "King Kebab",
+   "lat": 41.331038,
+   "lon": 19.77991,
+   "addr": "Tom Plezha",
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -2842,6 +3041,17 @@
    "lon": 19.53417,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n9170564917",
+   "name": "Pita Klasike",
+   "lat": 41.3461,
+   "lon": 19.856092,
+   "addr": "Rruga Muhamed Deliu",
+   "hours": "Mo-Sa 00:00-24:00",
+   "areas": [
+    "ab73634"
    ]
   },
   {
@@ -3350,6 +3560,15 @@
    ]
   },
   {
+   "id": "w196954420",
+   "name": "Henry",
+   "lat": 41.421209,
+   "lon": 19.711832,
+   "areas": [
+    "ab73634"
+   ]
+  },
+  {
    "id": "w208333070",
    "name": "Zbójnik",
    "lat": 50.152955,
@@ -3800,5 +4019,5 @@
    ]
   }
  ],
- "osmBaseTimestamp": "2026-12-11T20:37:36Z"
+ "osmBaseTimestamp": "2026-12-11T20:48:52Z"
 }
