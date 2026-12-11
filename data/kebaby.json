@@ -3,7 +3,7 @@
  "attribution": "© OpenStreetMap contributors",
  "license": "ODbL 1.0 — https://opendatacommons.org/licenses/odbl/1-0/",
  "source": "https://www.openstreetmap.org/copyright",
- "generated": "2026-12-11T20:50:51Z",
+ "generated": "2026-12-11T22:22:30Z",
  "areas": [
   {
    "id": "a1",
@@ -24,6 +24,15 @@
    "osmBaseTimestamp": "2026-12-11T20:37:36Z"
   },
   {
+   "id": "ac5cd1a",
+   "name": "Myślenice",
+   "lat": 49.834316,
+   "lon": 19.952528,
+   "radiusKm": 18,
+   "generated": "2026-12-11T22:22:30Z",
+   "osmBaseTimestamp": "2026-12-11T22:21:19Z"
+  },
+  {
    "id": "ab73634",
    "name": "Tirana",
    "lat": 41.338732,
@@ -33,7 +42,7 @@
    "osmBaseTimestamp": "2026-12-11T20:48:52Z"
   }
  ],
- "count": 408,
+ "count": 416,
  "places": [
   {
    "id": "n10033951907",
@@ -797,7 +806,8 @@
    "lat": 49.832535,
    "lon": 19.94438,
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -980,7 +990,8 @@
    "lon": 19.888512,
    "addr": "Myślenicka 60, Gaj",
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -1332,7 +1343,8 @@
    "addr": "1",
    "hours": "Mo-Su 12:00-21:00",
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -1712,6 +1724,78 @@
    ]
   },
   {
+   "id": "n14482335143",
+   "name": "Kebab u Pajdy",
+   "lat": 49.839029,
+   "lon": 19.962608,
+   "areas": [
+    "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n14482335144",
+   "name": "Alanya Kebab",
+   "lat": 49.835776,
+   "lon": 19.946899,
+   "areas": [
+    "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n14482335145",
+   "name": "Antalya Kebab House",
+   "lat": 49.836262,
+   "lon": 19.947563,
+   "areas": [
+    "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n14482335146",
+   "name": "Sonovi Kebab",
+   "lat": 49.83581,
+   "lon": 19.947027,
+   "areas": [
+    "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n14482335147",
+   "name": "Istambuł Kebab",
+   "lat": 49.834649,
+   "lon": 19.948962,
+   "areas": [
+    "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n14482335148",
+   "name": "Kebab Byczek",
+   "lat": 49.83513,
+   "lon": 19.951611,
+   "areas": [
+    "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n14482335149",
+   "name": "Kebab Lody U SĄSIADA",
+   "lat": 49.839771,
+   "lon": 19.977663,
+   "areas": [
+    "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n14482335150",
+   "name": "KEBAB&PIZZA ANTALYA",
+   "lat": 49.829979,
+   "lon": 20.02344,
+   "areas": [
+    "ac5cd1a"
+   ]
+  },
+  {
    "id": "n1657365486",
    "name": "Kebab Księżyc",
    "lat": 50.135043,
@@ -1869,7 +1953,8 @@
    "lon": 19.826096,
    "addr": "Zamkowa 13, Skawina",
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -1966,7 +2051,8 @@
    "lon": 19.943866,
    "addr": "Marszałka Józefa Piłsudskiego 21, Myślenice",
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -2293,7 +2379,8 @@
    "lat": 49.833492,
    "lon": 19.938562,
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -3373,7 +3460,8 @@
    "lat": 49.974454,
    "lon": 19.835111,
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -3718,7 +3806,8 @@
    "lon": 19.831007,
    "hours": "Mo-Sa 10:00-01:00; Su 12:00-01:00",
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -3770,7 +3859,8 @@
    "lon": 19.80066,
    "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00",
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -3867,7 +3957,8 @@
    "lat": 49.934595,
    "lon": 19.954746,
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -3997,7 +4088,8 @@
    "lat": 49.782217,
    "lon": 20.189941,
    "areas": [
-    "a1"
+    "a1",
+    "ac5cd1a"
    ]
   },
   {
@@ -4019,5 +4111,5 @@
    ]
   }
  ],
- "osmBaseTimestamp": "2026-12-11T20:48:52Z"
+ "osmBaseTimestamp": "2026-12-11T22:21:19Z"
 }
