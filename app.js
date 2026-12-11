@@ -32,9 +32,14 @@ async function loadData() {
   if (!res.ok) throw new Error("Brak danych");
   dataInfo = await res.json();
   places = dataInfo.places;
-  const d = dataInfo.osmBaseTimestamp || dataInfo.generated;
+  // format v2: lista obszarów; format v1: jeden środek (center + radiusKm)
+  if (!dataInfo.areas) dataInfo.areas = [{ ...dataInfo.center, radiusKm: dataInfo.radiusKm }];
+  const stamps = dataInfo.areas.map((a) => a.osmBaseTimestamp).filter(Boolean).sort();
+  const d = stamps.length ? stamps[0] : dataInfo.generated;   // najstarszy = ostrożnie
   if (d) $("stamp").textContent = "· stan z " + new Date(d).toLocaleDateString("pl-PL");
 }
+
+const covered = (p) => dataInfo.areas.some((a) => distance(p, a) <= a.radiusKm * 1000);
 
 function recompute() {
   if (!pos) return;
@@ -55,24 +60,62 @@ function render() {
   $("extra").textContent = [p.addr, p.hours && "godz.: " + p.hours].filter(Boolean).join(" · ");
   $("btn-map").href = `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}`;
   $("btn-next").textContent = `Następny najbliższy (${selected + 1}/${ranked.length})`;
-  const r = dataInfo.radiusKm;
-  const out = distance(pos, dataInfo.center) > r * 1000;
-  $("note").textContent = out
-    ? `Jesteś poza obszarem danych (${r} km od: ${dataInfo.center.name}) — wskazanie może być odległe.`
+  $("note").textContent = !covered(pos)
+    ? "Jesteś poza obszarami, dla których mamy dane — wskazanie może być odległe."
     : heading == null ? "Brak czujnika kierunku — strzałka pokazuje kierunek względem północy (góra = N)." : "";
   updateArrow();
 }
 
+// Kąt ciągły (bez skoku 359°→1°, który kręciłby strzałką dookoła).
+const cur = { arrow: 0, ring: 0 };
+function setAngle(key, el, angle) {
+  const diff = ((angle - cur[key] + 540) % 360) - 180;
+  cur[key] += diff;
+  el.style.transform = `rotate(${cur[key]}deg)`;
+}
+
+// Podziałka i litery na tarczy
+(function buildRing() {
+  const ns = "http://www.w3.org/2000/svg", ring = $("ring");
+  for (let a = 0; a < 360; a += 10) {
+    const major = a % 30 === 0, l = document.createElementNS(ns, "line");
+    l.setAttribute("class", "tick" + (major ? " major" : ""));
+    l.setAttribute("y1", -96); l.setAttribute("y2", major ? -86 : -91);
+    l.setAttribute("transform", `rotate(${a})`);
+    ring.appendChild(l);
+  }
+  [["N", 0], ["E", 90], ["S", 180], ["W", 270]].forEach(([s, a]) => {
+    const t = document.createElementNS(ns, "text"), r = (a * Math.PI) / 180;
+    t.textContent = s; if (s === "N") t.setAttribute("class", "north");
+    t.setAttribute("x", Math.sin(r) * 72); t.setAttribute("y", -Math.cos(r) * 72);
+    ring.appendChild(t);
+  });
+})();
+
+let wasLocked = false;
 function updateArrow() {
   const t = ranked[selected];
   if (!t || !pos) return;
   const target = bearing(pos, t.p);
-  // wygładzanie kąta po okręgu
-  const h = heading ?? 0;
-  let diff = ((h - shownHeading + 540) % 360) - 180;
-  shownHeading = (shownHeading + diff * 0.25 + 360) % 360;
-  const rot = target - (heading == null ? 0 : shownHeading);
-  $("arrow").style.transform = `rotate(${rot}deg)`;
+  // wygładzanie kierunku telefonu po okręgu
+  if (heading != null) {
+    const diff = ((heading - shownHeading + 540) % 360) - 180;
+    shownHeading = (shownHeading + diff * 0.25 + 360) % 360;
+  }
+  const h = heading == null ? 0 : shownHeading;
+  setAngle("ring", $("ring"), -h);                 // tarcza obraca się tak, że N wskazuje północ
+  const rot = target - h;
+  setAngle("arrow", $("arrow"), rot);
+
+  const dial = $("dial");
+  const off = Math.abs(((rot + 540) % 360) - 180);  // odchyłka od celu
+  const locked = heading != null && off < 12 && t.d >= 40;
+  dial.classList.toggle("locked", locked);
+  dial.classList.toggle("arrived", t.d < 40);
+  if (locked && !wasLocked && navigator.vibrate) navigator.vibrate(40);   // „jest cel!”
+  wasLocked = locked;
+  // im bliżej, tym szybciej pulsuje radar
+  dial.style.setProperty("--ping", Math.min(2.4, Math.max(0.7, 0.7 + t.d / 1500)).toFixed(2) + "s");
 }
 
 function onOrientation(e) {

@@ -1,4 +1,5 @@
-:root { color-scheme: dark; --bg:#1b1209; --fg:#f5e9d8; --accent:#ff7a1a; --muted:#b39b82; }
+:root { color-scheme: dark; --bg:#1b1209; --fg:#f5e9d8; --accent:#ff7a1a; --muted:#b39b82;
+  --c1:#ffd23f; --c2:#ff3d00; --glow:rgba(255,122,26,.75); --ping:2s; }
 * { box-sizing: border-box; }
 html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
@@ -12,11 +13,50 @@ button, #btn-map { font:inherit; font-weight:600; border:0; border-radius:14px; 
   background:var(--accent); color:#1b1209; cursor:pointer; text-decoration:none; display:inline-block; }
 button#btn-next, #btn-map { background:#33261a; color:var(--fg); }
 #btn-start { font-size:1.2rem; padding:18px 32px; }
-#dial { position:relative; width:min(78vw, 340px); aspect-ratio:1; margin:8px auto 16px; border-radius:50%;
-  border:3px solid #4a3623; background:radial-gradient(circle, #2a1d12 0%, #1b1209 70%); }
-#dial .n { position:absolute; top:6px; left:50%; transform:translateX(-50%); font-size:.8rem; color:var(--muted); }
-#arrow { position:absolute; inset:8%; width:84%; height:84%; transition:transform .15s linear; }
-#arrow path { fill:var(--accent); stroke:#1b1209; stroke-width:4; stroke-linejoin:round; }
+
+/* --- tarcza kompasu --- */
+#dial { position:relative; width:min(80vw, 340px); aspect-ratio:1; margin:8px auto 18px; border-radius:50%;
+  background:radial-gradient(circle at 50% 45%, #3a2616 0%, #231609 55%, #150d06 100%);
+  box-shadow: 0 0 0 3px #4a3623, 0 0 28px 2px rgba(255,122,26,.18), inset 0 0 30px rgba(0,0,0,.6);
+  transition: box-shadow .3s; }
+#ring { position:absolute; inset:0; width:100%; height:100%; transition:transform .15s linear; }
+#ring .tick { stroke:#6b5238; stroke-width:1.2; }
+#ring .tick.major { stroke:#b39b82; stroke-width:2; }
+#ring text { fill:#b39b82; font-size:13px; font-weight:700; text-anchor:middle; dominant-baseline:central; }
+#ring text.north { fill:#ff4d3a; font-size:16px; }
+#arrow { position:absolute; inset:9%; width:82%; height:82%; transition:transform .15s linear;
+  filter: drop-shadow(0 0 10px var(--glow)) drop-shadow(0 4px 6px rgba(0,0,0,.6)); }
+#arrow .s1 { stop-color:var(--c1); } #arrow .s2 { stop-color:var(--c2); }
+#arrow .body { stroke:#fff3; stroke-width:1.5; stroke-linejoin:round; }
+#arrow .shine { fill:rgba(255,255,255,.28); }
+#arrow .hub { fill:#1b1209; stroke:#fff6; stroke-width:2; }
+
+/* fale radaru wokół strzałki */
+.ping { position:absolute; inset:18%; border-radius:50%; border:2px solid var(--accent); opacity:0;
+  animation: ping var(--ping) ease-out infinite; pointer-events:none; }
+.ping.p2 { animation-delay: calc(var(--ping) / 2); }
+@keyframes ping { 0% { transform:scale(.35); opacity:.7; } 100% { transform:scale(1.05); opacity:0; } }
+
+/* strzałka dokładnie na cel */
+#dial.locked { --c1:#b6ff6a; --c2:#00c853; --glow:rgba(60,255,120,.9);
+  box-shadow: 0 0 0 3px #2e7d4a, 0 0 46px 6px rgba(60,255,120,.35), inset 0 0 30px rgba(0,0,0,.6); }
+#dial.locked .ping { border-color:#5dff8f; }
+#dial.locked #arrow { animation: lock .9s ease-in-out infinite; }
+@keyframes lock { 0%,100% { scale:1; } 50% { scale:1.06; } }
+
+/* na miejscu */
+#arrived { position:absolute; inset:0; display:none; align-items:center; justify-content:center;
+  font-size:min(38vw, 160px); animation: bounce 1s ease-in-out infinite; }
+#dial.arrived #arrived { display:flex; }
+#dial.arrived #arrow { display:none; }
+#dial.arrived { --glow:rgba(255,210,63,.9);
+  box-shadow: 0 0 0 3px #b8860b, 0 0 60px 10px rgba(255,210,63,.45), inset 0 0 30px rgba(0,0,0,.6); }
+@keyframes bounce { 0%,100% { transform:translateY(6%) rotate(-6deg); } 50% { transform:translateY(-6%) rotate(6deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ping, #dial.locked #arrow, #arrived { animation:none; } #arrow, #ring { transition:none; }
+}
+
 #dist { font-size:2.6rem; font-weight:700; }
 #name { font-size:1.2rem; margin-top:4px; }
 #extra { color:var(--muted); font-size:.9rem; margin-top:4px; min-height:1.2em; }

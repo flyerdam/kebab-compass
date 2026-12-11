@@ -1,0 +1,58 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate data/kebaby.json
+        run: |
+          node -e '
+            const d = JSON.parse(require("fs").readFileSync("data/kebaby.json", "utf8"));
+            const fail = (m) => { console.error("::error::" + m); process.exit(1); };
+            if (!Array.isArray(d.places) || d.places.length === 0) fail("brak places");
+            if (d.count !== d.places.length) fail("count != places.length");
+            if (!/OpenStreetMap/.test(d.attribution || "")) fail("brak atrybucji OSM");
+            const areas = d.areas || [];
+            const ids = new Set(areas.map((a) => a.id));
+            for (const p of d.places) {
+              if (typeof p.lat !== "number" || typeof p.lon !== "number" || !p.id) fail("zły rekord: " + JSON.stringify(p));
+              if (d.areas && !(p.areas || []).every((x) => ids.has(x)) ) fail("nieznany obszar w " + p.id);
+            }
+            console.log("OK:", d.places.length, "miejsc,", areas.length, "obszarów");
+          '
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble site (only what the app needs)
+        run: |
+          mkdir _site
+          cp index.html app.js style.css sw.js manifest.webmanifest icon.svg icon-180.png _site/
+          cp -r data _site/data
+          cp LICENSE DATA-LICENSE.md _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

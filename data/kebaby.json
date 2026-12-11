@@ -1,35 +1,49 @@
 {
+ "version": 2,
  "attribution": "© OpenStreetMap contributors",
  "license": "ODbL 1.0 — https://opendatacommons.org/licenses/odbl/1-0/",
  "source": "https://www.openstreetmap.org/copyright",
  "generated": "2026-12-11T20:18:37.075Z",
- "osmBaseTimestamp": "2026-12-11T20:17:05Z",
- "center": {
-  "lat": 50.0614,
-  "lon": 19.9366,
-  "name": "Kraków, Rynek Główny"
- },
- "radiusKm": 50,
+ "areas": [
+  {
+   "id": "a1",
+   "name": "Kraków, Rynek Główny",
+   "lat": 50.0614,
+   "lon": 19.9366,
+   "radiusKm": 50,
+   "generated": "2026-12-11T20:18:37.075Z",
+   "osmBaseTimestamp": "2026-12-11T20:17:05Z"
+  }
+ ],
  "count": 289,
  "places": [
   {
    "id": "n10033951907",
    "name": "Akropolis",
    "lat": 50.059732,
-   "lon": 19.937638
+   "lon": 19.937638,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10110253059",
    "name": "Jerusalem Kebab",
    "lat": 50.04925,
    "lon": 19.943246,
-   "hours": "Mo-Su 09:00-24:00"
+   "hours": "Mo-Su 09:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10159728585",
    "name": "Bafra Kebab",
    "lat": 50.014968,
-   "lon": 20.111596
+   "lon": 20.111596,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10253594444",
@@ -37,21 +51,30 @@
    "lat": 50.137019,
    "lon": 19.425167,
    "addr": "Szpitalna 45, Chrzanów",
-   "hours": "Mo-Fr 11:00-21:00; Sa 12:00-22:00"
+   "hours": "Mo-Fr 11:00-21:00; Sa 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10295835639",
    "name": "u Pajdy",
    "lat": 49.8597,
    "lon": 19.324172,
-   "hours": "Mo-Fr 11:00-21:30; Sa 11:00-22:00; PH,Su off"
+   "hours": "Mo-Fr 11:00-21:30; Sa 11:00-22:00; PH,Su off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10582014845",
    "name": "Zahir Kebab",
    "lat": 50.088558,
    "lon": 19.934322,
-   "hours": "Mo-Th 11:00-22:00, Fr,Sa 10:00-02:00, Su 12:00-24:00"
+   "hours": "Mo-Th 11:00-22:00, Fr,Sa 10:00-02:00, Su 12:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10677378505",
@@ -59,41 +82,59 @@
    "lat": 50.085521,
    "lon": 19.896959,
    "addr": "Stanisława Fiszera 1",
-   "hours": "Mo-Fr 11:00-21:00; Sa 12:00-21:00"
+   "hours": "Mo-Fr 11:00-21:00; Sa 12:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10677395805",
    "name": "Telo Kebab",
    "lat": 50.085995,
    "lon": 19.90894,
-   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00"
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10770831945",
    "name": "Shawerma",
    "lat": 50.061088,
-   "lon": 19.935106
+   "lon": 19.935106,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10844751002",
    "name": "Premium Kebab",
    "lat": 50.072814,
    "lon": 19.936216,
-   "hours": "09:00-24:00"
+   "hours": "09:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10880536316",
    "name": "Tazza Kebab",
    "lat": 50.077326,
    "lon": 19.88856,
-   "hours": "Su-Th 11:00-22:00, Fr,Sa 11:00-24:00"
+   "hours": "Su-Th 11:00-22:00, Fr,Sa 11:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10911721653",
    "name": "Kebab u Pajdy",
    "lat": 50.022385,
    "lon": 20.050479,
-   "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-23:00"
+   "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-23:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n10969397308",
@@ -101,21 +142,30 @@
    "lat": 50.064033,
    "lon": 19.927848,
    "addr": "Dolnych Młynów 5, Kraków",
-   "hours": "Mo-Su 10:00-22:00"
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11010993907",
    "name": "Mama's Kebab & Tacos",
    "lat": 50.060304,
    "lon": 19.966142,
-   "hours": "Mo-Su 10:00-02:00"
+   "hours": "Mo-Su 10:00-02:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11012982780",
    "name": "Kebab Asia",
    "lat": 50.073658,
    "lon": 19.936089,
-   "hours": "Mo-Fr 12:00-20:00"
+   "hours": "Mo-Fr 12:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11190560939",
@@ -123,7 +173,10 @@
    "lat": 50.06808,
    "lon": 19.910101,
    "addr": "Kawiory 35",
-   "hours": "Mo-Su 12:00-00:00"
+   "hours": "Mo-Su 12:00-00:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11208732474",
@@ -131,7 +184,10 @@
    "lat": 50.066355,
    "lon": 19.940163,
    "addr": "Basztowa 17",
-   "hours": "Mo-Th 10:00-01:00; Fr 10:00-03:00; Sa 11:00-03:00; Su 11:00-24:00"
+   "hours": "Mo-Th 10:00-01:00; Fr 10:00-03:00; Sa 11:00-03:00; Su 11:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11226791016",
@@ -139,45 +195,66 @@
    "lat": 50.033474,
    "lon": 20.217765,
    "addr": "Rynek 7",
-   "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 14:00-21:00"
+   "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 14:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11357011756",
    "name": "Soltan Kebab",
    "lat": 50.069723,
-   "lon": 19.943462
+   "lon": 19.943462,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11423001796",
    "name": "Layali",
    "lat": 50.070154,
    "lon": 20.042199,
-   "hours": "Tu-Sa 11:00-22:00; Su 12:00-22:00"
+   "hours": "Tu-Sa 11:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11472803244",
    "name": "Pamukkale",
    "lat": 49.883396,
    "lon": 19.490292,
-   "addr": "Adama Mickiewicza 7, Wadowice"
+   "addr": "Adama Mickiewicza 7, Wadowice",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11474477309",
    "name": "Adeliks & Kebab po gruzińsku",
    "lat": 50.070038,
-   "lon": 19.923257
+   "lon": 19.923257,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11474497393",
    "name": "Crystal",
    "lat": 50.072471,
-   "lon": 19.922116
+   "lon": 19.922116,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11544764961",
    "name": "Petarda u Aliego",
    "lat": 50.053397,
-   "lon": 19.946831
+   "lon": 19.946831,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11560010995",
@@ -185,7 +262,10 @@
    "lat": 49.996202,
    "lon": 19.510498,
    "addr": "Rynek 31, Spytkowice",
-   "hours": "Mo-Sa 10:00-21:00; Su 15:00-21:00"
+   "hours": "Mo-Sa 10:00-21:00; Su 15:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11606168269",
@@ -193,7 +273,10 @@
    "lat": 50.04496,
    "lon": 19.983268,
    "addr": "Płaszowska 69, Kraków",
-   "hours": "Mo-Su 11:00-21:00"
+   "hours": "Mo-Su 11:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11610979617",
@@ -201,7 +284,10 @@
    "lat": 50.038092,
    "lon": 19.254004,
    "addr": "Chemików 1A, Oświęcim",
-   "hours": "Mo-Su 10:00-00:00"
+   "hours": "Mo-Su 10:00-00:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11627939867",
@@ -209,19 +295,28 @@
    "lat": 50.050804,
    "lon": 19.944866,
    "addr": "Nowa 3",
-   "hours": "Mo-Su 13:00-21:00"
+   "hours": "Mo-Su 13:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11745877747",
    "name": "Kebab",
    "lat": 50.060045,
-   "lon": 19.539155
+   "lon": 19.539155,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11782322707",
    "name": "Kebab",
    "lat": 49.754605,
-   "lon": 20.262807
+   "lon": 20.262807,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11835522291",
@@ -229,50 +324,74 @@
    "lat": 50.042201,
    "lon": 20.220495,
    "addr": "Brzeska 28, Niepołomice",
-   "hours": "Mo-Fr 11:00-21:00; Sa 12:00-21:00"
+   "hours": "Mo-Fr 11:00-21:00; Sa 12:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11883436034",
    "name": "Kebab U Pajdy",
    "lat": 49.910252,
-   "lon": 20.207817
+   "lon": 20.207817,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11904641980",
    "name": "Keblab",
    "lat": 50.071107,
-   "lon": 20.03614
+   "lon": 20.03614,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11933718285",
    "name": "Berlin Döner Kebap",
    "lat": 50.054041,
-   "lon": 19.95427
+   "lon": 19.95427,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n11973733801",
    "name": "Kebab Hamis",
    "lat": 50.068382,
    "lon": 19.913539,
-   "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su off"
+   "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12057881421",
    "name": "Mersin",
    "lat": 50.062312,
-   "lon": 19.941355
+   "lon": 19.941355,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12072358502",
    "name": "GOL Kebab,Kazimierza Wielka",
    "lat": 50.269411,
-   "lon": 20.484159
+   "lon": 20.484159,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12072358581",
    "name": "Dede Kebab",
    "lat": 50.263695,
-   "lon": 20.492868
+   "lon": 20.492868,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12101877939",
@@ -280,27 +399,39 @@
    "lat": 50.049388,
    "lon": 19.943154,
    "addr": "Krakowska 32",
-   "hours": "Mo off; Tu-We,Su 14:00-22:00; Th 14:00-24:00; Fr-Sa 14:00-23:00"
+   "hours": "Mo off; Tu-We,Su 14:00-22:00; Th 14:00-24:00; Fr-Sa 14:00-23:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12108734226",
    "name": "Kebab 2 Malik (nieczynne)",
    "lat": 50.19709,
    "lon": 19.268416,
-   "hours": "Mo-Su,PH 11:00-22:30"
+   "hours": "Mo-Su,PH 11:00-22:30",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12113946903",
    "name": "Kebab Dawka Smaku",
    "lat": 50.26503,
-   "lon": 19.460596
+   "lon": 19.460596,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12147762150",
    "name": "Farma Food",
    "lat": 50.201708,
    "lon": 19.882053,
-   "addr": "Krakowska 126, Cianowice"
+   "addr": "Krakowska 126, Cianowice",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12183212801",
@@ -308,64 +439,94 @@
    "lat": 50.272605,
    "lon": 19.560714,
    "addr": "Parkowa 1a",
-   "hours": "Su-Th 13:00-22:00; Fr-Sa 13:00-23:00"
+   "hours": "Su-Th 13:00-22:00; Fr-Sa 13:00-23:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12192933790",
    "name": "Etihas Kebab",
    "lat": 49.832535,
-   "lon": 19.94438
+   "lon": 19.94438,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12232157917",
    "name": "Byczek",
    "lat": 50.081423,
-   "lon": 20.001824
+   "lon": 20.001824,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12255043050",
    "name": "Huzur Kebab",
    "lat": 50.014693,
    "lon": 20.000059,
-   "hours": "Mo,Sa 12:00-22:00; Tu-Fr 11:00-22:00; Su 12:00-20:00"
+   "hours": "Mo,Sa 12:00-22:00; Tu-Fr 11:00-22:00; Su 12:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12285386997",
    "name": "Kebab na Bronxie",
    "lat": 50.098426,
    "lon": 19.889747,
-   "hours": "Mo-Sa 11:00-21:00; Su 12:00-21:00"
+   "hours": "Mo-Sa 11:00-21:00; Su 12:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12298879776",
    "name": "Moza Kebab",
    "lat": 50.080057,
-   "lon": 19.919108
+   "lon": 19.919108,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12334123709",
    "name": "Crispy Kebabs",
    "lat": 49.852879,
    "lon": 19.341883,
-   "hours": "Mo 10:00-00:00; Tu-Su 09:00-17:00; PH off"
+   "hours": "Mo 10:00-00:00; Tu-Su 09:00-17:00; PH off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12337450587",
    "name": "Piri-Piri",
    "lat": 50.056954,
-   "lon": 19.961108
+   "lon": 19.961108,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12382251788",
    "name": "Kebab",
    "lat": 50.379236,
-   "lon": 19.758069
+   "lon": 19.758069,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12402622127",
    "name": "Kebab Kraftowy",
    "lat": 50.062185,
-   "lon": 19.939431
+   "lon": 19.939431,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12455487355",
@@ -373,7 +534,10 @@
    "lat": 50.127167,
    "lon": 19.405368,
    "addr": "Szarych Szeregów 8, Chrzanów",
-   "hours": "Off"
+   "hours": "Off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12466115367",
@@ -381,42 +545,60 @@
    "lat": 50.35585,
    "lon": 20.029341,
    "addr": "Jagiellońska 2, Miechów",
-   "hours": "Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 11:00-24:00"
+   "hours": "Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 11:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12495850281",
    "name": "Ali Baba",
    "lat": 50.084226,
    "lon": 20.030021,
-   "hours": "Mo-Su 09:00-22:30; PH closed"
+   "hours": "Mo-Su 09:00-22:30; PH closed",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12518004396",
    "name": "BIF Kebab",
    "lat": 50.126454,
    "lon": 19.806363,
-   "hours": "Mo-Su 11:00-22:00"
+   "hours": "Mo-Su 11:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12572830727",
    "name": "Showarma Royal",
    "lat": 50.014673,
    "lon": 20.019626,
-   "hours": "Mo-Su 12:00-19:00; Tu off"
+   "hours": "Mo-Su 12:00-19:00; Tu off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12594066602",
    "name": "Tomas Food",
    "lat": 49.959775,
    "lon": 19.888512,
-   "addr": "Myślenicka 60, Gaj"
+   "addr": "Myślenicka 60, Gaj",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12597670805",
    "name": "Kebab Kingdom",
    "lat": 50.106564,
    "lon": 19.333637,
-   "addr": "Rouvroy 5A, Libiąż"
+   "addr": "Rouvroy 5A, Libiąż",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12636170011",
@@ -424,20 +606,29 @@
    "lat": 50.135525,
    "lon": 19.639316,
    "addr": "Długa 8A, Krzeszowice",
-   "hours": "Mo-Su 10:00-22:00"
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12652727164",
    "name": "Lisan",
    "lat": 50.076595,
-   "lon": 19.903059
+   "lon": 19.903059,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12705131701",
    "name": "Kebab u Drwala",
    "lat": 50.212112,
    "lon": 19.746415,
-   "addr": "Centralna"
+   "addr": "Centralna",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12748889616",
@@ -445,7 +636,10 @@
    "lat": 49.886111,
    "lon": 19.491463,
    "addr": "Plac Obrońców Westerplatte 1, Wadowice",
-   "hours": "Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 11:00-24:00"
+   "hours": "Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 11:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12760571238",
@@ -453,20 +647,29 @@
    "lat": 49.884082,
    "lon": 19.492546,
    "addr": "Wąska 1, Wadowice",
-   "hours": "Mo-Sa 10:00-21:00"
+   "hours": "Mo-Sa 10:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12779747492",
    "name": "Kebab u Pajdy",
    "lat": 50.041055,
-   "lon": 19.993018
+   "lon": 19.993018,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12833598346",
    "name": "Z jakim sosem",
    "lat": 50.042521,
    "lon": 19.791509,
-   "hours": "Mo-Sa 11:00-21:00; Su 12:00-21:00"
+   "hours": "Mo-Sa 11:00-21:00; Su 12:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12873130976",
@@ -474,7 +677,10 @@
    "lat": 50.130602,
    "lon": 19.408938,
    "addr": "Pogorska 17K, Chrzanów",
-   "hours": "Mo 13:00-21:00; Tu-Sa 12:00-21:00; Su 13:00-20:00"
+   "hours": "Mo 13:00-21:00; Tu-Sa 12:00-21:00; Su 13:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12879710861",
@@ -482,52 +688,76 @@
    "lat": 50.078518,
    "lon": 20.024882,
    "addr": "Bieńczycka 168, Kraków",
-   "hours": "Mo-Fr 11:00-20:00"
+   "hours": "Mo-Fr 11:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12897761358",
    "name": "Viral",
    "lat": 50.067535,
-   "lon": 19.928088
+   "lon": 19.928088,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12900263337",
    "name": "Moon Star Kebab",
    "lat": 50.06806,
-   "lon": 19.909727
+   "lon": 19.909727,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12922771201",
    "name": "Pizza & kebab",
    "lat": 50.132434,
    "lon": 20.376643,
-   "hours": "Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00; Su 14:00-21:00"
+   "hours": "Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00; Su 14:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n12923163565",
    "name": "kebab 360",
    "lat": 49.991307,
    "lon": 20.040609,
-   "hours": "Mo-Sa 12:00-22:00; Su 11:00-21:50"
+   "hours": "Mo-Sa 12:00-22:00; Su 11:00-21:50",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13015720302",
    "name": "Ali Baba",
    "lat": 50.062537,
    "lon": 19.935165,
-   "addr": "Jagiellońska 6"
+   "addr": "Jagiellońska 6",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13021543516",
    "name": "Kebab King",
    "lat": 50.06276,
-   "lon": 19.934615
+   "lon": 19.934615,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13021543517",
    "name": "Faraon",
    "lat": 50.062868,
-   "lon": 19.934341
+   "lon": 19.934341,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13035491114",
@@ -535,7 +765,10 @@
    "lat": 49.879369,
    "lon": 19.503155,
    "addr": "Lwowska 59, Wadowice",
-   "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-23:00; Su 13:00-22:00"
+   "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-23:00; Su 13:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13049029851",
@@ -543,25 +776,37 @@
    "lat": 49.882005,
    "lon": 19.49596,
    "addr": "Lwowska 22, Wadowice",
-   "hours": "Mo-Th 10:00-00:00; Fr 10:00-01:00; Sa 10:00-00:00; Su 11:00-00:00"
+   "hours": "Mo-Th 10:00-00:00; Fr 10:00-01:00; Sa 10:00-00:00; Su 11:00-00:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13050678173",
    "name": "Doon Kebab",
    "lat": 50.058,
-   "lon": 19.93122
+   "lon": 19.93122,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13160076052",
    "name": "Kebab Sahib Style",
    "lat": 49.984062,
-   "lon": 20.064568
+   "lon": 20.064568,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13160076077",
    "name": "Nogor Kebab",
    "lat": 49.984314,
-   "lon": 20.062286
+   "lon": 20.062286,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13196320906",
@@ -569,13 +814,19 @@
    "lat": 50.009565,
    "lon": 19.953736,
    "addr": "Marii i Bolesława Wysłouchów 25a, Kraków",
-   "hours": "Mo-Fr 10:00-22:00; Sa-Su 12:00-22:00"
+   "hours": "Mo-Fr 10:00-22:00; Sa-Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13247123613",
    "name": "Byczek",
    "lat": 50.094345,
-   "lon": 20.008282
+   "lon": 20.008282,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13355528276",
@@ -583,13 +834,19 @@
    "lat": 50.083275,
    "lon": 19.847618,
    "addr": "Balicka 268, Kraków",
-   "hours": "24/7"
+   "hours": "24/7",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13359625001",
    "name": "Łoś Kebab",
    "lat": 50.082936,
-   "lon": 19.90811
+   "lon": 19.90811,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13364109366",
@@ -597,90 +854,132 @@
    "lat": 49.973492,
    "lon": 20.040805,
    "addr": "1",
-   "hours": "Mo-Su 12:00-21:00"
+   "hours": "Mo-Su 12:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13370217712",
    "name": "Kebab u Pajdy",
    "lat": 50.088246,
-   "lon": 19.893516
+   "lon": 19.893516,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13384182493",
    "name": "Zahir",
    "lat": 50.078882,
-   "lon": 20.01074
+   "lon": 20.01074,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13392682713",
    "name": "King Bar",
    "lat": 50.018169,
-   "lon": 19.985519
+   "lon": 19.985519,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13426507792",
    "name": "Kebab Byczek",
    "lat": 50.028175,
    "lon": 19.910276,
-   "hours": "Mo-Fr 10:00-22:00; Sa,Su 12:00-22:00"
+   "hours": "Mo-Fr 10:00-22:00; Sa,Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13426507794",
    "name": "Smak Kebab",
    "lat": 50.028071,
    "lon": 19.91003,
-   "hours": "10:00-23:00"
+   "hours": "10:00-23:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13428823301",
    "name": "Grill & Go Kebab",
    "lat": 50.037809,
    "lon": 19.93955,
-   "addr": "Marii Konopnickiej 92D"
+   "addr": "Marii Konopnickiej 92D",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13443069281",
    "name": "Super Star",
    "lat": 50.07902,
    "lon": 20.02863,
-   "hours": "Mo-Th 09:30-02:00, Fr,Sa 09:30-03:00, Su 10:00-02:00"
+   "hours": "Mo-Th 09:30-02:00, Fr,Sa 09:30-03:00, Su 10:00-02:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13464380135",
    "name": "Znowu Kebab",
    "lat": 50.09915,
-   "lon": 19.911774
+   "lon": 19.911774,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13529803323",
    "name": "Keblab",
    "lat": 50.04279,
-   "lon": 19.944865
+   "lon": 19.944865,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13592194265",
    "name": "Kebab Kingdom",
    "lat": 49.982356,
-   "lon": 20.067612
+   "lon": 20.067612,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13681790900",
    "name": "Kebab",
    "lat": 50.040242,
    "lon": 19.990941,
-   "addr": "Lipska 22, Kraków"
+   "addr": "Lipska 22, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13682351673",
    "name": "Nazar  Keyif Kebab",
    "lat": 50.355984,
-   "lon": 20.025265
+   "lon": 20.025265,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n1370063846",
    "name": "Dian Kebab House",
    "lat": 50.074915,
-   "lon": 20.034069
+   "lon": 20.034069,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13771572992",
@@ -688,74 +987,110 @@
    "lat": 50.125643,
    "lon": 19.407311,
    "addr": "Szarych Szeregów, Chrzanów",
-   "hours": "Mo-Su 12:00-21:00"
+   "hours": "Mo-Su 12:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13902403113",
    "name": "Przystanek kebab",
    "lat": 50.076819,
-   "lon": 20.039017
+   "lon": 20.039017,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13952033438",
    "name": "Kebab Barbados",
    "lat": 49.739146,
-   "lon": 19.577873
+   "lon": 19.577873,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13980817210",
    "name": "Umay Kebab",
    "lat": 50.036252,
-   "lon": 19.939427
+   "lon": 19.939427,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n13981513307",
    "name": "Olo Rollo",
    "lat": 50.035356,
-   "lon": 19.935291
+   "lon": 19.935291,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14026325726",
    "name": "Kebab",
    "lat": 49.673598,
-   "lon": 20.078708
+   "lon": 20.078708,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14046181982",
    "name": "Weźże kebsa",
    "lat": 50.080284,
    "lon": 20.029693,
-   "hours": "Tu-Su 14:00-22:00"
+   "hours": "Tu-Su 14:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14121311833",
    "name": "GO KEBAB",
    "lat": 50.467836,
-   "lon": 19.656599
+   "lon": 19.656599,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14160133710",
    "name": "Nun Kebab Turecki",
    "lat": 50.095877,
-   "lon": 19.997168
+   "lon": 19.997168,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14253414437",
    "name": "Shukran Kebab",
    "lat": 50.036945,
-   "lon": 20.219124
+   "lon": 20.219124,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14290982871",
    "name": "Orbit kebab",
    "lat": 50.082335,
-   "lon": 19.35232
+   "lon": 19.35232,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14305675676",
    "name": "Nogor Kebab",
    "lat": 49.986396,
-   "lon": 20.073527
+   "lon": 20.073527,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14406788858",
@@ -763,7 +1098,10 @@
    "lat": 50.133342,
    "lon": 19.637141,
    "addr": "3 Maja 2, Krzeszowice",
-   "hours": "Mo-Sa 12:00-21:00; Su 14:00-21:00"
+   "hours": "Mo-Sa 12:00-21:00; Su 14:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14453495301",
@@ -771,7 +1109,10 @@
    "lat": 49.909302,
    "lon": 20.198281,
    "addr": "Krakowska 8",
-   "hours": "Mo-Sa 10:00-23:00; Su 12:00-23:00"
+   "hours": "Mo-Sa 10:00-23:00; Su 12:00-23:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n14453657903",
@@ -779,7 +1120,10 @@
    "lat": 49.911533,
    "lon": 20.210883,
    "addr": "Rondo Księdza Karola Wojtyły",
-   "hours": "Tu-Fr 11:00-21:00; Sa 12:00-21:00; Su 14:00-21:00"
+   "hours": "Tu-Fr 11:00-21:00; Sa 12:00-21:00; Su 14:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n1657365486",
@@ -787,7 +1131,10 @@
    "lat": 50.135043,
    "lon": 19.637097,
    "addr": "Krakowska 26, Krzeszowice",
-   "hours": "Mo-Su 10:00-22:00"
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n1776142036",
@@ -795,7 +1142,10 @@
    "lat": 50.15547,
    "lon": 19.455115,
    "addr": "Tadeusza Kościuszki 57a, Trzebinia",
-   "hours": "Mo-Sa 10:00-22:30; Su 12:00-22:30"
+   "hours": "Mo-Sa 10:00-22:30; Su 12:00-22:30",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n1781858248",
@@ -803,19 +1153,28 @@
    "lat": 50.142323,
    "lon": 19.403275,
    "addr": "Dobczycka 13, Chrzanów",
-   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00; PH 12:00-22:00"
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00; PH 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n1819649746",
    "name": "Piastów Kebab",
    "lat": 50.101601,
-   "lon": 20.013502
+   "lon": 20.013502,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n1862001165",
    "name": "Ali Baba",
    "lat": 50.063425,
-   "lon": 19.931724
+   "lon": 19.931724,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n1919685631",
@@ -823,7 +1182,10 @@
    "lat": 50.067234,
    "lon": 19.959785,
    "addr": "Aleja Pułkownika Władysława Beliny-Prażmowskiego 1, Kraków",
-   "hours": "Mo-Sa 11:00-21:00"
+   "hours": "Mo-Sa 11:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n1973283399",
@@ -831,106 +1193,154 @@
    "lat": 50.012028,
    "lon": 19.926821,
    "addr": "Zakopiańska 117F, Kraków",
-   "hours": "Mo-Fr 10:00-18:00"
+   "hours": "Mo-Fr 10:00-18:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2121252242",
    "name": "Tandoor",
    "lat": 50.050611,
-   "lon": 19.951453
+   "lon": 19.951453,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2271173079",
    "name": "Doner King",
    "lat": 49.854802,
    "lon": 19.338756,
-   "addr": "Krakowska 81, Andrychów"
+   "addr": "Krakowska 81, Andrychów",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2441942449",
    "name": "Kebab Istambuł",
    "lat": 49.97408,
    "lon": 19.826096,
-   "addr": "Zamkowa 13, Skawina"
+   "addr": "Zamkowa 13, Skawina",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2509801029",
    "name": "Kebab \"u Artura\"",
    "lat": 50.244719,
-   "lon": 20.083917
+   "lon": 20.083917,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2530441995",
    "name": "Kebab",
    "lat": 49.866227,
-   "lon": 19.675492
+   "lon": 19.675492,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2530441996",
    "name": "Kebab",
    "lat": 49.86546,
-   "lon": 19.675534
+   "lon": 19.675534,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2551330963",
    "name": "Ali Baba Kebab",
    "lat": 50.067393,
    "lon": 19.914549,
-   "addr": "Miechowska 2"
+   "addr": "Miechowska 2",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2559906776",
    "name": "U Szwagra",
    "lat": 50.06718,
    "lon": 19.949987,
-   "hours": "24/7"
+   "hours": "24/7",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2610678189",
    "name": "Orient Kebab",
    "lat": 50.106737,
    "lon": 19.329508,
-   "addr": "Józefa Piłsudskiego 1, Libiąż"
+   "addr": "Józefa Piłsudskiego 1, Libiąż",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2628685553",
    "name": "Arabia",
    "lat": 50.06654,
    "lon": 19.939626,
-   "addr": "Rynek Kleparski 5, Kraków"
+   "addr": "Rynek Kleparski 5, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2672562438",
    "name": "Lisan Kebab",
    "lat": 50.081265,
    "lon": 19.883822,
-   "hours": "Mo-Fr 10:00-20:00; Sa 09:00-12:00"
+   "hours": "Mo-Fr 10:00-20:00; Sa 09:00-12:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n2823508441",
    "name": "Turcja Kebab",
    "lat": 49.827838,
    "lon": 19.943866,
-   "addr": "Marszałka Józefa Piłsudskiego 21, Myślenice"
+   "addr": "Marszałka Józefa Piłsudskiego 21, Myślenice",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3034221481",
    "name": "Kebab",
    "lat": 50.095174,
-   "lon": 19.961043
+   "lon": 19.961043,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3169261237",
    "name": "Arif Kebab & Restaurant",
    "lat": 50.140412,
    "lon": 19.401737,
-   "addr": "Aleja Henryka 33, Chrzanów"
+   "addr": "Aleja Henryka 33, Chrzanów",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3255339936",
    "name": "Bari Kebab",
    "lat": 49.954751,
-   "lon": 19.490234
+   "lon": 19.490234,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3258844579",
@@ -938,13 +1348,19 @@
    "lat": 49.989674,
    "lon": 20.51207,
    "addr": "Kościelna 7, Rzezawa",
-   "hours": "Tu-Fr 09:00-20:00; Sa 12:00-21:00; Su 13:00-20:00"
+   "hours": "Tu-Fr 09:00-20:00; Sa 12:00-21:00; Su 13:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3375409652",
    "name": "Ciro",
    "lat": 50.064123,
-   "lon": 19.942078
+   "lon": 19.942078,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3424986714",
@@ -952,38 +1368,56 @@
    "lat": 50.147368,
    "lon": 19.410161,
    "addr": "Mieszka I 9c, Chrzanów",
-   "hours": "Mo-Fr 10:00-22:00"
+   "hours": "Mo-Fr 10:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3751880978",
    "name": "Azteka Kebab",
    "lat": 50.000934,
-   "lon": 19.406465
+   "lon": 19.406465,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3767524768",
    "name": "Original",
    "lat": 50.095896,
    "lon": 20.013094,
-   "addr": "Kraków"
+   "addr": "Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3801892326",
    "name": "Ugur Döner",
    "lat": 50.060305,
-   "lon": 19.934655
+   "lon": 19.934655,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3870453040",
    "name": "Kebab",
    "lat": 50.056383,
-   "lon": 19.928997
+   "lon": 19.928997,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3988638725",
    "name": "Kebab Ahmed",
    "lat": 49.739846,
-   "lon": 19.580898
+   "lon": 19.580898,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n3991096369",
@@ -991,39 +1425,57 @@
    "lat": 50.03345,
    "lon": 20.217506,
    "addr": "Rynek 6, Niepołomice",
-   "hours": "Su-We 09:00-24:00, Th-Sa 09:00-01:00"
+   "hours": "Su-We 09:00-24:00, Th-Sa 09:00-01:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n4042686231",
    "name": "Kebab",
    "lat": 49.975952,
    "lon": 19.824478,
-   "addr": "Władysława Sikorskiego, Skawina"
+   "addr": "Władysława Sikorskiego, Skawina",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n4511680075",
    "name": "Lion Kebab",
    "lat": 50.039875,
    "lon": 19.925596,
-   "addr": "Kapelanka 15, Kraków"
+   "addr": "Kapelanka 15, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n4534906771",
    "name": "Kebab",
    "lat": 49.958888,
-   "lon": 19.733847
+   "lon": 19.733847,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n4755491127",
    "name": "Kebab",
    "lat": 49.905389,
-   "lon": 19.643333
+   "lon": 19.643333,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n4769647870",
    "name": "Kebab",
    "lat": 49.833492,
-   "lon": 19.938562
+   "lon": 19.938562,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n4884185911",
@@ -1031,25 +1483,37 @@
    "lat": 50.079523,
    "lon": 19.895725,
    "addr": "Bronowicka",
-   "hours": "24/7"
+   "hours": "24/7",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n490986345",
    "name": "Kebab Królewski",
    "lat": 50.063539,
-   "lon": 19.940227
+   "lon": 19.940227,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n490986411",
    "name": "Butcher grill",
    "lat": 50.062598,
-   "lon": 19.939499
+   "lon": 19.939499,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n4991239051",
    "name": "Faraon",
    "lat": 50.057918,
-   "lon": 19.937906
+   "lon": 19.937906,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n5074188290",
@@ -1057,13 +1521,19 @@
    "lat": 49.995987,
    "lon": 20.057165,
    "addr": "Dębowa 6, Wieliczka",
-   "hours": "Mo-Su 12:00-22:00"
+   "hours": "Mo-Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n5111037120",
    "name": "U Wiśni",
    "lat": 50.046021,
-   "lon": 19.966088
+   "lon": 19.966088,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n5254344121",
@@ -1071,13 +1541,19 @@
    "lat": 50.043976,
    "lon": 19.946433,
    "addr": "Legionów Józefa Piłsudskiego 2",
-   "hours": "Mo-Su 10:00-22:00"
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n5350028934",
    "name": "Nogor Kebab",
    "lat": 50.016639,
-   "lon": 20.007943
+   "lon": 20.007943,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n5373660363",
@@ -1085,26 +1561,38 @@
    "lat": 50.015894,
    "lon": 20.024476,
    "addr": "Barbary 3, Kraków",
-   "hours": "Tu-Su 13:00-21:00"
+   "hours": "Tu-Su 13:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n5403273947",
    "name": "Gastro Kebab",
    "lat": 49.854581,
    "lon": 19.340989,
-   "addr": "Rynek 1, Andrychów"
+   "addr": "Rynek 1, Andrychów",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n5849692185",
    "name": "Sevi Kebab",
    "lat": 50.028562,
-   "lon": 19.95301
+   "lon": 19.95301,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n5997304681",
    "name": "Kebab & Burger",
    "lat": 50.037151,
-   "lon": 19.675285
+   "lon": 19.675285,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6218924885",
@@ -1112,14 +1600,20 @@
    "lat": 50.142092,
    "lon": 19.405926,
    "addr": "Rynek 10, Chrzanów",
-   "hours": "Mo-Th 10:00-23:00; Fr,Sa 10:00-24:00; Su off"
+   "hours": "Mo-Th 10:00-23:00; Fr,Sa 10:00-24:00; Su off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6231218228",
    "name": "Ancymon kebab",
    "lat": 50.015738,
    "lon": 19.951839,
-   "hours": "Mo-Th 13:00-23:00; Fr,Sa 13:00-24:00"
+   "hours": "Mo-Th 13:00-23:00; Fr,Sa 13:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6321742708",
@@ -1127,32 +1621,47 @@
    "lat": 49.996427,
    "lon": 19.431832,
    "addr": "Juliusza Słowackiego 2, Zator",
-   "hours": "Mo-Fr 10:00-21:30; Sa 13:00-21:30"
+   "hours": "Mo-Fr 10:00-21:30; Sa 13:00-21:30",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6439133687",
    "name": "Kebab u Mogla",
    "lat": 50.08898,
    "lon": 20.027469,
-   "hours": "Mo-Fr 09:30-21:00; Sa 11:00-19:00"
+   "hours": "Mo-Fr 09:30-21:00; Sa 11:00-19:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6439168585",
    "name": "Kebab u Żaby",
    "lat": 50.08999,
-   "lon": 20.023546
+   "lon": 20.023546,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6502548132",
    "name": "Fast Kebab",
    "lat": 50.064581,
-   "lon": 19.944974
+   "lon": 19.944974,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6589454559",
    "name": "Street Food Mania",
    "lat": 50.139297,
-   "lon": 19.450139
+   "lon": 19.450139,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6635825072",
@@ -1160,7 +1669,10 @@
    "lat": 49.86202,
    "lon": 19.351072,
    "addr": "Włókniarzy 31, Andrychów",
-   "hours": "Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00; Su 11:00-00:00"
+   "hours": "Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00; Su 11:00-00:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6651410241",
@@ -1168,54 +1680,78 @@
    "lat": 49.855499,
    "lon": 19.345718,
    "addr": "Krakowska 80, Andrychów",
-   "hours": "Mo-Sa 09:00-22:00; Su 10:00-20:00"
+   "hours": "Mo-Sa 09:00-22:00; Su 10:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6875778385",
    "name": "Kebab u Pajdy",
    "lat": 50.023754,
    "lon": 19.910609,
-   "hours": "Mo-Sa 12:00-22:00; Su 14:00-21:00"
+   "hours": "Mo-Sa 12:00-22:00; Su 14:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6924143447",
    "name": "Dian Kebab & Falafel",
    "lat": 50.066924,
-   "lon": 19.928807
+   "lon": 19.928807,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n6955580272",
    "name": "Ali Baba",
    "lat": 50.065112,
    "lon": 19.931057,
-   "hours": "Mo-Su 10:00-05:00"
+   "hours": "Mo-Su 10:00-05:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7018162829",
    "name": "Habibi",
    "lat": 50.010559,
    "lon": 19.929124,
-   "hours": "Mo-Sa 10:00-16:00"
+   "hours": "Mo-Sa 10:00-16:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7070330772",
    "name": "Taxi King Kebab",
    "lat": 49.864899,
-   "lon": 20.291949
+   "lon": 20.291949,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7072642640",
    "name": "Ajrun",
    "lat": 49.673942,
    "lon": 20.080168,
-   "hours": "Mo-Sa 10:00-24:00; Su 11:00-24:00"
+   "hours": "Mo-Sa 10:00-24:00; Su 11:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7086813233",
    "name": "British Kebab",
    "lat": 50.038371,
    "lon": 19.941678,
-   "addr": "Kalwaryjska 73, Kraków"
+   "addr": "Kalwaryjska 73, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7110978872",
@@ -1223,45 +1759,66 @@
    "lat": 50.048291,
    "lon": 19.94401,
    "addr": "Plac Wolnica 13, Kraków",
-   "hours": "Mo-Th 09:45-22:00; Fr 09:45-23:00; Sa 11:45-23:00; Su 11:45-22:00"
+   "hours": "Mo-Th 09:45-22:00; Fr 09:45-23:00; Sa 11:45-23:00; Su 11:45-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7114170558",
    "name": "Kebab u Rodaka",
    "lat": 49.964579,
-   "lon": 20.602156
+   "lon": 20.602156,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7149356210",
    "name": "Kebab Cezar",
    "lat": 50.069285,
-   "lon": 19.925859
+   "lon": 19.925859,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7247857054",
    "name": "Ali Baba",
    "lat": 50.070314,
-   "lon": 19.943511
+   "lon": 19.943511,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7389482549",
    "name": "Golden Kebab",
    "lat": 50.336781,
    "lon": 19.562521,
-   "addr": "Zawierciańska 4, Klucze"
+   "addr": "Zawierciańska 4, Klucze",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7389484172",
    "name": "Kebab Sahara",
    "lat": 50.278358,
-   "lon": 19.559405
+   "lon": 19.559405,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7389489924",
    "name": "Kebab",
    "lat": 50.278835,
    "lon": 19.56248,
-   "addr": "Tadeusza Kościuszki 5B, Olkusz"
+   "addr": "Tadeusza Kościuszki 5B, Olkusz",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7473757128",
@@ -1269,27 +1826,39 @@
    "lat": 50.042216,
    "lon": 19.797594,
    "addr": "442",
-   "hours": "Mo-Fr 10:00-22:00, Sa 12:00-22:00, Su 14:00-21:00"
+   "hours": "Mo-Fr 10:00-22:00, Sa 12:00-22:00, Su 14:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7477070612",
    "name": "Sto Jeden Kebab",
    "lat": 50.068557,
    "lon": 20.012471,
-   "addr": "Centralna 40B, Kraków"
+   "addr": "Centralna 40B, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7581499662",
    "name": "Hozat Kebab",
    "lat": 50.191015,
-   "lon": 20.299471
+   "lon": 20.299471,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7629172412",
    "name": "Bafra",
    "lat": 50.142155,
    "lon": 19.412534,
-   "addr": "Szpitalna 45, Chrzanów"
+   "addr": "Szpitalna 45, Chrzanów",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7739381666",
@@ -1297,20 +1866,29 @@
    "lat": 49.976504,
    "lon": 19.55802,
    "addr": "Zatorska 34, Półwieś",
-   "hours": "Mo-Th 11:00-21:00; Fr-Su 11:00-22:00"
+   "hours": "Mo-Th 11:00-21:00; Fr-Su 11:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7816229870",
    "name": "Park Chicken",
    "lat": 49.868045,
-   "lon": 19.410893
+   "lon": 19.410893,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n7983121821",
    "name": "Beirut Shawarma Kebab & Falafel",
    "lat": 50.064428,
    "lon": 19.941169,
-   "addr": "Floriańska 51, Kraków"
+   "addr": "Floriańska 51, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8021700328",
@@ -1318,7 +1896,10 @@
    "lat": 50.092907,
    "lon": 19.963622,
    "addr": "Jakuba Majora 11A, Kraków",
-   "hours": "Mo-Fr 10:00-22:00"
+   "hours": "Mo-Fr 10:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8047078488",
@@ -1326,7 +1907,10 @@
    "lat": 49.985067,
    "lon": 20.071521,
    "addr": "Adama Asnyka 6a, Wieliczka",
-   "hours": "Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 12:00-22:00"
+   "hours": "Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8072437459",
@@ -1334,21 +1918,30 @@
    "lat": 49.984841,
    "lon": 20.058349,
    "addr": "Adama Mickiewicza 6, Wieliczka",
-   "hours": "Mo-Sa 10:00-21:00; Su 12:00-21:00"
+   "hours": "Mo-Sa 10:00-21:00; Su 12:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8193767484",
    "name": "Burger vs Kebab",
    "lat": 50.154947,
    "lon": 19.453492,
-   "hours": "Mo-Sa 10:00-22:00; Su 13:00-22:00"
+   "hours": "Mo-Sa 10:00-22:00; Su 13:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8261383501",
    "name": "SHEEBA DONER KEBAB",
    "lat": 50.100607,
    "lon": 19.256925,
-   "addr": "Aleja Parkowa 9, Chełmek"
+   "addr": "Aleja Parkowa 9, Chełmek",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8269844261",
@@ -1356,40 +1949,58 @@
    "lat": 50.040204,
    "lon": 19.990947,
    "addr": "Lipska, Kraków",
-   "hours": "Mo 10:00-22:00; Th-Su 10:00-22:00"
+   "hours": "Mo 10:00-22:00; Th-Su 10:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8386948637",
    "name": "Kebab Dobra Szama",
    "lat": 50.078317,
    "lon": 19.880903,
-   "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-21:00"
+   "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8519068697",
    "name": "Raj Kebab",
    "lat": 50.065467,
-   "lon": 19.926768
+   "lon": 19.926768,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8538019321",
    "name": "Kebab",
    "lat": 50.295052,
-   "lon": 19.477359
+   "lon": 19.477359,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8568147404",
    "name": "Kebab Bar",
    "lat": 50.190976,
    "lon": 20.297257,
-   "addr": "3 Maja 32, Proszowice"
+   "addr": "3 Maja 32, Proszowice",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8787180328",
    "name": "Sofram Döner & Kebab",
    "lat": 50.064147,
    "lon": 19.937789,
-   "hours": "Mo-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 11:00-24:00"
+   "hours": "Mo-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 11:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8787231554",
@@ -1397,40 +2008,58 @@
    "lat": 50.068255,
    "lon": 19.938319,
    "addr": "Długa 28/1, Kraków",
-   "hours": "Mo-Su 11:00-22:30"
+   "hours": "Mo-Su 11:00-22:30",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n8939441038",
    "name": "Kebab Raffi",
    "lat": 49.985118,
    "lon": 20.061566,
-   "addr": "Księdza Zygmunta Goliana 3A, Wieliczka"
+   "addr": "Księdza Zygmunta Goliana 3A, Wieliczka",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9025156723",
    "name": "Mohy Twój Kebab",
    "lat": 50.084418,
    "lon": 19.928489,
-   "hours": "Mo-Fr 11:00-20:00; Su 12:00-20:00"
+   "hours": "Mo-Fr 11:00-20:00; Su 12:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9049540534",
    "name": "Kebaber",
    "lat": 50.050394,
    "lon": 19.942726,
-   "hours": "Mo-Su 09:00-24:00"
+   "hours": "Mo-Su 09:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9200004349",
    "name": "Kebab Maas",
    "lat": 50.076917,
-   "lon": 19.927215
+   "lon": 19.927215,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9337820008",
    "name": "Surti Kebab",
    "lat": 50.068,
-   "lon": 19.927991
+   "lon": 19.927991,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9346936554",
@@ -1438,7 +2067,10 @@
    "lat": 50.052855,
    "lon": 19.917089,
    "addr": "Tadeusza Kościuszki 75/LU5, Kraków",
-   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00"
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9431181972",
@@ -1446,7 +2078,10 @@
    "lat": 49.97813,
    "lon": 20.279965,
    "addr": "Krakowska 511, Targowisko",
-   "hours": "Mo-Sa 11:00-20:00"
+   "hours": "Mo-Sa 11:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9600759296",
@@ -1454,13 +2089,19 @@
    "lat": 50.01667,
    "lon": 19.886053,
    "addr": "Karola Bunscha 8, Kraków",
-   "hours": "Mo-Su 10:00-22:00"
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9609115073",
    "name": "Kebab Hej",
    "lat": 49.67569,
-   "lon": 19.602184
+   "lon": 19.602184,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9660586009",
@@ -1468,31 +2109,46 @@
    "lat": 49.994004,
    "lon": 20.054314,
    "addr": "Reformacka 26, Wieliczka",
-   "hours": "Mo-Su 11:00-21:00"
+   "hours": "Mo-Su 11:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9709595655",
    "name": "Ocean Sushi",
    "lat": 50.023877,
-   "lon": 19.910412
+   "lon": 19.910412,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9711800180",
    "name": "Gyros Humi",
    "lat": 50.036622,
-   "lon": 19.924671
+   "lon": 19.924671,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9770385617",
    "name": "Jamra",
    "lat": 50.050194,
-   "lon": 19.961514
+   "lon": 19.961514,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9785153041",
    "name": "Diamond Kebab",
    "lat": 50.065566,
-   "lon": 19.913264
+   "lon": 19.913264,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9899790570",
@@ -1500,26 +2156,38 @@
    "lat": 50.010758,
    "lon": 19.955677,
    "addr": "Wincentego Witosa 33A, Kraków",
-   "hours": "Mo-Su 09:00-23:00"
+   "hours": "Mo-Su 09:00-23:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n994364526",
    "name": "Kraft Kebab",
    "lat": 50.069888,
-   "lon": 19.943505
+   "lon": 19.943505,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "n9993199117",
    "name": "Kebab u Rudego",
    "lat": 50.049942,
-   "lon": 19.926758
+   "lon": 19.926758,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1026174460",
    "name": "Kebab u Pajdy",
    "lat": 50.080663,
    "lon": 20.026516,
-   "hours": "Mo-Sa 12:00-22:00; Su 14:00-21:00"
+   "hours": "Mo-Sa 12:00-22:00; Su 14:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1089809254",
@@ -1527,7 +2195,10 @@
    "lat": 50.077202,
    "lon": 20.017263,
    "addr": "Mieczysława Medweckiego 2, Kraków",
-   "hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00"
+   "hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1158138122",
@@ -1535,27 +2206,39 @@
    "lat": 49.988757,
    "lon": 19.675477,
    "addr": "Usługowa 2, Czernichów",
-   "hours": "Mo-Sa 11:00-21:00; Su off"
+   "hours": "Mo-Sa 11:00-21:00; Su off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1223153591",
    "name": "Kebab u Pajdy",
    "lat": 49.997828,
-   "lon": 19.427187
+   "lon": 19.427187,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1236449539",
    "name": "House of Kebab",
    "lat": 50.073369,
    "lon": 19.912931,
-   "hours": "Mo-Su 11:00-22:00"
+   "hours": "Mo-Su 11:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1236449544",
    "name": "Ali Baba",
    "lat": 50.073708,
    "lon": 19.911439,
-   "hours": "09:00-02:00"
+   "hours": "09:00-02:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1239165196",
@@ -1563,51 +2246,75 @@
    "lat": 50.199423,
    "lon": 20.301077,
    "addr": "203",
-   "hours": "Mo-Fr 10:00-21:00,Sa 12:00-21:00; Su 14:00-21:00"
+   "hours": "Mo-Fr 10:00-21:00,Sa 12:00-21:00; Su 14:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1241443462",
    "name": "Stacja nr 6 Kebab",
    "lat": 50.022172,
-   "lon": 20.051176
+   "lon": 20.051176,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1243566359",
    "name": "Kebaber",
    "lat": 50.051631,
    "lon": 19.950308,
-   "hours": "Su-Th 09:00-24:00, Fr,Sa 09:00-02:00"
+   "hours": "Su-Th 09:00-24:00, Fr,Sa 09:00-02:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1244173798",
    "name": "Moza kebab",
    "lat": 50.050989,
-   "lon": 19.942546
+   "lon": 19.942546,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1244220038",
    "name": "Kebab",
    "lat": 50.033378,
-   "lon": 20.08805
+   "lon": 20.08805,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1254211960",
    "name": "Pycha Kebs",
    "lat": 50.001207,
-   "lon": 19.900657
+   "lon": 19.900657,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1344552563",
    "name": "Kebab",
    "lat": 49.974454,
-   "lon": 19.835111
+   "lon": 19.835111,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1367181510",
    "name": "Kebab King Bar",
    "lat": 50.010742,
    "lon": 20.008719,
-   "addr": "Erazma Jerzmanowskiego 44D, Kraków"
+   "addr": "Erazma Jerzmanowskiego 44D, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1372141482",
@@ -1615,26 +2322,38 @@
    "lat": 50.103888,
    "lon": 19.328058,
    "addr": "Melchiora Wańkowicza 1B, Libiąż",
-   "hours": "Mo-Tu off,We-Su 12:00-21:00"
+   "hours": "Mo-Tu off,We-Su 12:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1377735204",
    "name": "Burger Kebab",
    "lat": 49.968374,
-   "lon": 20.133785
+   "lon": 20.133785,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1389268784",
    "name": "Kebab",
    "lat": 50.060814,
-   "lon": 20.006569
+   "lon": 20.006569,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1393641131",
    "name": "Freedom Kebab",
    "lat": 50.069877,
    "lon": 19.906101,
-   "hours": "Su-Fr 11:00-01:00, Sa 11:00-24:00"
+   "hours": "Su-Fr 11:00-01:00, Sa 11:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1453993452",
@@ -1642,49 +2361,73 @@
    "lat": 50.084605,
    "lon": 20.000669,
    "addr": "Bronisława Włodarczyka 11, Kraków",
-   "hours": "Mo-Su 12:00-24:00"
+   "hours": "Mo-Su 12:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1460241435",
    "name": "Good Kebab",
    "lat": 50.08849,
-   "lon": 20.01417
+   "lon": 20.01417,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1483387021",
    "name": "Berlin Doner Kebap",
    "lat": 50.014764,
-   "lon": 19.932659
+   "lon": 19.932659,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w148627746",
    "name": "Mustafa",
    "lat": 50.032842,
-   "lon": 19.96958
+   "lon": 19.96958,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w151913840",
    "name": "Ali Baba",
    "lat": 50.051539,
-   "lon": 19.94515
+   "lon": 19.94515,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w151913841",
    "name": "Kebab Pasja",
    "lat": 50.051479,
-   "lon": 19.944914
+   "lon": 19.944914,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1546132135",
    "name": "U Szwagra",
    "lat": 50.056078,
-   "lon": 19.928592
+   "lon": 19.928592,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w1580140223",
    "name": "kebab kingdom",
    "lat": 50.106519,
-   "lon": 19.333655
+   "lon": 19.333655,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w166562677",
@@ -1692,21 +2435,30 @@
    "lat": 50.031214,
    "lon": 19.921374,
    "addr": "Stefana Grota-Roweckiego 7, Kraków",
-   "hours": "Mo-Su 09:00-12:00"
+   "hours": "Mo-Su 09:00-12:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w208333070",
    "name": "Zbójnik",
    "lat": 50.152955,
    "lon": 19.339531,
-   "addr": "Krakowska, Jaworzno"
+   "addr": "Krakowska, Jaworzno",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w225996717",
    "name": "Holender",
    "lat": 50.038924,
    "lon": 19.768517,
-   "hours": "Mo-Sa 10:00-22:00; Su 15:00-22:00"
+   "hours": "Mo-Sa 10:00-22:00; Su 15:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w226359273",
@@ -1714,7 +2466,10 @@
    "lat": 50.090403,
    "lon": 19.943952,
    "addr": "Józefa Mackiewicza 1",
-   "hours": "Mo-Fr 10:00-24:00; Sa-Su 11:00-24:00"
+   "hours": "Mo-Fr 10:00-24:00; Sa-Su 11:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w233356182",
@@ -1722,7 +2477,10 @@
    "lat": 50.076897,
    "lon": 19.927599,
    "addr": "Oboźna 1, Kraków",
-   "hours": "Mo-Fr 12:00-22:00; Sa,Su 14:00-22:00"
+   "hours": "Mo-Fr 12:00-22:00; Sa,Su 14:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w241273065",
@@ -1730,27 +2488,39 @@
    "lat": 49.976661,
    "lon": 20.431376,
    "addr": "Księcia Józefa Poniatowskiego 30, Bochnia",
-   "hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 12:00-22:00"
+   "hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w241297199",
    "name": "Zohaib Kebab",
    "lat": 49.968294,
    "lon": 20.610429,
-   "addr": "Bartosza Głowackiego 37, Brzesko"
+   "addr": "Bartosza Głowackiego 37, Brzesko",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w253114969",
    "name": "Kebab",
    "lat": 50.000452,
-   "lon": 20.2723
+   "lon": 20.2723,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w257889325",
    "name": "Zohaib Kebab",
    "lat": 50.096323,
    "lon": 19.972935,
-   "addr": "Strzelców 21E, Kraków"
+   "addr": "Strzelców 21E, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w280134553",
@@ -1758,26 +2528,38 @@
    "lat": 50.132933,
    "lon": 19.639487,
    "addr": "Tadeusza Kościuszki 53B, Krzeszowice",
-   "hours": "Mo-Th 11:00-22:00; Fr-Sa 15:00-22:00; Su 12:00-22:00"
+   "hours": "Mo-Th 11:00-22:00; Fr-Sa 15:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w294578002",
    "name": "House Of Kebab",
    "lat": 50.052227,
-   "lon": 19.943085
+   "lon": 19.943085,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w299636989",
    "name": "Nogor Kebab",
    "lat": 50.063092,
-   "lon": 19.927483
+   "lon": 19.927483,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w299746799",
    "name": "Merhaba Döner Kebap",
    "lat": 50.060046,
    "lon": 19.925112,
-   "hours": "Mo-Th 10:00-24:00, Fr,Sa 10:00-03:00, Su 12:00-24:00"
+   "hours": "Mo-Th 10:00-24:00, Fr,Sa 10:00-03:00, Su 12:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w321426271",
@@ -1785,7 +2567,10 @@
    "lat": 50.043917,
    "lon": 19.637718,
    "addr": "Aleksandry Polańskiej 61, Rybna",
-   "hours": "Mo-Sa 11:00-21:00; Su off"
+   "hours": "Mo-Sa 11:00-21:00; Su off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w324816949",
@@ -1793,21 +2578,30 @@
    "lat": 49.858917,
    "lon": 19.350347,
    "addr": "Włókniarzy 8A, Andrychów",
-   "hours": "Mo-Th 09:00-00:00; Fr-Sa 09:00-02:00; Su 10:00-02:00; PH off"
+   "hours": "Mo-Th 09:00-00:00; Fr-Sa 09:00-02:00; Su 10:00-02:00; PH off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w337013927",
    "name": "NaaN Kebab",
    "lat": 49.968765,
    "lon": 19.831007,
-   "hours": "Mo-Sa 10:00-01:00; Su 12:00-01:00"
+   "hours": "Mo-Sa 10:00-01:00; Su 12:00-01:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w339714818",
    "name": "Well Kebab",
    "lat": 50.086539,
    "lon": 19.955455,
-   "addr": "Aleja 29 Listopada 93, Kraków"
+   "addr": "Aleja 29 Listopada 93, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w344450613",
@@ -1815,14 +2609,20 @@
    "lat": 49.649571,
    "lon": 19.827951,
    "addr": "3 Maja 1, Jordanów",
-   "hours": "Mo-Sa 10:00-21:00; Su 14:00-21:00; PH off"
+   "hours": "Mo-Sa 10:00-21:00; Su 14:00-21:00; PH off",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w353922583",
    "name": "MEAH Kebab",
    "lat": 50.098463,
    "lon": 19.960153,
-   "addr": "Kuźnicy Kołłątajowskiej 2A, Kraków"
+   "addr": "Kuźnicy Kołłątajowskiej 2A, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w362649961",
@@ -1830,20 +2630,29 @@
    "lat": 50.088633,
    "lon": 19.967912,
    "addr": "Dobrego Pasterza 107, Kraków",
-   "hours": "Mo-Su 10:00-24:00"
+   "hours": "Mo-Su 10:00-24:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w392254126",
    "name": "Enka Kebab",
    "lat": 49.839847,
    "lon": 19.80066,
-   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00"
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w395881271",
    "name": "Kebab",
    "lat": 50.01395,
-   "lon": 20.168738
+   "lon": 20.168738,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w396317521",
@@ -1851,14 +2660,20 @@
    "lat": 50.041134,
    "lon": 20.223927,
    "addr": "Stefana Batorego 35, Niepołomice",
-   "hours": "Mo-Sa 10:30-21:45; Su 13:00-21:00"
+   "hours": "Mo-Sa 10:30-21:45; Su 13:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w431685082",
    "name": "Kebab Ke-Bari-Bab",
    "lat": 50.228876,
    "lon": 19.854997,
-   "addr": "Krakowska 20, Skała"
+   "addr": "Krakowska 20, Skała",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w458356120",
@@ -1866,119 +2681,176 @@
    "lat": 50.08233,
    "lon": 19.352319,
    "addr": "Oleńki 6/3, Żarki",
-   "hours": "Mo-Su 11:00-22:00"
+   "hours": "Mo-Su 11:00-22:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w475556410",
    "name": "Diamond Kebab",
    "lat": 50.071544,
    "lon": 19.906579,
-   "hours": "10:00-01:00"
+   "hours": "10:00-01:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w637290296",
    "name": "Moza Kebab",
    "lat": 50.04188,
-   "lon": 19.962235
+   "lon": 19.962235,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w681601168",
    "name": "Easy Food",
    "lat": 49.934595,
-   "lon": 19.954746
+   "lon": 19.954746,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w682016253",
    "name": "Mera Kebab",
    "lat": 50.023325,
-   "lon": 19.981443
+   "lon": 19.981443,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w702067995",
    "name": "Lav",
    "lat": 50.086503,
-   "lon": 19.938055
+   "lon": 19.938055,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w703091445",
    "name": "Kebab Kordiana",
    "lat": 50.013356,
-   "lon": 19.965553
+   "lon": 19.965553,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w705917433",
    "name": "Kebab",
    "lat": 50.082537,
    "lon": 20.013266,
-   "addr": "12, Kraków"
+   "addr": "12, Kraków",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w727148985",
    "name": "Kebabish",
    "lat": 50.014889,
    "lon": 19.970908,
-   "hours": "Mo off; Tu-Su 11:00-20:00"
+   "hours": "Mo off; Tu-Su 11:00-20:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w761124218",
    "name": "Petarda u Aliego",
    "lat": 50.051768,
-   "lon": 19.944591
+   "lon": 19.944591,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w761124220",
    "name": "Ali Baba",
    "lat": 50.051839,
-   "lon": 19.944721
+   "lon": 19.944721,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w766326002",
    "name": "Berlin Döner Kebap",
    "lat": 50.06728,
-   "lon": 19.946547
+   "lon": 19.946547,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w766326247",
    "name": "Sevi Kebab",
    "lat": 50.068188,
-   "lon": 19.946316
+   "lon": 19.946316,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w794915262",
    "name": "Kebab",
    "lat": 49.999573,
-   "lon": 19.407167
+   "lon": 19.407167,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w83115765",
    "name": "Rato kebab",
    "lat": 50.073553,
    "lon": 20.029089,
-   "hours": "Su 12:00-21:00; Mo-Fr 10:00-21:00; Sa 11:00-21:00"
+   "hours": "Su 12:00-21:00; Mo-Fr 10:00-21:00; Sa 11:00-21:00",
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w870576623",
    "name": "Zohaib",
    "lat": 50.084149,
-   "lon": 20.020415
+   "lon": 20.020415,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w951573526",
    "name": "Wow! Kebab",
    "lat": 49.782217,
-   "lon": 20.189941
+   "lon": 20.189941,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w963795020",
    "name": "Lav Kebab",
    "lat": 50.068828,
-   "lon": 20.05248
+   "lon": 20.05248,
+   "areas": [
+    "a1"
+   ]
   },
   {
    "id": "w977814706",
    "name": "DANIS KEBAB",
    "lat": 49.864447,
-   "lon": 20.290267
+   "lon": 20.290267,
+   "areas": [
+    "a1"
+   ]
   }
  ]
 }

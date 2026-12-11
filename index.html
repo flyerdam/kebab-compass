@@ -21,10 +21,19 @@
 
   <section id="compass" hidden>
     <div id="dial" aria-hidden="true">
-      <span class="n">N</span>
+      <span class="ping"></span><span class="ping p2"></span>
+      <svg id="ring" viewBox="-100 -100 200 200"></svg>
       <svg id="arrow" viewBox="-100 -100 200 200">
-        <path d="M0 -88 L46 40 L0 18 L-46 40 Z"/>
+        <defs>
+          <linearGradient id="g" x1="0" y1="-1" x2="0" y2="1">
+            <stop offset="0" class="s1"/><stop offset="1" class="s2"/>
+          </linearGradient>
+        </defs>
+        <path class="body" d="M0 -88 L42 52 L0 30 L-42 52 Z" fill="url(#g)"/>
+        <path class="shine" d="M0 -88 L0 30 L-42 52 Z"/>
+        <circle class="hub" r="5" cy="14"/>
       </svg>
+      <div id="arrived">🥙</div>
     </div>
     <div id="info" aria-live="polite">
       <div id="dist">—</div>
