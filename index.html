@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b1209">
+<title>Kebab Kompas</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Kebab Kompas</h1>
+
+  <section id="start">
+    <p>Pokaże strzałką, gdzie jest najbliższy kebab.<br>Lokalizacja jest używana tylko w Twojej przeglądarce i nigdzie nie jest wysyłana.</p>
+    <button id="btn-start" type="button">Włącz kompas</button>
+  </section>
+
+  <section id="compass" hidden>
+    <div id="dial" aria-hidden="true">
+      <span class="n">N</span>
+      <svg id="arrow" viewBox="-100 -100 200 200">
+        <path d="M0 -88 L46 40 L0 18 L-46 40 Z"/>
+      </svg>
+    </div>
+    <div id="info" aria-live="polite">
+      <div id="dist">—</div>
+      <div id="name">Szukam sygnału GPS…</div>
+      <div id="extra"></div>
+    </div>
+    <div class="row">
+      <button id="btn-next" type="button">Następny najbliższy</button>
+      <a id="btn-map" href="#" target="_blank" rel="noopener">Mapa</a>
+    </div>
+    <p id="note" role="status"></p>
+  </section>
+</main>
+<footer>
+  Dane: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© współtwórcy OpenStreetMap</a>
+  (<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a>)
+  <span id="stamp"></span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
