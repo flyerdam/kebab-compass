@@ -47,7 +47,7 @@ jobs:
       - name: Assemble site (only what the app needs)
         run: |
           mkdir _site
-          cp index.html app.js style.css sw.js manifest.webmanifest icon.svg icon-180.png _site/
+          cp index.html app.js compass3d.js style.css sw.js manifest.webmanifest icon.svg icon-180.png icon-512.png _site/
           cp -r data _site/data
           cp LICENSE DATA-LICENSE.md _site/
       - uses: actions/configure-pages@v5

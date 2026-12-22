@@ -1,13 +1,13 @@
 # Kebab Kompas 🧭🥙
 
-Webowa aplikacja na telefon (PWA): kompas ze strzałką wskazującą najbliższy kebab.
+Webowa aplikacja na telefon (PWA): kompas 3D (własny renderer WebGL2, bez bibliotek), którego igła wskazuje najbliższy kebab.
 Działa w całości po stronie przeglądarki — brak serwera, brak śledzenia, lokalizacja nie opuszcza telefonu.
 
 **Demo:** https://flyerdam.github.io/kebab-compass/
 
 ## Jak używać
 Otwórz stronę na telefonie (HTTPS), kliknij „Włącz kompas", zezwól na lokalizację i czujnik ruchu/orientacji.
-Strzałka wskazuje kierunek do wybranego kebaba; „Następny najbliższy" przełącza między 5 najbliższymi.
+Strzałka wskazuje kierunek do wybranego kebaba; „Następny" przełącza między 5 najbliższymi.
 Można dodać do ekranu głównego (działa offline po pierwszym wejściu).
 
 Podgląd na komputerze: `?lat=50.0614&lon=19.9366&hdg=90` w adresie.

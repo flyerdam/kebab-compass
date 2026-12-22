@@ -6,7 +6,6 @@ const NEAREST_LIST = 5;
 let places = [], dataInfo = null;
 let pos = null;            // {lat, lon}
 let heading = null;        // stopnie od północy, null = brak czujnika
-let shownHeading = 0;
 let selected = 0;
 let ranked = [];
 
@@ -55,70 +54,42 @@ function render() {
   const t = ranked[selected];
   if (!t) return;
   const { p, d } = t;
-  $("dist").textContent = fmtDist(d);
+  const [num, unit] = fmtDist(d).split(" "), u = document.createElement("small");
+  u.textContent = " " + unit;
+  $("dist").replaceChildren(num, u);
   $("name").textContent = p.name;
   $("extra").textContent = [p.addr, p.hours && "godz.: " + p.hours].filter(Boolean).join(" · ");
   $("btn-map").href = `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=18/${p.lat}/${p.lon}`;
-  $("btn-next").textContent = `Następny najbliższy (${selected + 1}/${ranked.length})`;
+  $("btn-next").textContent = `Następny (${selected + 1}/${ranked.length})`;
   $("note").textContent = !covered(pos)
     ? "Jesteś poza obszarami, dla których mamy dane — wskazanie może być odległe."
     : heading == null ? "Brak czujnika kierunku — strzałka pokazuje kierunek względem północy (góra = N)." : "";
   updateArrow();
 }
 
-// Kąt ciągły (bez skoku 359°→1°, który kręciłby strzałką dookoła).
-const cur = { arrow: 0, ring: 0 };
-function setAngle(key, el, angle) {
-  const diff = ((angle - cur[key] + 540) % 360) - 180;
-  cur[key] += diff;
-  el.style.transform = `rotate(${cur[key]}deg)`;
-}
-
-// Podziałka i litery na tarczy
-(function buildRing() {
-  const ns = "http://www.w3.org/2000/svg", ring = $("ring");
-  for (let a = 0; a < 360; a += 10) {
-    const major = a % 30 === 0, l = document.createElementNS(ns, "line");
-    l.setAttribute("class", "tick" + (major ? " major" : ""));
-    l.setAttribute("y1", -96); l.setAttribute("y2", major ? -86 : -91);
-    l.setAttribute("transform", `rotate(${a})`);
-    ring.appendChild(l);
-  }
-  [["N", 0], ["E", 90], ["S", 180], ["W", 270]].forEach(([s, a]) => {
-    const t = document.createElementNS(ns, "text"), r = (a * Math.PI) / 180;
-    t.textContent = s; if (s === "N") t.setAttribute("class", "north");
-    t.setAttribute("x", Math.sin(r) * 72); t.setAttribute("y", -Math.cos(r) * 72);
-    ring.appendChild(t);
-  });
-})();
+// Kompas 3D; bez WebGL2 zostaje płaska strzałka SVG.
+let view = null;
+try { view = createCompass3D($("view")); } catch (e) { console.error(e); }
+if (!view) { $("view").hidden = true; $("flat").removeAttribute("hidden"); }
 
 let wasLocked = false;
 function updateArrow() {
   const t = ranked[selected];
   if (!t || !pos) return;
-  const target = bearing(pos, t.p);
-  // wygładzanie kierunku telefonu po okręgu
-  if (heading != null) {
-    const diff = ((heading - shownHeading + 540) % 360) - 180;
-    shownHeading = (shownHeading + diff * 0.25 + 360) % 360;
-  }
-  const h = heading == null ? 0 : shownHeading;
-  setAngle("ring", $("ring"), -h);                 // tarcza obraca się tak, że N wskazuje północ
-  const rot = target - h;
-  setAngle("arrow", $("arrow"), rot);
-
-  const dial = $("dial");
-  const off = Math.abs(((rot + 540) % 360) - 180);  // odchyłka od celu
-  const locked = heading != null && off < 12 && t.d >= 40;
-  dial.classList.toggle("locked", locked);
-  dial.classList.toggle("arrived", t.d < 40);
+  const target = bearing(pos, t.p), h = heading ?? 0, rot = target - h;
+  const off = Math.abs(((rot + 540) % 360) - 180);     // odchyłka od celu
+  const arrived = t.d < 40;
+  // osobne progi wejścia i wyjścia, żeby stan nie migotał na granicy
+  const locked = heading != null && !arrived && off < (wasLocked ? 16 : 10);
+  document.body.dataset.state = arrived ? "arrived" : locked ? "locked" : "point";
   if (locked && !wasLocked && navigator.vibrate) navigator.vibrate(40);   // „jest cel!”
   wasLocked = locked;
-  // im bliżej, tym szybciej pulsuje radar
-  dial.style.setProperty("--ping", Math.min(2.4, Math.max(0.7, 0.7 + t.d / 1500)).toFixed(2) + "s");
+  if (view) view.set({ mode: arrived ? "arrived" : "point", heading: h, target, locked });
+  else $("flat-arrow").style.transform = `rotate(${rot}deg)`;
 }
 
 function onOrientation(e) {
+  if (view && e.beta != null && e.gamma != null) view.tilt(e.beta, e.gamma);
   let h = null;
   if (typeof e.webkitCompassHeading === "number") h = e.webkitCompassHeading;          // iOS
   else if (e.absolute && e.alpha != null) h = (360 - e.alpha) % 360;                    // Android (absolute)
@@ -128,17 +99,19 @@ function onOrientation(e) {
   updateArrow();
 }
 
-async function startSensors() {
+// iOS wymaga zgody wywołanej bezpośrednio w geście, więc pytamy przed pobieraniem danych
+async function askMotion() {
+  if (fake || typeof DeviceOrientationEvent === "undefined" || typeof DeviceOrientationEvent.requestPermission !== "function") return;
+  try { if ((await DeviceOrientationEvent.requestPermission()) !== "granted") $("note").textContent = "Brak zgody na czujnik kierunku."; }
+  catch { /* ignoruj */ }
+}
+
+function startSensors() {
   if (fake) {
     pos = fake;
-    if (q.has("hdg")) heading = shownHeading = +q.get("hdg");
+    if (q.has("hdg")) heading = +q.get("hdg");
     recompute();
     return;
-  }
-  // iOS wymaga zgody wywołanej gestem użytkownika
-  if (typeof DeviceOrientationEvent !== "undefined" && typeof DeviceOrientationEvent.requestPermission === "function") {
-    try { if ((await DeviceOrientationEvent.requestPermission()) !== "granted") $("note").textContent = "Brak zgody na czujnik kierunku."; }
-    catch { /* ignoruj */ }
   }
   window.addEventListener("deviceorientationabsolute", onOrientation, true);
   window.addEventListener("deviceorientation", onOrientation, true);
@@ -157,6 +130,7 @@ async function startSensors() {
 $("btn-start").addEventListener("click", async () => {
   $("start").hidden = true;
   $("compass").hidden = false;
+  await askMotion();
   try { await loadData(); } catch (e) { $("name").textContent = "Nie udało się wczytać danych."; return; }
   startSensors();
 });

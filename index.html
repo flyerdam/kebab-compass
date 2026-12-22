@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1b1209">
+<meta name="theme-color" content="#061716">
 <title>Kebab Kompas</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -14,34 +14,27 @@
 <main>
   <h1>Kebab Kompas</h1>
 
+  <div id="stage" aria-hidden="true">
+    <canvas id="view"></canvas>
+    <svg id="flat" viewBox="-100 -100 200 200" hidden>
+      <circle r="96"/><path id="flat-arrow" d="M0 -78 L34 44 L0 24 L-34 44 Z"/>
+    </svg>
+  </div>
+
   <section id="start">
-    <p>Pokaże strzałką, gdzie jest najbliższy kebab.<br>Lokalizacja jest używana tylko w Twojej przeglądarce i nigdzie nie jest wysyłana.</p>
+    <p class="lead">Najbliższy kebab jest bliżej, niż myślisz.</p>
     <button id="btn-start" type="button">Włącz kompas</button>
+    <p class="small">Lokalizacja zostaje w Twojej przeglądarce i nigdzie nie jest wysyłana.</p>
   </section>
 
   <section id="compass" hidden>
-    <div id="dial" aria-hidden="true">
-      <span class="ping"></span><span class="ping p2"></span>
-      <svg id="ring" viewBox="-100 -100 200 200"></svg>
-      <svg id="arrow" viewBox="-100 -100 200 200">
-        <defs>
-          <linearGradient id="g" x1="0" y1="-1" x2="0" y2="1">
-            <stop offset="0" class="s1"/><stop offset="1" class="s2"/>
-          </linearGradient>
-        </defs>
-        <path class="body" d="M0 -88 L42 52 L0 30 L-42 52 Z" fill="url(#g)"/>
-        <path class="shine" d="M0 -88 L0 30 L-42 52 Z"/>
-        <circle class="hub" r="5" cy="14"/>
-      </svg>
-      <div id="arrived">🥙</div>
-    </div>
     <div id="info" aria-live="polite">
-      <div id="dist">—</div>
+      <div id="dist"></div>
       <div id="name">Szukam sygnału GPS…</div>
       <div id="extra"></div>
     </div>
     <div class="row">
-      <button id="btn-next" type="button">Następny najbliższy</button>
+      <button id="btn-next" type="button">Następny</button>
       <a id="btn-map" href="#" target="_blank" rel="noopener">Mapa</a>
     </div>
     <p id="note" role="status"></p>
@@ -52,6 +45,7 @@
   (<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a>)
   <span id="stamp"></span>
 </footer>
+<script src="compass3d.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
-const CACHE = "kebab-compass-v2";
-const SHELL = ["./", "index.html", "style.css", "app.js", "icon.svg", "manifest.webmanifest"];
+const CACHE = "kebab-compass-v3";
+const SHELL = ["./", "index.html", "style.css", "app.js", "compass3d.js", "icon.svg", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
