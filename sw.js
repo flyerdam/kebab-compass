@@ -1,8 +1,12 @@
-const CACHE = "kebab-compass-v4";
-const SHELL = ["./", "index.html", "style.css", "app.js", "compass3d.js", "icon.svg", "manifest.webmanifest"];
+// "dev" zamienia workflow Pages na numer commita, więc każde wdrożenie ma własny cache i własne adresy plików.
+const VERSION = "dev";
+const CACHE = "kebab-compass-" + VERSION;
+const SHELL = ["./", "style.css?v=" + VERSION, "app.js?v=" + VERSION, "compass3d.js?v=" + VERSION,
+  "icon.svg", "manifest.webmanifest", "data/kebaby.json"];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
+  // cache: "reload" omija pamięć HTTP przeglądarki (GitHub Pages każe trzymać pliki 10 minut)
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))));
   self.skipWaiting();
 });
 self.addEventListener("activate", (e) => {
@@ -13,8 +17,11 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request)
-      .then((res) => { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); return res; })
-      .catch(() => caches.match(e.request))
+    fetch(e.request, { cache: "no-cache" })
+      .then((res) => {
+        if (res.ok) { const copy = res.clone(); e.waitUntil(caches.open(CACHE).then((c) => c.put(e.request, copy))); }
+        return res;
+      })
+      .catch(() => caches.match(e.request).then((hit) => hit || caches.match(e.request, { ignoreSearch: true })))
   );
 });
