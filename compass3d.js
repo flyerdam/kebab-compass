@@ -1,7 +1,7 @@
 "use strict";
 // Kompas 3D w czystym WebGL2 (bez bibliotek, działa offline).
 // Układ modelu: tarcza leży w płaszczyźnie XY, +Y to przód telefonu, +Z wychodzi z tarczy.
-// API: const c = createCompass3D(canvas); c.set({ mode, heading, target, locked }); c.tilt(beta, gamma);
+// API: const c = createCompass3D(canvas); c.set({ mode, heading, target, locked }); c.level(x, y, z);
 //   mode: "idle" (szuka) | "point" (wskazuje) | "arrived" (na miejscu); createCompass3D zwraca null bez WebGL2.
 
 function createCompass3D(canvas) {
@@ -331,8 +331,8 @@ function createCompass3D(canvas) {
   const state = { mode: "idle", heading: 0, target: 0, locked: false };
   const spring = (x, k, c) => ({ x, v: 0, to: x, k, c });
   const card = spring(0, 80, 16), needle = spring(35, 48, 8.5);   // igła lekko „przelatuje” cel jak prawdziwa
-  const lock = spring(0, 90, 19), arrive = spring(0, 34, 9), tx = spring(0, 60, 15), ty = spring(0, 60, 15);
-  const springs = [card, needle, lock, arrive, tx, ty];
+  const lock = spring(0, 90, 19), arrive = spring(0, 34, 9), roll = spring(0, 60, 15), pitch = spring(0.56, 60, 15);
+  const springs = [card, needle, lock, arrive, roll, pitch];
   const aim = (s, deg) => { s.to = s.x + (((deg - s.x) % 360) + 540) % 360 - 180; };   // najkrótszą drogą
 
   function step(dt, time) {
@@ -370,7 +370,7 @@ function createCompass3D(canvas) {
     const P = new Float32Array([f / asp, 0, 0, 0, 0, f, 0, 0, 0, 0, (zf + zn) / (zn - zf), -1, 0, 0, (2 * zf * zn) / (zn - zf), 0]);
     const VP = mul(P, move(0, 0, -D));
     const s = 1 - 0.25 * A;
-    const root = chain(move(0, -0.66 * A, 0), rotY(tx.x), rotX(-(0.56 + 0.62 * A) + ty.x), scale(s, s, s));
+    const root = chain(move(0, -0.66 * A, 0), rotY(roll.x), rotX(-(pitch.x + (1.18 - pitch.x) * A * 0.85)), scale(s, s, s));
     const spin = rotZ(-card.x * RAD), point = rotZ(-needle.x * RAD), away = Math.max(0, 1 - A * 1.6);
 
     gl.useProgram(prog);
@@ -440,14 +440,19 @@ function createCompass3D(canvas) {
   const clamp = (x, m) => Math.max(-m, Math.min(m, x));
   addEventListener("pointermove", (e) => {
     if (e.pointerType !== "mouse") return;
-    tx.to = clamp(e.clientX / innerWidth - 0.5, 0.5) * 0.7; ty.to = clamp(e.clientY / innerHeight - 0.5, 0.5) * 0.5; wake();
+    roll.to = clamp(e.clientX / innerWidth - 0.5, 0.5) * 0.7; pitch.to = 0.56 - clamp(e.clientY / innerHeight - 0.5, 0.5) * 0.5; wake();
   });
   wake();
 
   return {
     set(next) { Object.assign(state, next); wake(); },
-    // przechył telefonu: beta = przód/tył, gamma = lewo/prawo (stopnie)
-    tilt(beta, gamma) { tx.to = clamp(gamma, 40) * RAD * 0.55; ty.to = clamp(beta - 35, 35) * RAD * 0.45; wake(); },
+    // Kompas leży poziomo jak prawdziwy. (x, y, z) = kierunek „do góry” świata w układzie ekranu:
+    // telefon płasko → widok z góry, podniesiony → coraz bardziej z boku, ale najwyżej 62°, żeby tarcza była czytelna.
+    level(x, y, z) {
+      pitch.to = y > 0 ? 62 * RAD * y : Math.max(-0.2, y * 0.5);
+      roll.to = clamp(Math.atan2(x, Math.max(z, 0.45)), 0.6);
+      wake();
+    },
     settle() { for (let i = 0; i < 400; i++) step(0.016, 0); draw(0); },
   };
 }

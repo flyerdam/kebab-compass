@@ -88,15 +88,56 @@ function updateArrow() {
   else $("flat-arrow").style.transform = `rotate(${rot}deg)`;
 }
 
+// ------------------------------------------------------------ orientacja telefonu
+// Trzymamy kierunki świata (północ i góra) w układzie telefonu: x = prawo, y = góra ekranu, z = z ekranu.
+let hasIosCompass = false, north = null, up = null, compassAt = -1e9, gyroAt = 0;
+const seen = {};                                       // liczniki zdarzeń dla ?debug
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+const unit = (v) => { const l = Math.hypot(...v) || 1; return v.map((x) => x / l); };
+
+function axes(alpha, beta, gamma) {
+  const a = rad(alpha || 0), b = rad(beta), g = rad(gamma);
+  const cA = Math.cos(a), sA = Math.sin(a), cB = Math.cos(b), sB = Math.sin(b), cG = Math.cos(g), sG = Math.sin(g);
+  return { north: [sA * cG + cA * sB * sG, cA * cB, sA * sG - cA * sB * cG], up: [-cB * sG, sB, cB * cG] };
+}
+
+function applyPose(iosHeading) {
+  const turn = rad((screen.orientation && screen.orientation.angle) || 0);
+  const right = [Math.cos(turn), -Math.sin(turn), 0], top = [Math.sin(turn), Math.cos(turn), 0];   // osie ekranu
+  if (view) view.level(dot(up, right), dot(up, top), up[2]);
+  const had = heading != null;
+  if (iosHeading != null) heading = (iosHeading + deg(turn) + 360) % 360;
+  else if (north) {
+    // płasko liczy się górna krawędź ekranu, a przy telefonie w pionie kierunek, w który patrzy jego tył
+    const k = Math.min(1, Math.max(0, (dot(up, top) - 0.75) / 0.2));
+    const fwd = [top[0], top[1], -k], east = cross(north, up);
+    heading = (deg(Math.atan2(dot(east, fwd), dot(north, fwd))) + 360) % 360;
+  }
+  if (!had && heading != null) render(); else updateArrow();
+}
+
 function onOrientation(e) {
-  if (view && e.beta != null && e.gamma != null) view.tilt(e.beta, e.gamma);
-  let h = null;
-  if (typeof e.webkitCompassHeading === "number") h = e.webkitCompassHeading;          // iOS
-  else if (e.absolute && e.alpha != null) h = (360 - e.alpha) % 360;                    // Android (absolute)
-  if (h == null) return;
-  const ang = (screen.orientation && screen.orientation.angle) || 0;
-  heading = (h + ang + 360) % 360;
-  updateArrow();
+  seen[e.type] = (seen[e.type] || 0) + 1;
+  if (e.beta == null || e.gamma == null) return;
+  const pose = axes(e.alpha, e.beta, e.gamma), now = performance.now();
+  if (typeof e.webkitCompassHeading === "number") { hasIosCompass = true; up = pose.up; applyPose(e.webkitCompassHeading); }   // iOS
+  else if (e.absolute && e.alpha != null) { ({ north, up } = pose); compassAt = now; applyPose(); }        // Android
+  else if (!north) { up = pose.up; applyPose(); }     // bez magnetometru: przynajmniej poziomowanie
+}
+
+// Firefox na Androidzie wysyła orientację dopiero, gdy WSZYSTKIE trzy kąty zmienią się o 0,1°, więc przy
+// spokojnym obrocie kompas by się zacinał. Luki między odczytami wypełniamy żyroskopem.
+function onMotion(e) {
+  seen.devicemotion = (seen.devicemotion || 0) + 1;
+  const r = e.rotationRate, now = performance.now(), dt = Math.min(0.1, (now - gyroAt) / 1000);
+  if (!r || r.alpha == null || r.beta == null || r.gamma == null) return;
+  gyroAt = now;
+  if (!north || now - compassAt < 80 || Math.hypot(r.alpha, r.beta, r.gamma) < 0.4) return;
+  const w = [rad(r.alpha) * dt, rad(r.beta) * dt, rad(r.gamma) * dt];
+  const spin = (v) => { const c = cross(w, v); return unit([v[0] - c[0], v[1] - c[1], v[2] - c[2]]); };
+  up = spin(up); north = spin(north);
+  applyPose();
 }
 
 // iOS wymaga zgody wywołanej bezpośrednio w geście, więc pytamy przed pobieraniem danych
@@ -115,10 +156,16 @@ function startSensors() {
   }
   window.addEventListener("deviceorientationabsolute", onOrientation, true);
   window.addEventListener("deviceorientation", onOrientation, true);
+  if (!/iPhone|iPad|iPod/.test(navigator.userAgent)) window.addEventListener("devicemotion", onMotion, true);
 
   if (!navigator.geolocation) { $("name").textContent = "Ta przeglądarka nie obsługuje geolokalizacji."; return; }
   navigator.geolocation.watchPosition(
-    (g) => { pos = { lat: g.coords.latitude, lon: g.coords.longitude }; recompute(); },
+    (g) => {
+      pos = { lat: g.coords.latitude, lon: g.coords.longitude };
+      // bez czujnika kierunku pomaga kurs z GPS, gdy użytkownik idzie
+      if (!north && !hasIosCompass && g.coords.heading != null && g.coords.speed > 0.7) heading = g.coords.heading;
+      recompute();
+    },
     (err) => {
       $("name").textContent = err.code === 1 ? "Brak zgody na lokalizację." : "Nie mogę ustalić lokalizacji.";
       $("note").textContent = err.code === 1 ? "Zezwól na lokalizację w ustawieniach przeglądarki i odśwież stronę." : "";
@@ -138,3 +185,15 @@ $("btn-next").addEventListener("click", () => { selected = (selected + 1) % Math
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 if (fake) $("btn-start").click();
+
+// Diagnostyka na telefonie: ?debug w adresie
+if (q.has("debug")) {
+  const box = document.createElement("pre");
+  box.style.cssText = "position:fixed;left:8px;top:8px;z-index:9;margin:0;padding:8px;font-size:11px;background:#000c;color:#fff;pointer-events:none";
+  document.body.append(box);
+  setInterval(() => {
+    box.textContent = [navigator.userAgent.replace(/.*\) /, ""), "WebGL2: " + !!view, "GPS: " + !!pos,
+      "kierunek: " + (heading == null ? "brak" : heading.toFixed(0) + "°"), "góra: " + (up ? up.map((x) => x.toFixed(2)).join(" ") : "brak"),
+      ...Object.entries(seen).map(([k, v]) => k + ": " + v)].join("\n");
+  }, 250);
+}

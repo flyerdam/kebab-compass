@@ -1,4 +1,4 @@
-const CACHE = "kebab-compass-v3";
+const CACHE = "kebab-compass-v4";
 const SHELL = ["./", "index.html", "style.css", "app.js", "compass3d.js", "icon.svg", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
