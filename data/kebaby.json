@@ -3,8 +3,17 @@
  "attribution": "© OpenStreetMap contributors",
  "license": "ODbL 1.0 — https://opendatacommons.org/licenses/odbl/1-0/",
  "source": "https://www.openstreetmap.org/copyright",
- "generated": "2026-12-11T22:22:30Z",
+ "generated": "2026-12-22T13:57:39Z",
  "areas": [
+  {
+   "id": "a51e439",
+   "name": "Kielce",
+   "lat": 50.764357,
+   "lon": 20.365523,
+   "radiusKm": 36,
+   "generated": "2026-12-22T13:52:31Z",
+   "osmBaseTimestamp": "2026-12-22T13:51:20Z"
+  },
   {
    "id": "a1",
    "name": "Kraków, Rynek Główny",
@@ -40,10 +49,71 @@
    "radiusKm": 36,
    "generated": "2026-12-11T20:50:51Z",
    "osmBaseTimestamp": "2026-12-11T20:48:52Z"
+  },
+  {
+   "id": "a20877d",
+   "name": "Warszawa",
+   "lat": 52.239855,
+   "lon": 21.009022,
+   "radiusKm": 48,
+   "generated": "2026-12-22T13:57:39Z",
+   "osmBaseTimestamp": "2026-12-22T13:56:21Z"
   }
  ],
- "count": 416,
+ "count": 1033,
  "places": [
+  {
+   "id": "n10002427227",
+   "name": "Ekim Kebab",
+   "lat": 52.245303,
+   "lon": 21.090709,
+   "addr": "Garwolińska 1",
+   "hours": "Mo-Th,Su 10:00-22:00; Fr-Sa 10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10024718834",
+   "name": "Bosphorus",
+   "lat": 52.208352,
+   "lon": 21.021374,
+   "addr": "Puławska 16",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10024819845",
+   "name": "Hot Kraft Kebab",
+   "lat": 52.181331,
+   "lon": 21.021494,
+   "addr": "Puławska 184",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10027686035",
+   "name": "Chilli Kebab & Grill",
+   "lat": 52.2244,
+   "lon": 20.943123,
+   "addr": "Jana Kazimierza 32, Warszawa",
+   "hours": "Mo-Th 09:00-23:00; Fr-Sa 09:00-24:00; Su 12:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10031434200",
+   "name": "Merve Kebab",
+   "lat": 52.199505,
+   "lon": 21.023495,
+   "addr": "Puławska 74/80",
+   "areas": [
+    "a20877d"
+   ]
+  },
   {
    "id": "n10033951907",
    "name": "Akropolis",
@@ -51,6 +121,15 @@
    "lon": 19.937638,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10074123420",
+   "name": "Bafra Kebab",
+   "lat": 52.298456,
+   "lon": 21.024459,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -73,12 +152,32 @@
    ]
   },
   {
+   "id": "n10138529417",
+   "name": "Has Döner Kebap",
+   "lat": 52.220452,
+   "lon": 21.011775,
+   "addr": "Lwowska 1",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n10159728585",
    "name": "Bafra Kebab",
    "lat": 50.014968,
    "lon": 20.111596,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10162157099",
+   "name": "Tikka",
+   "lat": 52.229602,
+   "lon": 21.01662,
+   "addr": "Nowogrodzka 15",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -100,6 +199,15 @@
    ]
   },
   {
+   "id": "n10220518321",
+   "name": "Kebabland",
+   "lat": 52.250911,
+   "lon": 21.035763,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n10253594444",
    "name": "Kebab u Pajdy",
    "lat": 50.137019,
@@ -108,6 +216,16 @@
    "hours": "Mo-Fr 11:00-21:00; Sa 12:00-22:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10282669274",
+   "name": "Mersi",
+   "lat": 52.230187,
+   "lon": 20.979592,
+   "addr": "Hrubieszowska 6",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -122,6 +240,17 @@
    ]
   },
   {
+   "id": "n10291879101",
+   "name": "Yüfka Kebab",
+   "lat": 52.196941,
+   "lon": 21.024558,
+   "addr": "Puławska 103",
+   "hours": "10:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n10295835639",
    "name": "u Pajdy",
    "lat": 49.8597,
@@ -132,6 +261,45 @@
    ]
   },
   {
+   "id": "n10299401019",
+   "name": "Grand Theft Kebab",
+   "lat": 52.29059,
+   "lon": 21.122496,
+   "hours": "Mo-Th 12:00-23:00; Fr 12:00-24:00; Sa 00:00-01:00, 12:00-24:00; Su 00:00-01:00, 12:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10311254273",
+   "name": "Hello Kebab",
+   "lat": 52.229583,
+   "lon": 21.00769,
+   "hours": "Mo-Su 12:00-12:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10537450355",
+   "name": "Habibi",
+   "lat": 52.102974,
+   "lon": 20.629123,
+   "addr": "Henryka Sienkiewicza 25A, Grodzisk Mazowiecki",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10543182970",
+   "name": "Galata Kebab & Tantuni",
+   "lat": 50.873587,
+   "lon": 20.632585,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "n10582014845",
    "name": "Zahir Kebab",
    "lat": 50.088558,
@@ -139,6 +307,25 @@
    "hours": "Mo-Th 11:00-22:00, Fr,Sa 10:00-02:00, Su 12:00-24:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10607922239",
+   "name": "Lux Kebab Secemin",
+   "lat": 50.772181,
+   "lon": 19.87417,
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n10632403745",
+   "name": "Kebab",
+   "lat": 52.236615,
+   "lon": 20.910312,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -163,6 +350,17 @@
    ]
   },
   {
+   "id": "n10704942652",
+   "name": "Vebap",
+   "lat": 52.221032,
+   "lon": 21.010887,
+   "addr": "Stanisława Noakowskiego 10, Warszawa",
+   "hours": "Mo-We 11:00-21:00; Th 11:00-22:00; Fr 11:00-24:00; Sa 13:00-24:00; Su 13:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n10719094205",
    "name": "Kebab Stary Rynek",
    "lat": 51.663003,
@@ -170,6 +368,64 @@
    "hours": "Mo-Fr 12:00-20:00; Sa 12:00-19:00",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n10719835435",
+   "name": "Bafra Kebab",
+   "lat": 52.170652,
+   "lon": 20.934968,
+   "addr": "Aleja Krakowska 61, Warszawa",
+   "hours": "Mo-Sa 09:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10728432558",
+   "name": "Zahir Kebab",
+   "lat": 52.167457,
+   "lon": 20.798745,
+   "hours": "Mo-Sa 11:00-22:00; Su,PH 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10749626715",
+   "name": "Kebab",
+   "lat": 52.199031,
+   "lon": 21.442167,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10759528029",
+   "name": "Esnaf Lokantasi",
+   "lat": 52.243133,
+   "lon": 20.993081,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10759528030",
+   "name": "Tendur",
+   "lat": 52.242962,
+   "lon": 20.993229,
+   "hours": "Mo-Th,Su 10:00-02:00; Fr-Sa 10:00-03:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10766665703",
+   "name": "Just Kebab",
+   "lat": 52.173222,
+   "lon": 21.026982,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -182,12 +438,71 @@
    ]
   },
   {
+   "id": "n10776581312",
+   "name": "Kebab",
+   "lat": 52.027623,
+   "lon": 21.03802,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10777695043",
+   "name": "Eleven Kebab & Pizza",
+   "lat": 52.155418,
+   "lon": 21.052031,
+   "addr": "Nugat 7, Warszawa",
+   "hours": "Mo-Su,PH 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n10792729125",
    "name": "Badis",
    "lat": 51.746284,
    "lon": 19.399997,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n10797770170",
+   "name": "Bafra Kebab",
+   "lat": 50.822887,
+   "lon": 20.527712,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n10798038798",
+   "name": "Shopno Kebab",
+   "lat": 50.823582,
+   "lon": 20.528814,
+   "hours": "Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:00-23:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n10820030311",
+   "name": "Araban",
+   "lat": 52.194323,
+   "lon": 21.002243,
+   "hours": "Mo-Su 10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10834374429",
+   "name": "Kurczak Kebab",
+   "lat": 50.856768,
+   "lon": 20.574888,
+   "hours": "Mo-Sa 09:00-21:00",
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -212,6 +527,28 @@
    ]
   },
   {
+   "id": "n10865840266",
+   "name": "Kebabowski",
+   "lat": 52.24261,
+   "lon": 20.992369,
+   "addr": "Aleja Jana Pawła II 41A, Warszawa",
+   "hours": "Mo-Th,Su 12:00-24:00; Fr-Sa 12:00-03:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10871244509",
+   "name": "Chilli Kebab & Grill",
+   "lat": 52.235173,
+   "lon": 20.98025,
+   "addr": "Towarowa 35",
+   "hours": "Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 12:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n10880536316",
    "name": "Tazza Kebab",
    "lat": 50.077326,
@@ -222,6 +559,16 @@
    ]
   },
   {
+   "id": "n10880875944",
+   "name": "Kebab Rafik",
+   "lat": 52.197106,
+   "lon": 20.977552,
+   "hours": "Mo-Sa 10:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n10911721653",
    "name": "Kebab u Pajdy",
    "lat": 50.022385,
@@ -229,6 +576,16 @@
    "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-23:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n10911843660",
+   "name": "Kebab",
+   "lat": 52.206538,
+   "lon": 20.969116,
+   "addr": "Karola Dickensa 17A",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -273,6 +630,34 @@
    ]
   },
   {
+   "id": "n10995329177",
+   "name": "Lumin Kebab",
+   "lat": 52.190174,
+   "lon": 20.83718,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n10998218204",
+   "name": "Berlin Doner Kebap",
+   "lat": 52.241686,
+   "lon": 20.933699,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11003427035",
+   "name": "Szef Kebab & Grill",
+   "lat": 52.150499,
+   "lon": 21.026576,
+   "addr": "Rotmistrza Witolda Pileckiego 69",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11010993907",
    "name": "Mama's Kebab & Tacos",
    "lat": 50.060304,
@@ -303,6 +688,142 @@
    ]
   },
   {
+   "id": "n11014316826",
+   "name": "Am Am Kebab",
+   "lat": 52.420984,
+   "lon": 20.927321,
+   "hours": "11:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11025479947",
+   "name": "Amigos Kebab",
+   "lat": 52.271716,
+   "lon": 20.934768,
+   "hours": "Mo-Sa 10:00-23:00; Su 10:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11028291412",
+   "name": "Chilli Kebab",
+   "lat": 52.305674,
+   "lon": 20.991803,
+   "hours": "Mo-Sa 11:00-22:00; Su,PH 12:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11028291413",
+   "name": "Lider Kebab",
+   "lat": 52.23816,
+   "lon": 21.148036,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11032032125",
+   "name": "Am Am Kebab",
+   "lat": 52.210803,
+   "lon": 20.797528,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11037332405",
+   "name": "Astana Kebab",
+   "lat": 52.23316,
+   "lon": 21.019746,
+   "addr": "Nowy Świat 28, Warszawa",
+   "hours": "Mo-Su 10:00-03:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11039353434",
+   "name": "Kebab Pan",
+   "lat": 52.27189,
+   "lon": 20.974118,
+   "addr": "Potocka 64, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11042029409",
+   "name": "Karabakh Kebab",
+   "lat": 52.321045,
+   "lon": 20.940519,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11043778102",
+   "name": "Samarkand Kebab",
+   "lat": 52.159132,
+   "lon": 21.020624,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11043802519",
+   "name": "Kura Warzyw",
+   "lat": 52.202229,
+   "lon": 21.020444,
+   "addr": "Jarosława Dąbrowskiego 15A",
+   "hours": "11:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11046179214",
+   "name": "Kobra Kebab",
+   "lat": 52.208426,
+   "lon": 21.053735,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11047001999",
+   "name": "Efez Express",
+   "lat": 52.228208,
+   "lon": 21.013367,
+   "addr": "Marszałkowska 84/92, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11047945474",
+   "name": "Mersin Kebab",
+   "lat": 52.272968,
+   "lon": 21.085079,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11047945486",
+   "name": "Planet Kebab",
+   "lat": 52.185296,
+   "lon": 20.992247,
+   "addr": "Konstruktorska 9",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11053150751",
    "name": "Smile Kebab",
    "lat": 51.732992,
@@ -310,6 +831,63 @@
    "hours": "Mo-Th 10:30-23:00; Fr 10:30-00:00; Sa 11:00-00:00; Su 11:00-22:30",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n11054525002",
+   "name": "Kemer Kebab",
+   "lat": 52.312798,
+   "lon": 21.06253,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11054525913",
+   "name": "Berlin Döner Kebap",
+   "lat": 52.23068,
+   "lon": 21.002287,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11056488607",
+   "name": "7 Dni",
+   "lat": 52.21445,
+   "lon": 20.973729,
+   "addr": "Rokosowska 8",
+   "hours": "11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11059061711",
+   "name": "RAMZES Kebap by TENDUR",
+   "lat": 52.223665,
+   "lon": 21.243807,
+   "hours": "Mo-Su 10:30 - 00:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11062935163",
+   "name": "Nancy Kebab",
+   "lat": 52.226091,
+   "lon": 21.066284,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11070221274",
+   "name": "Kebabchik",
+   "lat": 52.331517,
+   "lon": 20.952564,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -323,12 +901,61 @@
    ]
   },
   {
+   "id": "n11083872005",
+   "name": "KAZBEK Restauracja Gruzińska",
+   "lat": 52.060538,
+   "lon": 20.44905,
+   "hours": "Su-Th 12:00-21:00; Fr-Sa 12:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11084409798",
+   "name": "Kebab",
+   "lat": 52.258866,
+   "lon": 21.160577,
+   "addr": "Aleja Generała Antoniego Chruściela „Montera” 17",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11108318018",
    "name": "Antioch Doner",
    "lat": 41.331133,
    "lon": 19.812411,
    "areas": [
     "ab73634"
+   ]
+  },
+  {
+   "id": "n11109606192",
+   "name": "Yum Yum kebab",
+   "lat": 52.275818,
+   "lon": 20.92255,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11114766077",
+   "name": "Mahir Kebab",
+   "lat": 50.646898,
+   "lon": 20.284706,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n11128358358",
+   "name": "Kura Warzyw",
+   "lat": 52.258041,
+   "lon": 20.970518,
+   "addr": "Duchnicka 3, Warszawa",
+   "hours": "Mo-Su 11:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -343,6 +970,47 @@
    ]
   },
   {
+   "id": "n11153182710",
+   "name": "Nowy Kebab",
+   "lat": 52.160865,
+   "lon": 20.992583,
+   "addr": "Kłobucka 6C",
+   "hours": "Mo-Th 10:00-24:00; Fr-Su 10:00-01:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11153462808",
+   "name": "Shawa Hub",
+   "lat": 52.163222,
+   "lon": 20.992934,
+   "addr": "Kłobucka 8B",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11178818438",
+   "name": "Mir Kebab Grill",
+   "lat": 52.038681,
+   "lon": 20.860111,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1118690579",
+   "name": "Kebab King",
+   "lat": 52.254416,
+   "lon": 21.03772,
+   "addr": "Targowa 72, Warszawa",
+   "hours": "Mo-Sa 10:00-22:00; Su 10:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11190560939",
    "name": "Kawiory Park",
    "lat": 50.06808,
@@ -351,6 +1019,16 @@
    "hours": "Mo-Su 12:00-00:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11201649220",
+   "name": "Bafra Kebab",
+   "lat": 52.314618,
+   "lon": 21.194498,
+   "hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su,PH 10:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -365,6 +1043,26 @@
    ]
   },
   {
+   "id": "n11218118216",
+   "name": "Kebab Grand",
+   "lat": 52.342317,
+   "lon": 21.243861,
+   "hours": "Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su,PH 11:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11222978873",
+   "name": "Bafra",
+   "lat": 52.200944,
+   "lon": 20.89398,
+   "hours": "Mo-Sa 10:00-21:00; PH off",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11226791016",
    "name": "Kebab u Maria",
    "lat": 50.033474,
@@ -373,6 +1071,82 @@
    "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 14:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11246240746",
+   "name": "Kebab Salem",
+   "lat": 52.155406,
+   "lon": 20.794794,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11248560591",
+   "name": "Lwi Apetyt - kraftowy kebab i burger z miodem",
+   "lat": 52.211751,
+   "lon": 21.046747,
+   "hours": "12:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1126305783",
+   "name": "Sade Kebab",
+   "lat": 52.180463,
+   "lon": 21.026632,
+   "addr": "Bukowińska 12",
+   "hours": "Mo-Su 10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11267163330",
+   "name": "Daniel Kebab",
+   "lat": 52.173201,
+   "lon": 21.01934,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11274449390",
+   "name": "Barfa Kebab",
+   "lat": 52.410787,
+   "lon": 21.177471,
+   "hours": "Mo-Sa 10:00-21:00; Su,PH 12:00-18:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11305189083",
+   "name": "Kebab",
+   "lat": 52.109578,
+   "lon": 20.62172,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11314395264",
+   "name": "Green Chili",
+   "lat": 52.238294,
+   "lon": 21.051091,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11338983373",
+   "name": "Kreuzberg Kraft Kebap",
+   "lat": 50.870143,
+   "lon": 20.624087,
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -385,6 +1159,42 @@
    ]
   },
   {
+   "id": "n1137779248",
+   "name": "Kebab U Henia",
+   "lat": 52.079803,
+   "lon": 21.017079,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11379629789",
+   "name": "The Shark Kebab",
+   "lat": 52.182453,
+   "lon": 20.561575,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11384312425",
+   "name": "Ad Anatolia",
+   "lat": 52.165495,
+   "lon": 20.806673,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11394368654",
+   "name": "Ali Baba",
+   "lat": 52.400551,
+   "lon": 20.941109,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11412534455",
    "name": "Zahir Kebab",
    "lat": 51.775528,
@@ -393,6 +1203,24 @@
    "hours": "Mo-Sa 11:00-22:00; Su 12:00-22:00",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n11413645835",
+   "name": "Taste of Tureckie",
+   "lat": 52.218851,
+   "lon": 20.977272,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11419993359",
+   "name": "Karan Kebab",
+   "lat": 52.276287,
+   "lon": 20.922748,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -443,12 +1271,43 @@
    ]
   },
   {
+   "id": "n11491395352",
+   "name": "Harbi Kebab",
+   "lat": 52.183198,
+   "lon": 21.012335,
+   "addr": "Domaniewska 31, Warszawa",
+   "hours": "Mo-Sa 10:00-22:00; Su 09:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11495576821",
    "name": "Chic's",
    "lat": 41.326068,
    "lon": 19.803906,
    "areas": [
     "ab73634"
+   ]
+  },
+  {
+   "id": "n11505660963",
+   "name": "Kraft",
+   "lat": 52.249954,
+   "lon": 20.842035,
+   "hours": "Mo-Fr 10:00-21:00; Sa 11:00-21:00; Su 12:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11528995236",
+   "name": "Bangla",
+   "lat": 52.189682,
+   "lon": 20.888274,
+   "addr": "Kompanii AK „Kordian” 1B",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -490,6 +1349,15 @@
    ]
   },
   {
+   "id": "n11577689565",
+   "name": "Kebab",
+   "lat": 52.317228,
+   "lon": 21.165077,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11606168269",
    "name": "Mr Meat",
    "lat": 50.04496,
@@ -512,6 +1380,16 @@
    ]
   },
   {
+   "id": "n11614945518",
+   "name": "Kebab Kingdom",
+   "lat": 50.872639,
+   "lon": 20.624297,
+   "hours": "Mo-Su 10:00-00:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "n11627939867",
    "name": "Oyche Döner",
    "lat": 50.050804,
@@ -520,6 +1398,27 @@
    "hours": "Mo-Su 13:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11637754041",
+   "name": "Praski Kebab",
+   "lat": 52.247214,
+   "lon": 21.057217,
+   "addr": "Mińska 7, Warszawa",
+   "hours": "Su-Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11654797760",
+   "name": "Anisa Kebab & Grill",
+   "lat": 52.165702,
+   "lon": 20.804782,
+   "hours": "08:00-23:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -569,6 +1468,17 @@
    ]
   },
   {
+   "id": "n11708673769",
+   "name": "Younes Kebab",
+   "lat": 52.274157,
+   "lon": 20.961359,
+   "addr": "Leopolda Staffa 4, Warszawa",
+   "hours": "Mo-Sa 10:00-22:00; Su 10:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11742830630",
    "name": "Ajni",
    "lat": 41.339516,
@@ -589,6 +1499,15 @@
    ]
   },
   {
+   "id": "n11765839961",
+   "name": "Kebab Mido 24h",
+   "lat": 50.854752,
+   "lon": 20.567359,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "n11775251102",
    "name": "PePe Kebab",
    "lat": 51.752209,
@@ -597,6 +1516,26 @@
    "hours": "Tu-Su 11:00-end_of_meat",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n11777101055",
+   "name": "Younas Kebab",
+   "lat": 52.242344,
+   "lon": 21.073974,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11778682299",
+   "name": "Younas Kebab",
+   "lat": 52.241337,
+   "lon": 20.97724,
+   "addr": "Okopowa 33, Warszawa",
+   "hours": "Mo-Sa 10:00-23:00; Su 10:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -609,6 +1548,45 @@
    ]
   },
   {
+   "id": "n11795629619",
+   "name": "Bafra Kebab",
+   "lat": 52.166578,
+   "lon": 21.110584,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11800437203",
+   "name": "Galata Kebab & Tantuni",
+   "lat": 50.867136,
+   "lon": 20.634809,
+   "addr": "Plac Wolności 6, Kielce",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n11805532356",
+   "name": "Pizza & Kebab na Kieleckiej",
+   "lat": 50.86749,
+   "lon": 20.719867,
+   "hours": "Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 13:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n11822584040",
+   "name": "Tantuni",
+   "lat": 52.234405,
+   "lon": 20.969782,
+   "addr": "Wolska 50A",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11835522291",
    "name": "Kebab u Pajdy",
    "lat": 50.042201,
@@ -617,6 +1595,45 @@
    "hours": "Mo-Fr 11:00-21:00; Sa 12:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11851033676",
+   "name": "Lawaszama",
+   "lat": 52.173015,
+   "lon": 21.019416,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11851033681",
+   "name": "Lukman Kebab",
+   "lat": 52.172833,
+   "lon": 21.01935,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11851105058",
+   "name": "Midas",
+   "lat": 52.171923,
+   "lon": 21.018582,
+   "addr": "Puławska 246",
+   "hours": "Mo-Th 12:00-21:00; Fr-Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11854312778",
+   "name": "Kervan Kebab",
+   "lat": 52.132604,
+   "lon": 21.018694,
+   "hours": "10:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -649,12 +1666,50 @@
    ]
   },
   {
+   "id": "n11933029427",
+   "name": "Syta Buła",
+   "lat": 50.885007,
+   "lon": 20.637054,
+   "hours": "Mo-Th 11:00-22:00; Fr-Sa 12:00-23:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n11933283973",
+   "name": "Arian Kebab",
+   "lat": 52.182336,
+   "lon": 20.842576,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n11933718285",
    "name": "Berlin Döner Kebap",
    "lat": 50.054041,
    "lon": 19.95427,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11948345618",
+   "name": "Kebab King",
+   "lat": 52.334949,
+   "lon": 20.94118,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n11949916250",
+   "name": "Dionizos",
+   "lat": 52.289876,
+   "lon": 21.548785,
+   "hours": "Mo-Th 12:00-22:30;Fr-Sa 12:00-00:00;Su 14:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -665,6 +1720,45 @@
    "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su off",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n11987874037",
+   "name": "Kebab Radość",
+   "lat": 52.185193,
+   "lon": 21.186757,
+   "addr": "Wspomnień 40, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12002839893",
+   "name": "Sivas Kebab",
+   "lat": 52.222991,
+   "lon": 21.23092,
+   "addr": "Trakt Brzeski 52",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12031869628",
+   "name": "Kebab Haus Frankfurt",
+   "lat": 52.131373,
+   "lon": 20.971471,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12036192697",
+   "name": "City Food Point",
+   "lat": 50.872703,
+   "lon": 20.632665,
+   "hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -683,6 +1777,15 @@
    "lon": 19.456192,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n12057799456",
+   "name": "Prosiak Polski Kebab",
+   "lat": 52.155326,
+   "lon": 20.787478,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -741,6 +1844,34 @@
    ]
   },
   {
+   "id": "n12074255650",
+   "name": "Enfes Kebab",
+   "lat": 52.324276,
+   "lon": 21.067215,
+   "hours": "Mo-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12075039639",
+   "name": "Mavi Restaurant Kebab & Grill",
+   "lat": 52.217339,
+   "lon": 20.978905,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12081584748",
+   "name": "Yoka Kebab",
+   "lat": 52.281331,
+   "lon": 21.026508,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12101877939",
    "name": "Shawarma 31",
    "lat": 50.049388,
@@ -749,6 +1880,17 @@
    "hours": "Mo off; Tu-We,Su 14:00-22:00; Th 14:00-24:00; Fr-Sa 14:00-23:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12107973974",
+   "name": "Góry Smaku",
+   "lat": 52.223829,
+   "lon": 21.097387,
+   "addr": "Generała Tadeusza Bora-Komorowskiego 5A, Warszawa",
+   "hours": "Mo-Sa 11:00-21:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -762,12 +1904,73 @@
    ]
   },
   {
+   "id": "n12110078195",
+   "name": "Niku Craft Kebab",
+   "lat": 52.199821,
+   "lon": 20.892685,
+   "hours": "Mo-Sa 12:00-22:00; Su 12:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12111447720",
+   "name": "Kebab Big",
+   "lat": 52.338609,
+   "lon": 20.893475,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12111482158",
+   "name": "Chilli Kebab",
+   "lat": 52.338853,
+   "lon": 20.892458,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12113946903",
    "name": "Kebab Dawka Smaku",
    "lat": 50.26503,
    "lon": 19.460596,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12115573094",
+   "name": "Zarin Kebab",
+   "lat": 52.231798,
+   "lon": 20.959589,
+   "addr": "Wolska 91, Warszawa",
+   "hours": "Mo-We 10:00-03:00, Th-Su 10:00-04:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12119305151",
+   "name": "Shahi Kebab",
+   "lat": 52.292669,
+   "lon": 21.04431,
+   "addr": "Ludwika Kondratowicza 37, Warszawa",
+   "hours": "09:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12140567498",
+   "name": "Spicy Kebab",
+   "lat": 52.238931,
+   "lon": 20.987554,
+   "addr": "Żelazna 89",
+   "hours": "10:00-23:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -778,6 +1981,15 @@
    "addr": "Krakowska 126, Cianowice",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12157450529",
+   "name": "Darul Kebab",
+   "lat": 51.932437,
+   "lon": 21.304625,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -811,12 +2023,40 @@
    ]
   },
   {
+   "id": "n12195200773",
+   "name": "Qebs",
+   "lat": 52.34496,
+   "lon": 20.87371,
+   "hours": "Su-Th 12:00-21:00; Fr,Sa 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12205254937",
    "name": "Fenix",
    "lat": 51.744582,
    "lon": 19.438647,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n12208877633",
+   "name": "Antalya Kebap",
+   "lat": 50.874502,
+   "lon": 20.618612,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n12229365533",
+   "name": "Bafra Kebab",
+   "lat": 52.190547,
+   "lon": 20.927335,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -839,6 +2079,24 @@
    ]
   },
   {
+   "id": "n12255334730",
+   "name": "Bismillah Kebab",
+   "lat": 50.869738,
+   "lon": 20.632702,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n12259667046",
+   "name": "Younas Kebab",
+   "lat": 52.305275,
+   "lon": 20.931385,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12285386997",
    "name": "Kebab na Bronxie",
    "lat": 50.098426,
@@ -849,12 +2107,52 @@
    ]
   },
   {
+   "id": "n12291804480",
+   "name": "Baku Kebab",
+   "lat": 52.142868,
+   "lon": 21.055328,
+   "hours": "10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12297194123",
+   "name": "Ala ad-Din",
+   "lat": 50.869261,
+   "lon": 20.619082,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "n12298879776",
    "name": "Moza Kebab",
    "lat": 50.080057,
    "lon": 19.919108,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12311694489",
+   "name": "Doktor Kebab",
+   "lat": 52.226071,
+   "lon": 20.996414,
+   "addr": "Williama Heerleina Lindleya 16, Warszawa",
+   "hours": "Mo-Th,Su 10:00-24:00; Fr-Sa 10:00-02:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12312786444",
+   "name": "Skill Kebab",
+   "lat": 52.200039,
+   "lon": 20.936648,
+   "addr": "Jutrzenki 156",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -877,12 +2175,43 @@
    ]
   },
   {
+   "id": "n12341075296",
+   "name": "Bafra Kebab",
+   "lat": 52.093378,
+   "lon": 21.240956,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12351692427",
+   "name": "Dhaka Kebab",
+   "lat": 52.12251,
+   "lon": 20.682252,
+   "addr": "Królewska 61, Milanówek",
+   "hours": "Mo 09:00-02:00; Tu 09:00-23:00; We 09:00-02:00; Th 09:00-24:00; Fr-Su 09:00-02:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12382251788",
    "name": "Kebab",
    "lat": 50.379236,
    "lon": 19.758069,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12388276582",
+   "name": "Carat Kebab",
+   "lat": 52.064985,
+   "lon": 20.440891,
+   "addr": "Izy Zielińskiej 21B, Żyrardów",
+   "hours": "Mo 13:00-21:30; Tu-Th 12:00-21:30; Fr-Sa 12:00-22:30; Su 12:00-21:30",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -914,12 +2243,41 @@
    ]
   },
   {
+   "id": "n12430888664",
+   "name": "Kebab Zaitun",
+   "lat": 50.838819,
+   "lon": 20.658545,
+   "hours": "Mo-Su 09:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "n12433058764",
    "name": "Kebab",
    "lat": 51.773072,
    "lon": 19.458125,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n12451110269",
+   "name": "Ali Kebab",
+   "lat": 52.23687,
+   "lon": 20.966264,
+   "addr": "Górczewska 17C",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12451302330",
+   "name": "Kebab",
+   "lat": 50.882301,
+   "lon": 20.464839,
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -934,6 +2292,44 @@
    ]
   },
   {
+   "id": "n12463448716",
+   "name": "Takiego Woła Kebab",
+   "lat": 50.886805,
+   "lon": 20.579935,
+   "addr": "Jurajska 3, Kielce",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n12463899090",
+   "name": "Bafra Kebab",
+   "lat": 52.110458,
+   "lon": 20.648602,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12465026892",
+   "name": "Viet-Bistro-Kebab",
+   "lat": 52.322299,
+   "lon": 21.00741,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12466104843",
+   "name": "Fazir Kebab",
+   "lat": 52.147554,
+   "lon": 21.224523,
+   "addr": "Marszałka Józefa Piłsudskiego 40, Józefów",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12466115367",
    "name": "Diamond Kebab Miechów",
    "lat": 50.35585,
@@ -942,6 +2338,35 @@
    "hours": "Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 11:00-24:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12484549361",
+   "name": "Miss Doner Kraft Kebap",
+   "lat": 52.294235,
+   "lon": 21.027469,
+   "addr": "Ludwika Kondratowicza 11, Warszawa",
+   "hours": "Mo-Su 10:00-00:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12493952778",
+   "name": "Gold EA King Doner",
+   "lat": 52.430259,
+   "lon": 21.435008,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12493952781",
+   "name": "Mirchi Grill & Kebab",
+   "lat": 52.429998,
+   "lon": 21.434516,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -984,6 +2409,15 @@
    ]
   },
   {
+   "id": "n12582339420",
+   "name": "Erebuni Kebab",
+   "lat": 52.163499,
+   "lon": 20.80387,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12594066602",
    "name": "Tomas Food",
    "lat": 49.959775,
@@ -1005,12 +2439,58 @@
    ]
   },
   {
+   "id": "n12601940949",
+   "name": "Saf",
+   "lat": 52.430215,
+   "lon": 21.437489,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12606493670",
    "name": "Harbi Kebab",
    "lat": 51.749722,
    "lon": 19.4485,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n12612846016",
+   "name": "Mama Kebab",
+   "lat": 52.139935,
+   "lon": 21.059379,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12625894479",
+   "name": "Hot Chicken",
+   "lat": 52.129318,
+   "lon": 20.708864,
+   "hours": "Mo-Sa 09:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12630287856",
+   "name": "Imperium",
+   "lat": 52.255518,
+   "lon": 20.897685,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12630384514",
+   "name": "Alanya",
+   "lat": 52.172335,
+   "lon": 20.932278,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1034,6 +2514,17 @@
    ]
   },
   {
+   "id": "n1268253938",
+   "name": "Ayesha",
+   "lat": 52.23592,
+   "lon": 21.031863,
+   "addr": "Solec 44",
+   "hours": "Mo-Th 10:00-23:00; Fr 10:00-02:00; Sa 11:00-02:00; Su 11:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12705131701",
    "name": "Kebab u Drwala",
    "lat": 50.212112,
@@ -1041,6 +2532,17 @@
    "addr": "Centralna",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12736980101",
+   "name": "Am Am Kebab",
+   "lat": 52.233265,
+   "lon": 21.084721,
+   "addr": "Poligonowa 16",
+   "hours": "Mo-Su 11:00-21:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1066,6 +2568,24 @@
    ]
   },
   {
+   "id": "n12775755958",
+   "name": "Kebab u Pajdy",
+   "lat": 50.559062,
+   "lon": 20.050869,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n12775771613",
+   "name": "Bafra Kebab",
+   "lat": 50.562419,
+   "lon": 20.051433,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "n12779747492",
    "name": "Kebab u Pajdy",
    "lat": 50.041055,
@@ -1075,12 +2595,42 @@
    ]
   },
   {
+   "id": "n12779969101",
+   "name": "Desi Flame Kebab",
+   "lat": 52.171914,
+   "lon": 20.783655,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n12784185879",
    "name": "Fast Food Vollga",
    "lat": 41.313036,
    "lon": 19.433798,
    "areas": [
     "ab73634"
+   ]
+  },
+  {
+   "id": "n12814735576",
+   "name": "Azeri Kebab u Anvara",
+   "lat": 52.243882,
+   "lon": 21.083955,
+   "addr": "Giuseppe Garibaldiego 4, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12830152583",
+   "name": "Most Wanted Kebab",
+   "lat": 52.203966,
+   "lon": 20.96411,
+   "addr": "Władysława Korotyńskiego 23, Warszawa",
+   "hours": "Mo-Su 11:30-21:30",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1101,6 +2651,55 @@
    "hours": "Mo-Sa 11:00-21:00; Su 12:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n12839472345",
+   "name": "Afghan kebab",
+   "lat": 52.241355,
+   "lon": 21.297233,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12848236171",
+   "name": "Am Am Kebab",
+   "lat": 52.216173,
+   "lon": 21.316638,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12848842032",
+   "name": "Am Am Kebab",
+   "lat": 52.182208,
+   "lon": 21.288078,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1285589096",
+   "name": "Big Szef",
+   "lat": 52.236107,
+   "lon": 21.008495,
+   "addr": "Marszałkowska 138, Warszawa",
+   "hours": "10:00-01:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1286207676",
+   "name": "Tendur Kebap",
+   "lat": 52.131708,
+   "lon": 21.066414,
+   "addr": "Melchiora Wańkowicza 1",
+   "hours": "10:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1164,6 +2763,34 @@
    ]
   },
   {
+   "id": "n12941445585",
+   "name": "Nour Kebab",
+   "lat": 52.28987,
+   "lon": 21.110573,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12943589111",
+   "name": "Century Kebab",
+   "lat": 52.590768,
+   "lon": 20.805853,
+   "addr": "Młynarska 11, Nasielsk",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n12966745229",
+   "name": "Tandoori Curry & Kebab",
+   "lat": 52.256202,
+   "lon": 20.968009,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13004788921",
    "name": "Capitol",
    "lat": 41.340342,
@@ -1201,6 +2828,15 @@
    ]
   },
   {
+   "id": "n13034512712",
+   "name": "Halil Grill & Kebab House",
+   "lat": 52.185956,
+   "lon": 20.83918,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13035491114",
    "name": "Da Pietro STReat food & beer",
    "lat": 49.879369,
@@ -1232,6 +2868,92 @@
    ]
   },
   {
+   "id": "n13076788554",
+   "name": "Lotos",
+   "lat": 52.285182,
+   "lon": 20.939329,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13078629237",
+   "name": "Am Am Kebab",
+   "lat": 52.201585,
+   "lon": 20.417939,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13089890245",
+   "name": "Registan",
+   "lat": 52.239278,
+   "lon": 20.98281,
+   "addr": "Skwer Kardynała Stefana Wyszyńskiego 1",
+   "hours": "11:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13094850282",
+   "name": "Prosiak Polski Kebab",
+   "lat": 52.195945,
+   "lon": 20.880352,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13111014081",
+   "name": "Boss Kebab",
+   "lat": 52.284651,
+   "lon": 21.133209,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13144839397",
+   "name": "Kebab Mieszany Mieszany",
+   "lat": 52.288063,
+   "lon": 21.031513,
+   "addr": "Rembielińska 18, Warszawa",
+   "hours": "Su-Mo 12:00-22:00, Tu-Sa 11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13147199709",
+   "name": "Bongo Kebab",
+   "lat": 52.227407,
+   "lon": 21.037428,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13157681165",
+   "name": "Am Am Kebab",
+   "lat": 52.108293,
+   "lon": 20.967422,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13159831701",
+   "name": "Kebab ifri",
+   "lat": 52.12244,
+   "lon": 20.666982,
+   "addr": "Józefa Piłsudskiego 25",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13160076052",
    "name": "Kebab Sahib Style",
    "lat": 49.984062,
@@ -1247,6 +2969,35 @@
    "lon": 20.062286,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n13165595891",
+   "name": "Sultan Kebab",
+   "lat": 52.206297,
+   "lon": 20.971162,
+   "addr": "Karola Dickensa 14",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13165626681",
+   "name": "Bafra Kebab",
+   "lat": 50.880225,
+   "lon": 20.486945,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n1316957414",
+   "name": "Sapko",
+   "lat": 52.24319,
+   "lon": 20.993034,
+   "hours": "Mo-Sa 10:00-04:00; Su 10:00-02:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1270,12 +3021,60 @@
    ]
   },
   {
+   "id": "n13205148734",
+   "name": "Banditos Kebabitos",
+   "lat": 52.152686,
+   "lon": 20.922098,
+   "hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13240839329",
+   "name": "Bravo Kebab",
+   "lat": 52.335809,
+   "lon": 21.214515,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13247123613",
    "name": "Byczek",
    "lat": 50.094345,
    "lon": 20.008282,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n13247407294",
+   "name": "Kebab u Pajdy",
+   "lat": 50.897984,
+   "lon": 20.664229,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n13287791195",
+   "name": "Mama Kebab",
+   "lat": 52.157169,
+   "lon": 21.046777,
+   "hours": "Mo-Su 09:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13290707970",
+   "name": "An-Nur",
+   "lat": 52.237623,
+   "lon": 21.120708,
+   "addr": "Olszynki Grochowskiej 2B",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1286,6 +3085,37 @@
    "hours": "Mo-Su 09:00-02:00",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n13294594640",
+   "name": "Tashkent City Kebab",
+   "lat": 52.175202,
+   "lon": 21.07726,
+   "addr": "Wiertnicza 115",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13308201026",
+   "name": "Zahir Kebab",
+   "lat": 52.164546,
+   "lon": 21.068451,
+   "addr": "Aleja Rzeczypospolitej 23",
+   "hours": "10:30-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13308246800",
+   "name": "Mister Döner",
+   "lat": 52.168259,
+   "lon": 21.068975,
+   "addr": "Aleja Rzeczypospolitej 24D",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1313,6 +3143,15 @@
    "lon": 19.439083,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n13347900451",
+   "name": "Memoza Kebab",
+   "lat": 52.301767,
+   "lon": 21.156055,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1366,6 +3205,15 @@
    ]
   },
   {
+   "id": "n13390787552",
+   "name": "Moza Kebab",
+   "lat": 52.192577,
+   "lon": 20.947818,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13392682713",
    "name": "King Bar",
    "lat": 50.018169,
@@ -1415,6 +3263,15 @@
    ]
   },
   {
+   "id": "n13457023648",
+   "name": "Star",
+   "lat": 52.057316,
+   "lon": 20.969708,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13464380135",
    "name": "Znowu Kebab",
    "lat": 50.09915,
@@ -1433,12 +3290,71 @@
    ]
   },
   {
+   "id": "n13571642059",
+   "name": "Qebs",
+   "lat": 52.285314,
+   "lon": 20.940373,
+   "hours": "Mo-Sa 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13592194265",
    "name": "Kebab Kingdom",
    "lat": 49.982356,
    "lon": 20.067612,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n13607535039",
+   "name": "Kebabish",
+   "lat": 52.239638,
+   "lon": 20.941664,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13633797249",
+   "name": "Charcoal kebab & grill",
+   "lat": 52.319909,
+   "lon": 21.103379,
+   "addr": "Ignacego Jana Paderewskiego 4A, Marki",
+   "hours": "Mo-Su 12:00 - 22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13649355433",
+   "name": "Am Am Kebab",
+   "lat": 52.091139,
+   "lon": 21.050079,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13659919117",
+   "name": "VOLTA KEBAB",
+   "lat": 50.870813,
+   "lon": 20.652992,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n13668980001",
+   "name": "LAVAŞ DÖNER KEBAB",
+   "lat": 52.269932,
+   "lon": 20.949916,
+   "addr": "Władysława Broniewskiego 69, Warszawa",
+   "hours": "Mo-Su 09:30-00:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1461,12 +3377,31 @@
    ]
   },
   {
+   "id": "n13699108505",
+   "name": "Mama Kebab",
+   "lat": 52.185232,
+   "lon": 20.997253,
+   "addr": "Postępu 27",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n1370063846",
    "name": "Dian Kebab House",
    "lat": 50.074915,
    "lon": 20.034069,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n13719324893",
+   "name": "Lavaş Döner Kebab",
+   "lat": 52.27515,
+   "lon": 20.92283,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1497,6 +3432,24 @@
    ]
   },
   {
+   "id": "n13761162122",
+   "name": "Kebs",
+   "lat": 52.338188,
+   "lon": 21.182267,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13766751003",
+   "name": "Ababil Kebab & Grill",
+   "lat": 52.163976,
+   "lon": 20.806933,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13771572992",
    "name": "Before Craft",
    "lat": 50.125643,
@@ -1505,6 +3458,26 @@
    "hours": "Mo-Su 12:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n13782330401",
+   "name": "TwojaStacja",
+   "lat": 52.174011,
+   "lon": 21.020625,
+   "addr": "Wałbrzyska 48A/25 Lokal 25",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13786430404",
+   "name": "Evos kebab",
+   "lat": 52.324531,
+   "lon": 21.055601,
+   "addr": "Leona Berensona 12A",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1527,6 +3500,26 @@
    ]
   },
   {
+   "id": "n1383606584",
+   "name": "Lord Kebab",
+   "lat": 52.287506,
+   "lon": 21.074191,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13839560883",
+   "name": "Hatay",
+   "lat": 52.202415,
+   "lon": 21.044369,
+   "addr": "Chełmska 20A",
+   "hours": "11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13840870702",
    "name": "Tab Kebab",
    "lat": 51.775983,
@@ -1534,6 +3527,90 @@
    "addr": "Legionów 32",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n13850596997",
+   "name": "Sultan Kebab",
+   "lat": 50.872333,
+   "lon": 20.623637,
+   "addr": "Henryka Sienkiewicza 49, Kielce",
+   "hours": "Mo-Su 10:00-23:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n13852229961",
+   "name": "ASIA MAMA / SEVI KEBAB",
+   "lat": 50.880388,
+   "lon": 20.647949,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n13852229962",
+   "name": "VIRAL",
+   "lat": 50.880558,
+   "lon": 20.647587,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n13852608116",
+   "name": "Express Oriental / Sevi Kebab",
+   "lat": 50.876259,
+   "lon": 20.636338,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n13857672871",
+   "name": "Kebab Książenice",
+   "lat": 52.082196,
+   "lon": 20.691605,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13860995700",
+   "name": "Bengol Kebab",
+   "lat": 52.218781,
+   "lon": 20.963509,
+   "addr": "Aleje Jerozolimskie 144",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13861022330",
+   "name": "Kebab",
+   "lat": 52.218503,
+   "lon": 20.963651,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13861022331",
+   "name": "Bafra Kebab",
+   "lat": 52.217894,
+   "lon": 20.964071,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13872057893",
+   "name": "Master kebab & more",
+   "lat": 52.284633,
+   "lon": 21.125401,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1546,12 +3623,52 @@
    ]
   },
   {
+   "id": "n13888805028",
+   "name": "Kebab",
+   "lat": 52.22938,
+   "lon": 21.000266,
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13897076690",
+   "name": "Tandir",
+   "lat": 52.223614,
+   "lon": 20.928911,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n13899652405",
+   "name": "Na Łogniu",
+   "lat": 52.415541,
+   "lon": 21.186736,
+   "addr": "Konstytucji 3 Maja 9",
+   "hours": "Tu-Fr 09:00-22:00; Sa-Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n13902403113",
    "name": "Przystanek kebab",
    "lat": 50.076819,
    "lon": 20.039017,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n13948074229",
+   "name": "Arafat",
+   "lat": 52.32394,
+   "lon": 21.056869,
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1600,6 +3717,34 @@
    ]
   },
   {
+   "id": "n14041901979",
+   "name": "Kebs Kebab House",
+   "lat": 52.303415,
+   "lon": 21.160217,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14041903202",
+   "name": "Kebab King Hut",
+   "lat": 52.304096,
+   "lon": 21.161846,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1404326337",
+   "name": "Kebab Merhaba",
+   "lat": 52.322607,
+   "lon": 20.945421,
+   "addr": "Józefa Mehoffera",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n14046181982",
    "name": "Weźże kebsa",
    "lat": 50.080284,
@@ -1616,6 +3761,102 @@
    "lon": 19.4925,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n14059273655",
+   "name": "Kebab",
+   "lat": 52.101901,
+   "lon": 20.636894,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14063899101",
+   "name": "Imperium Kebab",
+   "lat": 52.224631,
+   "lon": 20.916103,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14077128402",
+   "name": "Kebabish",
+   "lat": 52.072303,
+   "lon": 20.69618,
+   "hours": "Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 11:00-23:00; Su 12:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14077316553",
+   "name": "Kosmo",
+   "lat": 52.204549,
+   "lon": 21.065165,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14077707264",
+   "name": "Bemowo Doner",
+   "lat": 52.239994,
+   "lon": 20.911915,
+   "addr": "Górczewska 200, Warszawa",
+   "hours": "Mo-Th 10:00-23:00; Fr-Sa 10:00-00:00; Su 10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14087045995",
+   "name": "Desi Flame",
+   "lat": 52.158363,
+   "lon": 20.789969,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14089477475",
+   "name": "AS Kebab",
+   "lat": 52.071328,
+   "lon": 20.700106,
+   "addr": "Mazowiecka 73, Marynin",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14097375696",
+   "name": "Kardamon",
+   "lat": 52.086039,
+   "lon": 21.11944,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1410197581",
+   "name": "Turkey Kebab | Pizza Italiana",
+   "lat": 52.074804,
+   "lon": 21.028348,
+   "hours": "Mo-Su 10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14118565602",
+   "name": "Corner Gemüse Kebab",
+   "lat": 52.226107,
+   "lon": 20.890619,
+   "hours": "Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1637,12 +3878,131 @@
    ]
   },
   {
+   "id": "n14144950668",
+   "name": "Chupan Kebab",
+   "lat": 52.169483,
+   "lon": 20.797791,
+   "hours": "10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14157645796",
+   "name": "Dhaka Kebab",
+   "lat": 52.085371,
+   "lon": 20.795556,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n14160133710",
    "name": "Nun Kebab Turecki",
    "lat": 50.095877,
    "lon": 19.997168,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n14163525156",
+   "name": "Bafra Kebab",
+   "lat": 52.229774,
+   "lon": 20.896566,
+   "addr": "Lazurowa 71, Warszawa",
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14163531837",
+   "name": "Am Am Kebab Bemowo",
+   "lat": 52.231525,
+   "lon": 20.895217,
+   "addr": "Batalionów Chłopskich 73, Warszawa",
+   "hours": "Mo-Sa 11:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14178366704",
+   "name": "Balkan Kebab",
+   "lat": 52.074181,
+   "lon": 21.021667,
+   "hours": "Mo-Fr 11:00-22:30; Sa 12:00-23:00; Su 13:00-22:30",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14189012052",
+   "name": "Dukela Kebab",
+   "lat": 52.161435,
+   "lon": 20.928456,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14203283368",
+   "name": "Marecki Klimat",
+   "lat": 52.334634,
+   "lon": 21.112095,
+   "addr": "Maksymiliana Małachowskiego 2, Marki",
+   "hours": "Mo-Su 11:00 - 21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14219670707",
+   "name": "Kebab",
+   "lat": 52.145798,
+   "lon": 21.063253,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14220001218",
+   "name": "Indus Kebab",
+   "lat": 52.131619,
+   "lon": 21.056491,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14222503689",
+   "name": "Bafra Kebab",
+   "lat": 52.232295,
+   "lon": 21.095123,
+   "addr": "Generała Augusta Emila Fieldorfa „Nila” 41, Warszawa",
+   "hours": "Mo-Sa 11:00-22:00; Su 11:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14248687894",
+   "name": "Lezel Kebab",
+   "lat": 52.159873,
+   "lon": 20.925998,
+   "hours": "Mo-Sa 10:00-22:00; Su 11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14251153720",
+   "name": "Mzuri Kebab",
+   "lat": 52.199043,
+   "lon": 20.88883,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1673,6 +4033,15 @@
    ]
   },
   {
+   "id": "n14295175199",
+   "name": "Kebabaro",
+   "lat": 52.154721,
+   "lon": 20.788092,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n14305675676",
    "name": "Nogor Kebab",
    "lat": 49.986396,
@@ -1682,12 +4051,68 @@
    ]
   },
   {
+   "id": "n14321720071",
+   "name": "Kebab",
+   "lat": 51.957117,
+   "lon": 21.534702,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14337227909",
+   "name": "Pizzeria Arturo",
+   "lat": 51.08379,
+   "lon": 20.391151,
+   "addr": "Miedzierza 65",
+   "hours": "Mo-Fr 11:00-22:00; Su 14:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n14338413371",
+   "name": "Kebab",
+   "lat": 52.276046,
+   "lon": 21.047044,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14340453254",
+   "name": "Krispy King",
+   "lat": 52.344938,
+   "lon": 21.242026,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n14349852901",
    "name": "Little Beirut",
    "lat": 51.765672,
    "lon": 19.454586,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n14372797921",
+   "name": "Mini Bar",
+   "lat": 52.320628,
+   "lon": 21.678621,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14381445118",
+   "name": "Smash'D Kebab",
+   "lat": 50.807383,
+   "lon": 20.624542,
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -1721,6 +4146,15 @@
    "hours": "Tu-Fr 11:00-21:00; Sa 12:00-21:00; Su 14:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n14464993731",
+   "name": "Mir Kebab",
+   "lat": 52.080685,
+   "lon": 21.01094,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1796,6 +4230,91 @@
    ]
   },
   {
+   "id": "n14492551248",
+   "name": "Shaad Kebab",
+   "lat": 52.218469,
+   "lon": 20.976312,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14498632792",
+   "name": "Am Am Kebab",
+   "lat": 52.09893,
+   "lon": 20.606642,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14507099192",
+   "name": "Kebab",
+   "lat": 52.379229,
+   "lon": 21.028691,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n14507225777",
+   "name": "Kebab",
+   "lat": 52.402008,
+   "lon": 20.929843,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1478854653",
+   "name": "Royal Kebab & Grill Bar",
+   "lat": 52.177961,
+   "lon": 20.841089,
+   "hours": "Mo-Su 09:30-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1489261255",
+   "name": "Kebab King",
+   "lat": 52.242893,
+   "lon": 20.992133,
+   "addr": "Aleja Jana Pawła II 41A, Warszawa",
+   "hours": "Mo-Fr 00:00-04:00,09:00-24:00; Sa-Su 00:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1491746833",
+   "name": "Kebab",
+   "lat": 52.31516,
+   "lon": 21.159215,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1505791036",
+   "name": "Kebab Wiatrak",
+   "lat": 52.186315,
+   "lon": 21.060712,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1626974760",
+   "name": "Kebab King",
+   "lat": 52.247567,
+   "lon": 20.912068,
+   "hours": "Mo-Su 09:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n1657365486",
    "name": "Kebab Księżyc",
    "lat": 50.135043,
@@ -1807,6 +4326,48 @@
    ]
   },
   {
+   "id": "n1704257081",
+   "name": "Kumpir & Kebab",
+   "lat": 52.274741,
+   "lon": 20.980331,
+   "addr": "Potocka 14, Warszawa",
+   "hours": "Mo-Su 09:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1707838282",
+   "name": "Pizza z pieca",
+   "lat": 52.028824,
+   "lon": 21.028691,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1750701705",
+   "name": "Döner Haus",
+   "lat": 52.26834,
+   "lon": 20.985703,
+   "addr": "Adama Mickiewicza 27, Warszawa",
+   "hours": "Mo-Th,Su 10:00-24:00; Fr-Sa 10:00-01:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1761184918",
+   "name": "Spicy Kebab & Grill",
+   "lat": 52.220231,
+   "lon": 20.984164,
+   "addr": "Grójecka 34",
+   "hours": "PH,Mo-Su 10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n1772918177",
    "name": "Kebab",
    "lat": 51.660551,
@@ -1814,6 +4375,17 @@
    "addr": "Pabianice",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n1774762822",
+   "name": "Sapko",
+   "lat": 52.234056,
+   "lon": 20.968165,
+   "addr": "Wolska 50A, Warszawa",
+   "hours": "Mo 10:00-21:00; Tu-Sa 10:00-23:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1828,6 +4400,15 @@
    ]
   },
   {
+   "id": "n1777831739",
+   "name": "Rami Kebab",
+   "lat": 52.271686,
+   "lon": 20.970868,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n1781858248",
    "name": "Antalya",
    "lat": 50.142323,
@@ -1839,6 +4420,27 @@
    ]
   },
   {
+   "id": "n1783313985",
+   "name": "Layla Kebab",
+   "lat": 52.291365,
+   "lon": 21.01987,
+   "hours": "Mo-Fr 09:30-24:00, Sa,Su 10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1783600523",
+   "name": "ENES Kebab",
+   "lat": 52.29347,
+   "lon": 21.034023,
+   "addr": "Ludwika Kondratowicza 25, Warszawa",
+   "hours": "Mo-Su 09:00-06:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n1794796397",
    "name": "Scarabeus",
    "lat": 51.62374,
@@ -1846,6 +4448,17 @@
    "addr": "Aleja Jana Pawła II 113",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n1795363605",
+   "name": "Hamsa Grill",
+   "lat": 52.221937,
+   "lon": 20.98564,
+   "addr": "Grójecka 20C, Warszawa",
+   "hours": "Mo-Sa 10:00-23:00; Su 11:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1877,12 +4490,42 @@
    ]
   },
   {
+   "id": "n1857068889",
+   "name": "Kebab King",
+   "lat": 52.224059,
+   "lon": 21.092587,
+   "hours": "Mo-Su 10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n1860123170",
+   "name": "Bar Kebab",
+   "lat": 52.126497,
+   "lon": 20.761137,
+   "addr": "Natalińska 23A, Otrębusy",
+   "hours": "Mo-Fr 10:00-19:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n1862001165",
    "name": "Ali Baba",
    "lat": 50.063425,
    "lon": 19.931724,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n1863321468",
+   "name": "Best Kebab",
+   "lat": 52.258577,
+   "lon": 20.897151,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1919,12 +4562,42 @@
    ]
   },
   {
+   "id": "n2025246662",
+   "name": "Kebab Masha",
+   "lat": 52.238746,
+   "lon": 20.904469,
+   "addr": "Górczewska 231, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2054435223",
+   "name": "Harbi Kebab",
+   "lat": 52.177846,
+   "lon": 20.94501,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n2121252242",
    "name": "Tandoor",
    "lat": 50.050611,
    "lon": 19.951453,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n2203276441",
+   "name": "Aden",
+   "lat": 52.22934,
+   "lon": 21.000289,
+   "addr": "Chmielna 98",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1947,6 +4620,24 @@
    ]
   },
   {
+   "id": "n2400984041",
+   "name": "Numan Kebab",
+   "lat": 52.058764,
+   "lon": 20.857823,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2429073425",
+   "name": "Kebab",
+   "lat": 52.198071,
+   "lon": 20.61688,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n2441942449",
    "name": "Kebab Istambuł",
    "lat": 49.97408,
@@ -1955,6 +4646,25 @@
    "areas": [
     "a1",
     "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n247458173",
+   "name": "Wiatrak Kebab",
+   "lat": 52.245188,
+   "lon": 21.082592,
+   "hours": "Mo-Fr 11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n248207267",
+   "name": "Wiatrak Kebab",
+   "lat": 52.243652,
+   "lon": 21.094237,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -1985,6 +4695,68 @@
    ]
   },
   {
+   "id": "n2535770633",
+   "name": "Hakan Kebab",
+   "lat": 52.156933,
+   "lon": 21.036122,
+   "hours": "Mo 11:00-24:00; Tu-Fr 00:00-01:00,11:00-24:00; Sa,Su 00:00-03:00,11:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2546190771",
+   "name": "Twoja Stacja",
+   "lat": 52.157581,
+   "lon": 21.03361,
+   "addr": "Aleja Komisji Edukacji Narodowej 88",
+   "hours": "Mo-Su 11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2547511842",
+   "name": "Kabul Kebab",
+   "lat": 52.23572,
+   "lon": 20.939045,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2547866125",
+   "name": "Tamli Kebap",
+   "lat": 52.142872,
+   "lon": 21.045209,
+   "hours": "Mo-Su 10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2547948853",
+   "name": "Adana",
+   "lat": 52.138741,
+   "lon": 21.054835,
+   "addr": "Belgradzka 21A",
+   "hours": "Mo-Th 10:00-24:00; Fr-Sa 10:00-02:00; Su 11:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n255110165",
+   "name": "Dubaj",
+   "lat": 52.207033,
+   "lon": 21.006017,
+   "addr": "Rakowiecka 43A, Warszawa",
+   "hours": "09:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n2551330963",
    "name": "Ali Baba Kebab",
    "lat": 50.067393,
@@ -2002,6 +4774,35 @@
    "hours": "24/7",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n2560888790",
+   "name": "Kebab Souse",
+   "lat": 50.851663,
+   "lon": 19.966037,
+   "addr": "Plac Wolności 16, Włoszczowa",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n2583099448",
+   "name": "Afghan Boys Kebab",
+   "lat": 52.161606,
+   "lon": 21.037454,
+   "addr": "Wojciecha Bogumiła Jastrzębowskiego 24",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2599029229",
+   "name": "Berber",
+   "lat": 52.103965,
+   "lon": 20.625926,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2045,6 +4846,67 @@
    ]
   },
   {
+   "id": "n267797377",
+   "name": "Boho Kebab",
+   "lat": 52.237156,
+   "lon": 21.119181,
+   "addr": "Jubilerska 10, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n275068916",
+   "name": "Damascus",
+   "lat": 52.285093,
+   "lon": 21.100678,
+   "hours": "Mo-Sa 09:00-24:00; Su 10:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2756331208",
+   "name": "Mahir",
+   "lat": 50.641412,
+   "lon": 20.301742,
+   "addr": "Prosta 2, Jędrzejów",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n2779609749",
+   "name": "Bay Kraft Kebab",
+   "lat": 52.206868,
+   "lon": 21.008849,
+   "addr": "Aleja Niepodległości 156, Warszawa",
+   "hours": "10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2781676543",
+   "name": "Sorani",
+   "lat": 52.184352,
+   "lon": 21.18785,
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n280796879",
+   "name": "Sizzle",
+   "lat": 52.248096,
+   "lon": 21.045648,
+   "addr": "Targowa 1, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n2823508441",
    "name": "Turcja Kebab",
    "lat": 49.827838,
@@ -2053,6 +4915,45 @@
    "areas": [
     "a1",
     "ac5cd1a"
+   ]
+  },
+  {
+   "id": "n2848556665",
+   "name": "Sorani",
+   "lat": 52.322496,
+   "lon": 20.945318,
+   "addr": "Józefa Mehoffera 26, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2880771884",
+   "name": "Kebab",
+   "lat": 51.902466,
+   "lon": 21.079058,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2892155823",
+   "name": "Kebs",
+   "lat": 52.20149,
+   "lon": 20.41593,
+   "addr": "Lipowa 1, Teresin",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n2931457921",
+   "name": "Kebab Super King",
+   "lat": 52.202036,
+   "lon": 21.036019,
+   "hours": "10:00-02:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2065,6 +4966,27 @@
    ]
   },
   {
+   "id": "n309749927",
+   "name": "Byblos",
+   "lat": 52.253935,
+   "lon": 21.036119,
+   "addr": "Targowa 70, Warszawa",
+   "hours": "09:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n316632523",
+   "name": "Balbinka",
+   "lat": 52.225254,
+   "lon": 20.992423,
+   "addr": "Aleje Jerozolimskie 119, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n3169261237",
    "name": "Arif Kebab & Restaurant",
    "lat": 50.140412,
@@ -2072,6 +4994,44 @@
    "addr": "Aleja Henryka 33, Chrzanów",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n3193699762",
+   "name": "Kebab",
+   "lat": 52.377823,
+   "lon": 21.02944,
+   "addr": "Jana Kazimierza 395, Rembelszczyzna",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3231565169",
+   "name": "Falafel Żudi",
+   "lat": 52.237895,
+   "lon": 21.051291,
+   "hours": "Mo-Sa 11:00-21:00; Su 12:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3231565174",
+   "name": "Aladdin Kebab",
+   "lat": 52.238073,
+   "lon": 21.051205,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3231565175",
+   "name": "Saski Głód",
+   "lat": 52.237994,
+   "lon": 21.051242,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2095,12 +5055,51 @@
    ]
   },
   {
+   "id": "n3271562509",
+   "name": "Gorani",
+   "lat": 52.258413,
+   "lon": 20.994772,
+   "addr": "Zygmunta Słomińskiego 6, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3288271241",
+   "name": "Ariana Kebab & Grill",
+   "lat": 52.31955,
+   "lon": 20.958025,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n3375409652",
    "name": "Ciro",
    "lat": 50.064123,
    "lon": 19.942078,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n339172881",
+   "name": "Pita Bros",
+   "lat": 52.231974,
+   "lon": 21.016498,
+   "addr": "Bracka 22, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3419933776",
+   "name": "Kebab Dukela",
+   "lat": 52.276885,
+   "lon": 20.946568,
+   "hours": "Mo-Su 09:00-05:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2123,6 +5122,56 @@
    "hours": "Mo-Th 11:00-23:00, Fr-Sa 11:00-00:00, Su 12:00-22:00",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n3460004410",
+   "name": "Amigo",
+   "lat": 50.560768,
+   "lon": 20.057496,
+   "addr": "1000-lecia 25, Sędziszów",
+   "hours": "Mo-Sa 10:00-22:00;Su 15:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n3461444285",
+   "name": "Alibaba",
+   "lat": 52.225578,
+   "lon": 21.013755,
+   "addr": "Marszałkowska 83",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3542167726",
+   "name": "Bałkan",
+   "lat": 52.093669,
+   "lon": 21.118029,
+   "hours": "Mo-Sa 10:00+; Su 11:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n356994407",
+   "name": "Kebab",
+   "lat": 52.223972,
+   "lon": 21.096693,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3710561770",
+   "name": "Kebab Geo Roll",
+   "lat": 52.274749,
+   "lon": 21.080169,
+   "hours": "Mo-Su 12:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2176,12 +5225,91 @@
    ]
   },
   {
+   "id": "n3858473659",
+   "name": "Basima Kebab",
+   "lat": 51.980678,
+   "lon": 20.837368,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n386204582",
+   "name": "Cedros",
+   "lat": 52.252718,
+   "lon": 21.030861,
+   "addr": "Floriańska 14",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3867609975",
+   "name": "Zahir Kebab",
+   "lat": 52.180303,
+   "lon": 21.056477,
+   "hours": "Mo-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 11:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n3870453040",
    "name": "Kebab",
    "lat": 50.056383,
    "lon": 19.928997,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n395416771",
+   "name": "Kebab",
+   "lat": 52.234409,
+   "lon": 21.033308,
+   "addr": "Solec 81b, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3959214096",
+   "name": "Doner Kebab Alanya",
+   "lat": 52.168481,
+   "lon": 20.994275,
+   "hours": "Mo-Fr 10:00-22:00; Sa 11:00-22:00; Su 11:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3960094185",
+   "name": "Smak Kebab",
+   "lat": 52.160477,
+   "lon": 20.804743,
+   "hours": "Mo-Su 10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3980723874",
+   "name": "Tendur",
+   "lat": 52.232057,
+   "lon": 21.013696,
+   "addr": "Chmielna 27/31",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n3983135023",
+   "name": "Kebab King",
+   "lat": 52.23241,
+   "lon": 21.019791,
+   "addr": "Nowy Świat 19, Warszawa",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2215,6 +5343,76 @@
    ]
   },
   {
+   "id": "n4045882665",
+   "name": "Kebab Aisha",
+   "lat": 52.246297,
+   "lon": 20.85507,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4046831853",
+   "name": "Alibaba Kebab",
+   "lat": 52.235742,
+   "lon": 21.008744,
+   "addr": "Marszałkowska 138",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4046831858",
+   "name": "Gemüse Haus Kebab",
+   "lat": 52.235681,
+   "lon": 21.008777,
+   "addr": "Marszałkowska 136",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4057984594",
+   "name": "Smak Kebab",
+   "lat": 52.14234,
+   "lon": 20.716683,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4057984625",
+   "name": "Jamiah Kebab",
+   "lat": 52.142477,
+   "lon": 20.716369,
+   "addr": "Rynek 5, Brwinów",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4088979458",
+   "name": "Maraga",
+   "lat": 52.165219,
+   "lon": 20.806759,
+   "addr": "Tadeusza Kościuszki 7, Pruszków",
+   "hours": "Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4095781391",
+   "name": "Baku Kebab",
+   "lat": 52.162907,
+   "lon": 21.070975,
+   "addr": "Aleja Rzeczypospolitej 12",
+   "hours": "10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n4102395492",
    "name": "Kebap Fenix Express",
    "lat": 51.803439,
@@ -2223,6 +5421,56 @@
    "hours": "Mo-Su 11:00-21:00",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n410506763",
+   "name": "Kebab",
+   "lat": 52.205964,
+   "lon": 20.915707,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n410506764",
+   "name": "Salema",
+   "lat": 52.205679,
+   "lon": 20.915425,
+   "addr": "Bolesława Chrobrego 2",
+   "hours": "09:00-01:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4142403519",
+   "name": "Przystanek 521",
+   "lat": 52.160227,
+   "lon": 21.210873,
+   "addr": "Młoda 15, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4161764259",
+   "name": "Eid Kebab",
+   "lat": 52.220232,
+   "lon": 21.01284,
+   "addr": "Jana i Jędrzeja Śniadeckich 23, Warszawa",
+   "hours": "Su-Sa 09:00-00:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n416184236",
+   "name": "Kebabland",
+   "lat": 52.158609,
+   "lon": 20.924726,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2237,12 +5485,65 @@
    ]
   },
   {
+   "id": "n4176043109",
+   "name": "Czarny Wilk",
+   "lat": 52.229835,
+   "lon": 20.979668,
+   "addr": "Prosta 70, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4237707498",
+   "name": "Gorani - Tandoor & Kraft Kebab",
+   "lat": 52.280341,
+   "lon": 21.134425,
+   "addr": "Powstańców 33, Ząbki",
+   "hours": "Mo-Sa 10:00-23:00; Su 11:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4259602237",
+   "name": "Naan Kebab",
+   "lat": 52.194918,
+   "lon": 21.002267,
+   "addr": "Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n4262413156",
    "name": "Zahir Kebab",
    "lat": 51.77453,
    "lon": 19.451979,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n4264946809",
+   "name": "Kebabista",
+   "lat": 51.980613,
+   "lon": 21.216585,
+   "addr": "Dominikańska 3, Góra Kalwaria",
+   "hours": "Mo-Sa 10:00-21:00; Su 12:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n426709853",
+   "name": "Dubai",
+   "lat": 52.220433,
+   "lon": 21.011994,
+   "addr": "Lwowska 1",
+   "hours": "09:00-21:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2256,6 +5557,47 @@
    ]
   },
   {
+   "id": "n4362108925",
+   "name": "Kasab Kebab",
+   "lat": 52.250162,
+   "lon": 20.918603,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4370378437",
+   "name": "Moza Kebab",
+   "lat": 52.218922,
+   "lon": 21.018785,
+   "addr": "Marszałkowska 28",
+   "hours": "Su-Th 11:30-00:30, Fr,Sa 11:30-02:30",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4387346115",
+   "name": "Patila",
+   "lat": 52.233989,
+   "lon": 21.000973,
+   "addr": "Świętokrzyska 34, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4395500048",
+   "name": "Fenicja",
+   "lat": 52.234395,
+   "lon": 21.003173,
+   "addr": "Świętokrzyska 32, Warszawa",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n4420706661",
    "name": "Phenix",
    "lat": 51.757702,
@@ -2264,6 +5606,25 @@
    "hours": "Mo-Th,Su 11:00-21:00; Fr-Sa 11:00-22:00",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n4429738489",
+   "name": "Kebab Habiba",
+   "lat": 52.267342,
+   "lon": 20.947371,
+   "addr": "Generała Klemensa Stanisława Rudnickiego 10, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4429963090",
+   "name": "Kebab",
+   "lat": 52.275085,
+   "lon": 20.939241,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2287,6 +5648,16 @@
    ]
   },
   {
+   "id": "n4465397105",
+   "name": "Kebab Almedina",
+   "lat": 51.867413,
+   "lon": 20.865686,
+   "addr": "Armii Krajowej, Grójec",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n4476228291",
    "name": "Zahir Kebab",
    "lat": 51.757415,
@@ -2307,6 +5678,17 @@
    ]
   },
   {
+   "id": "n4505025190",
+   "name": "Chata Wariatta",
+   "lat": 52.26952,
+   "lon": 21.058401,
+   "addr": "Gorzykowska 5",
+   "hours": "Mo-Sa 11:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n4511680075",
    "name": "Lion Kebab",
    "lat": 50.039875,
@@ -2314,6 +5696,16 @@
    "addr": "Kapelanka 15, Kraków",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n4516091990",
+   "name": "Kebab Kaszmir",
+   "lat": 52.105736,
+   "lon": 21.260632,
+   "hours": "Mo-Fr 10:00-23:00; Sa 10:00-24:00; Su 10:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2342,6 +5734,101 @@
    "lon": 19.805537,
    "areas": [
     "ab73634"
+   ]
+  },
+  {
+   "id": "n4548105778",
+   "name": "Lukma",
+   "lat": 52.238622,
+   "lon": 20.942594,
+   "hours": "Su-Th 10:00-24:00, Fr,Sa 10:00-01:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4574038931",
+   "name": "Miss Döner",
+   "lat": 52.241717,
+   "lon": 20.994412,
+   "addr": "Aleja „Solidarności” 117, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4603724689",
+   "name": "Bałkan Grill",
+   "lat": 52.239677,
+   "lon": 21.083036,
+   "hours": "Mo-Fr 11:00-21:00; Sa,Su 12:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n461166223",
+   "name": "Fenicja",
+   "lat": 52.235176,
+   "lon": 21.053285,
+   "addr": "Francuska 31, Warszawa",
+   "hours": "09:00+",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n461166234",
+   "name": "Fenicja",
+   "lat": 52.236217,
+   "lon": 21.052635,
+   "addr": "Francuska 41, Warszawa",
+   "hours": "09:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4625773846",
+   "name": "Miss Döner Kebap",
+   "lat": 52.275065,
+   "lon": 20.962501,
+   "addr": "Stefana Żeromskiego 1, Warszawa",
+   "hours": "Mo-Su 10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4716250885",
+   "name": "Kafroun Kebab",
+   "lat": 52.229034,
+   "lon": 20.967977,
+   "addr": "Marcina Kasprzaka 24A",
+   "hours": "Mo-Su 09:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4742787939",
+   "name": "Hahi Kebab",
+   "lat": 52.24582,
+   "lon": 21.07938,
+   "addr": "Grochowska 250, Warszawa",
+   "hours": "10:00+",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4747670931",
+   "name": "Ankara Kebab",
+   "lat": 52.175347,
+   "lon": 21.000256,
+   "addr": "Obrzeżna 7A",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2395,6 +5882,35 @@
    ]
   },
   {
+   "id": "n4814829252",
+   "name": "Salam Kebab",
+   "lat": 52.239152,
+   "lon": 20.941431,
+   "addr": "Górczewska 123",
+   "hours": "Mo-Th,Su 10:00-24:00; Fr-Sa 10:00-02:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4826653721",
+   "name": "Sultan kebab",
+   "lat": 51.976774,
+   "lon": 20.527481,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4849602258",
+   "name": "Piekiełko",
+   "lat": 51.973733,
+   "lon": 20.513793,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n4884185911",
    "name": "U Szwagra",
    "lat": 50.079523,
@@ -2403,6 +5919,17 @@
    "hours": "24/7",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n4906115422",
+   "name": "Kumpir & Kebab",
+   "lat": 52.280321,
+   "lon": 21.130802,
+   "addr": "Powstańców 27, Ząbki",
+   "hours": "Mo-Su 10:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2424,6 +5951,39 @@
    ]
   },
   {
+   "id": "n4911004322",
+   "name": "House Kebab & Pizza",
+   "lat": 52.282725,
+   "lon": 20.973348,
+   "addr": "Klaudyny 26, Warszawa",
+   "hours": "Mo-Su 09:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4936967664",
+   "name": "Vebap",
+   "lat": 52.232736,
+   "lon": 21.017005,
+   "addr": "Chmielna 11, Warszawa",
+   "hours": "Mo-Th 12:00-23:00; Fr 12:00-01:00; Sa 13:00-01:00; Su 13:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n4937360290",
+   "name": "Kebab u Memo",
+   "lat": 52.104829,
+   "lon": 20.626156,
+   "addr": "Tadeusza Kościuszki 8a, Grodzisk Mazowiecki",
+   "hours": "Mo-Sa 10:00-22:00; Su 11:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n4991239051",
    "name": "Faraon",
    "lat": 50.057918,
@@ -2439,6 +5999,35 @@
    "lon": 19.345392,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n5052146021",
+   "name": "Viet bistro kebab",
+   "lat": 52.289751,
+   "lon": 20.931009,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5059394116",
+   "name": "Aladin",
+   "lat": 52.179519,
+   "lon": 21.02328,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5060114978",
+   "name": "Kebabus",
+   "lat": 52.195039,
+   "lon": 20.874109,
+   "addr": "Stanisława Wojciechowskiego 33, Warszawa",
+   "hours": "Mo-Sa 10:00-22:00; Su 11:00-21:00; PH off",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2463,12 +6052,73 @@
    ]
   },
   {
+   "id": "n5075240438",
+   "name": "Maybest Kebab",
+   "lat": 52.233208,
+   "lon": 20.981072,
+   "addr": "Grzybowska 90",
+   "hours": "Mo-Th 10:00-22:00; Fr-Su 11:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5079312383",
+   "name": "Spicy Kebab & Grill",
+   "lat": 52.294849,
+   "lon": 21.103875,
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5106026249",
+   "name": "Arianos Kebab",
+   "lat": 52.31823,
+   "lon": 20.966984,
+   "hours": "Mo-Sa 10:00-22:00; Su 10:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n5111037120",
    "name": "U Wiśni",
    "lat": 50.046021,
    "lon": 19.966088,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n5191505383",
+   "name": "Kebab King",
+   "lat": 52.187332,
+   "lon": 20.899725,
+   "hours": "Mo-Sa 09:30-24:00; Su 09:30-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5194804386",
+   "name": "Kebab King",
+   "lat": 52.256902,
+   "lon": 20.983859,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5210817737",
+   "name": "Ahura",
+   "lat": 52.203867,
+   "lon": 20.969625,
+   "addr": "Grójecka 128B",
+   "hours": "11:00-21:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2503,6 +6153,17 @@
    ]
   },
   {
+   "id": "n5396295429",
+   "name": "Taymour Kebab",
+   "lat": 52.511521,
+   "lon": 21.06965,
+   "addr": "Pułtuska 24, Serock",
+   "hours": "Mo-Sa 10:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n5403273947",
    "name": "Gastro Kebab",
    "lat": 49.854581,
@@ -2513,6 +6174,36 @@
    ]
   },
   {
+   "id": "n5455231319",
+   "name": "Tendur",
+   "lat": 52.236507,
+   "lon": 21.052441,
+   "addr": "Francuska 45",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5538682444",
+   "name": "Kaya Kebab",
+   "lat": 52.173684,
+   "lon": 21.019398,
+   "addr": "Aleja Lotników 2A, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5562318521",
+   "name": "Kebab 7 Star",
+   "lat": 52.103466,
+   "lon": 21.297042,
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n5562435721",
    "name": "Zgara Familjare",
    "lat": 41.334392,
@@ -2520,6 +6211,47 @@
    "addr": "Rruga Xhanfize Keko",
    "areas": [
     "ab73634"
+   ]
+  },
+  {
+   "id": "n5593972169",
+   "name": "Kebab King",
+   "lat": 52.102514,
+   "lon": 21.263211,
+   "hours": "Mo-Th 09:00-24:00, Fr,Sa 09:00-02:00, Su 10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5605300226",
+   "name": "Let's Eat Kebab",
+   "lat": 52.252367,
+   "lon": 21.038247,
+   "addr": "Ząbkowska 2, Warszawa",
+   "hours": "12:00+",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5613776411",
+   "name": "Praski Kebab",
+   "lat": 52.131453,
+   "lon": 21.056495,
+   "hours": "Mo-Th,Su 12:00-21:00; Fr-Sa 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5734441337",
+   "name": "Amit Kebab",
+   "lat": 52.107728,
+   "lon": 21.2603,
+   "hours": "Mo-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 12:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2542,12 +6274,43 @@
    ]
   },
   {
+   "id": "n5819840416",
+   "name": "Namaste kebab",
+   "lat": 50.520908,
+   "lon": 20.526257,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "n5849692185",
    "name": "Sevi Kebab",
    "lat": 50.028562,
    "lon": 19.95301,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n586339627",
+   "name": "Black King's Kebab",
+   "lat": 52.229426,
+   "lon": 21.014092,
+   "addr": "Nowogrodzka 22, Warszawa",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n5902982339",
+   "name": "Kebab Bajka",
+   "lat": 52.23578,
+   "lon": 21.008721,
+   "addr": "Marszałkowska 138",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2560,6 +6323,26 @@
    ]
   },
   {
+   "id": "n6018487486",
+   "name": "Vektor Kebab",
+   "lat": 52.249274,
+   "lon": 21.009039,
+   "addr": "Jana Kilińskiego 1, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6061124000",
+   "name": "Kebab Assala",
+   "lat": 52.131902,
+   "lon": 21.340313,
+   "addr": "Andrzeja Sołtana, Otwock",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n6126450799",
    "name": "Zahir Kebab",
    "lat": 51.744807,
@@ -2568,6 +6351,16 @@
    "hours": "Su-Th 10:00-23:30; Fr-Sa 10:00-00:30",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n6197822645",
+   "name": "Lider Kebab",
+   "lat": 52.28958,
+   "lon": 20.931381,
+   "addr": "Jana Kasprowicza 119",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2592,6 +6385,16 @@
    ]
   },
   {
+   "id": "n6248027942",
+   "name": "Kebabus",
+   "lat": 52.205119,
+   "lon": 20.882103,
+   "hours": "Mo-Sa 10:00-22:00; Su 11:00-21:00; PH off",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n6280810900",
    "name": "Kebab All Sahara",
    "lat": 51.724719,
@@ -2612,12 +6415,30 @@
    ]
   },
   {
+   "id": "n6377960491",
+   "name": "Kebab „Tik-Tak”",
+   "lat": 52.338679,
+   "lon": 21.200422,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n6398264762",
    "name": "Kebab Salim",
    "lat": 51.819207,
    "lon": 19.431857,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n6421838864",
+   "name": "Kebab Saray",
+   "lat": 50.872592,
+   "lon": 20.622981,
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -2640,12 +6461,49 @@
    ]
   },
   {
+   "id": "n6442999385",
+   "name": "MALIK Kebab",
+   "lat": 52.195715,
+   "lon": 20.611619,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6497283186",
+   "name": "Shawarma Jaff Tel Aviv",
+   "lat": 52.295709,
+   "lon": 20.931946,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6497283190",
+   "name": "Savi Kebab",
+   "lat": 52.29567,
+   "lon": 20.931838,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n6502548132",
    "name": "Fast Kebab",
    "lat": 50.064581,
    "lon": 19.944974,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6545623337",
+   "name": "Baran Kebap",
+   "lat": 52.244267,
+   "lon": 21.08623,
+   "addr": "Grochowska 207",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2659,12 +6517,52 @@
    ]
   },
   {
+   "id": "n6574306241",
+   "name": "Astana Kebab",
+   "lat": 52.214691,
+   "lon": 21.021248,
+   "addr": "Marszałkowska 6",
+   "hours": "09:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n6589454559",
    "name": "Street Food Mania",
    "lat": 50.139297,
    "lon": 19.450139,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6593087830",
+   "name": "Kebab Legionowo",
+   "lat": 52.391589,
+   "lon": 20.924849,
+   "addr": "Marszałka Józefa Piłsudskiego 49, Legionowo",
+   "hours": "09:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6597599146",
+   "name": "Kebab King",
+   "lat": 52.096474,
+   "lon": 21.019424,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6635484245",
+   "name": "Kebab King",
+   "lat": 52.304022,
+   "lon": 21.079313,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2687,6 +6585,66 @@
    "hours": "Mo-Sa 09:00-22:00; Su 10:00-20:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6718963413",
+   "name": "Le Roi Du Kebab",
+   "lat": 52.157065,
+   "lon": 21.030631,
+   "hours": "Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 10:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6757662038",
+   "name": "Kumpir & Kebab",
+   "lat": 52.159832,
+   "lon": 21.028396,
+   "addr": "Aleja Komisji Edukacji Narodowej 103",
+   "hours": "Mo-Su 09:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6769016836",
+   "name": "Kebab bar No. 1",
+   "lat": 52.288938,
+   "lon": 20.876156,
+   "hours": "Su-Fr 10:30-21:30; Sa 10:30-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6781183787",
+   "name": "Urba Kebab",
+   "lat": 52.399271,
+   "lon": 20.936623,
+   "hours": "Mo-Th 10:00-23:00; Fr,Sa 10:00-24:00; Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6795121922",
+   "name": "Król Kebab",
+   "lat": 52.400489,
+   "lon": 20.941258,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6801339483",
+   "name": "Guru kebab",
+   "lat": 52.295763,
+   "lon": 21.04193,
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2728,6 +6686,17 @@
    ]
   },
   {
+   "id": "n6874965815",
+   "name": "Divan Kebab",
+   "lat": 52.22368,
+   "lon": 21.015897,
+   "addr": "Marszałkowska 56, Warszawa",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n6875778385",
    "name": "Kebab u Pajdy",
    "lat": 50.023754,
@@ -2735,6 +6704,27 @@
    "hours": "Mo-Sa 12:00-22:00; Su 14:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6898019912",
+   "name": "Kebab Habiba",
+   "lat": 52.17829,
+   "lon": 21.051219,
+   "addr": "Maltańska 11, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6900650507",
+   "name": "Hamsa Grill",
+   "lat": 52.187505,
+   "lon": 21.004304,
+   "addr": "Garażowa 7",
+   "hours": "Mo-Sa 10:00-23:00; Su 11:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2747,6 +6737,16 @@
    ]
   },
   {
+   "id": "n6954097985",
+   "name": "Afzal",
+   "lat": 52.235844,
+   "lon": 20.990214,
+   "addr": "Żelazna 64",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n6955580272",
    "name": "Ali Baba",
    "lat": 50.065112,
@@ -2754,6 +6754,45 @@
    "hours": "Mo-Su 10:00-05:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n6973001283",
+   "name": "Asian - Kebab & Grill",
+   "lat": 52.075659,
+   "lon": 21.02776,
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6978003102",
+   "name": "Stacja Kebab",
+   "lat": 52.228201,
+   "lon": 21.140388,
+   "addr": "Płowiecka 74",
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6987040446",
+   "name": "Urfa kebab",
+   "lat": 52.392897,
+   "lon": 20.928954,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n6990060872",
+   "name": "Pyszny Kebab",
+   "lat": 50.87139,
+   "lon": 20.627634,
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -2786,6 +6825,15 @@
    ]
   },
   {
+   "id": "n7086604535",
+   "name": "Chilli Kebab & Grill",
+   "lat": 52.225339,
+   "lon": 20.989314,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n7086813233",
    "name": "British Kebab",
    "lat": 50.038371,
@@ -2793,6 +6841,15 @@
    "addr": "Kalwaryjska 73, Kraków",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n7110922695",
+   "name": "Hot Rollo Burger & Kebab",
+   "lat": 52.278418,
+   "lon": 20.934027,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2825,12 +6882,51 @@
    ]
   },
   {
+   "id": "n717580964",
+   "name": "LKST Kebab",
+   "lat": 52.243763,
+   "lon": 21.093715,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7244743789",
+   "name": "Kebab „Habibi”",
+   "lat": 52.339296,
+   "lon": 21.192201,
+   "addr": "Księdza Antoniego Zagańczyka 12A",
+   "hours": "Mo-Sa 09:00-19:00; Su 11:00-19:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n7247857054",
    "name": "Ali Baba",
    "lat": 50.070314,
    "lon": 19.943511,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n7257239110",
+   "name": "Kebab",
+   "lat": 51.872541,
+   "lon": 21.350753,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7294337068",
+   "name": "Kebab King",
+   "lat": 52.247297,
+   "lon": 20.84386,
+   "hours": "09:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2863,6 +6959,16 @@
    ]
   },
   {
+   "id": "n746517134",
+   "name": "Kebab King",
+   "lat": 52.230936,
+   "lon": 21.015618,
+   "addr": "Aleje Jerozolimskie 42, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n7473757128",
    "name": "Kebab u Pajdy",
    "lat": 50.042216,
@@ -2881,6 +6987,35 @@
    "addr": "Centralna 40B, Kraków",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n7505641785",
+   "name": "Kebab Express",
+   "lat": 52.250585,
+   "lon": 20.918148,
+   "addr": "Podpułkownika Wacława Szadkowskiego 2A",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7524081926",
+   "name": "Sami Kebab",
+   "lat": 52.304343,
+   "lon": 21.090574,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7526783257",
+   "name": "Ksantos",
+   "lat": 52.235846,
+   "lon": 21.119857,
+   "hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2903,6 +7038,36 @@
    ]
   },
   {
+   "id": "n7674280707",
+   "name": "Praga Kebab",
+   "lat": 52.257694,
+   "lon": 21.035462,
+   "addr": "Inżynierska 9, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7678160848",
+   "name": "Imbir Kebab & Pizza",
+   "lat": 52.330729,
+   "lon": 21.111769,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7705220156",
+   "name": "Miss Döner",
+   "lat": 52.235232,
+   "lon": 21.018731,
+   "addr": "Nowy Świat 54/56, Warszawa",
+   "hours": "12:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n7739381666",
    "name": "Resto",
    "lat": 49.976504,
@@ -2911,6 +7076,25 @@
    "hours": "Mo-Th 11:00-21:00; Fr-Su 11:00-22:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n7775511763",
+   "name": "King Kebab BD",
+   "lat": 52.292285,
+   "lon": 21.114247,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7781496675",
+   "name": "Chilli Kebab & Grill",
+   "lat": 52.198257,
+   "lon": 20.869267,
+   "hours": "Mo-Th 10:00-23:00; Fr 10:00-24:00; Sa 11:00-24:00; Su 12:00-23:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2923,12 +7107,113 @@
    ]
   },
   {
+   "id": "n7820216800",
+   "name": "Al Hossain Kebab",
+   "lat": 52.102274,
+   "lon": 21.2633,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7833587386",
+   "name": "Kebab Egipt",
+   "lat": 52.198079,
+   "lon": 21.013788,
+   "hours": "Mo-Sa 09:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n783667130",
+   "name": "Con Ho",
+   "lat": 52.173845,
+   "lon": 21.078401,
+   "addr": "Stanisława Lentza 2A, Warszawa",
+   "hours": "Mo-Fr 10:00-19:00; Sa 10:30-18:00; Su 11:00-18:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7838098602",
+   "name": "Klass",
+   "lat": 52.220772,
+   "lon": 20.985522,
+   "addr": "Grójecka 27",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7844382265",
+   "name": "Fenicja",
+   "lat": 52.188463,
+   "lon": 20.992414,
+   "addr": "Racjonalizacji 7, Warszawa",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7906670308",
+   "name": "Kebab",
+   "lat": 52.217956,
+   "lon": 21.018538,
+   "addr": "Marszałkowska 27/35",
+   "hours": "Mo-Sa 10:00-02:00, Su 12:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7907860450",
+   "name": "Morad Kebab",
+   "lat": 52.210409,
+   "lon": 21.390567,
+   "addr": "56b",
+   "hours": "Mo-Su 09:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7913267853",
+   "name": "Unique Kebab and Grill",
+   "lat": 52.21212,
+   "lon": 21.047696,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n7921267973",
+   "name": "Kebab Doner",
+   "lat": 52.2584,
+   "lon": 21.160883,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n7945810342",
    "name": "Safir Kebab",
    "lat": 51.747726,
    "lon": 19.492213,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n7967359275",
+   "name": "Grand Bazaar Kebab",
+   "lat": 52.090701,
+   "lon": 20.999265,
+   "hours": "Mo-Sa 11:00-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2942,6 +7227,16 @@
    ]
   },
   {
+   "id": "n8014602191",
+   "name": "Kebab Dubai",
+   "lat": 52.228542,
+   "lon": 21.005817,
+   "hours": "Mo-Su 08:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n8021700328",
    "name": "Kebab u Buły",
    "lat": 50.092907,
@@ -2950,6 +7245,24 @@
    "hours": "Mo-Fr 10:00-22:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n8024399652",
+   "name": "Malik Kebab",
+   "lat": 52.21037,
+   "lon": 20.803244,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8026426876",
+   "name": "Carnival Kebab & Grill",
+   "lat": 52.179305,
+   "lon": 21.012815,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -2975,6 +7288,15 @@
    ]
   },
   {
+   "id": "n8173469523",
+   "name": "Istanbul Kebab",
+   "lat": 52.255505,
+   "lon": 20.924161,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n8193767484",
    "name": "Burger vs Kebab",
    "lat": 50.154947,
@@ -2982,6 +7304,16 @@
    "hours": "Mo-Sa 10:00-22:00; Su 13:00-22:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n8204666282",
+   "name": "Kebab King",
+   "lat": 52.344656,
+   "lon": 21.238036,
+   "addr": "Wileńska 17, Wołomin",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3006,6 +7338,45 @@
    ]
   },
   {
+   "id": "n836621400",
+   "name": "Kebab",
+   "lat": 52.256054,
+   "lon": 21.038697,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8372775728",
+   "name": "Miami King Kebab",
+   "lat": 50.871926,
+   "lon": 20.62512,
+   "hours": "Mo-Sa 11:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8372775730",
+   "name": "Selfie Spicy",
+   "lat": 50.873418,
+   "lon": 20.62043,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8385065536",
+   "name": "Fifty Kebab",
+   "lat": 52.212607,
+   "lon": 21.05934,
+   "addr": "Grupy AK „Północ” 4/5, Warszawa",
+   "hours": "Su-Th 10:00-23:00; Fr-Sa 10:00-00:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n8386948637",
    "name": "Kebab Dobra Szama",
    "lat": 50.078317,
@@ -3013,6 +7384,84 @@
    "hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n8408995510",
+   "name": "Astana Kebab",
+   "lat": 50.87297,
+   "lon": 20.624529,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8446460585",
+   "name": "Saray Kebab",
+   "lat": 50.871628,
+   "lon": 20.632606,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8446460588",
+   "name": "Ali Baba",
+   "lat": 50.871477,
+   "lon": 20.632352,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8446582346",
+   "name": "Kura Warzyw",
+   "lat": 52.232706,
+   "lon": 21.016832,
+   "addr": "Chmielna 13",
+   "hours": "Mo-Th,Su 11:00-24:00; Fr-Sa 11:00-03:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8456901617",
+   "name": "Kebab Nawab",
+   "lat": 52.26385,
+   "lon": 21.051927,
+   "addr": "Stalowa 60/64",
+   "hours": "Mo-Su 10:30-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8461642110",
+   "name": "Kebab Marid Star",
+   "lat": 50.87557,
+   "lon": 20.607625,
+   "hours": "10:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8462636795",
+   "name": "Kebab",
+   "lat": 50.886803,
+   "lon": 20.579969,
+   "addr": "Jurajska 3, Kielce",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n848376417",
+   "name": "Kebab",
+   "lat": 52.242311,
+   "lon": 21.135569,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3025,12 +7474,44 @@
    ]
   },
   {
+   "id": "n8531172298",
+   "name": "Nefis Döner",
+   "lat": 52.252873,
+   "lon": 21.037235,
+   "addr": "Targowa 64, Warszawa",
+   "hours": "Mo-Su 10:00-01:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8531172307",
+   "name": "Kavkaz",
+   "lat": 52.249377,
+   "lon": 21.044061,
+   "addr": "Targowa 20, Warszawa",
+   "hours": "11:00-02:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n8538019321",
    "name": "Kebab",
    "lat": 50.295052,
    "lon": 19.477359,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n8565571493",
+   "name": "Ahmad Kebab",
+   "lat": 52.200071,
+   "lon": 20.969406,
+   "hours": "Mo-Sa 10:00-22:00; Su 10:00-21:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3044,12 +7525,98 @@
    ]
   },
   {
+   "id": "n8617812813",
+   "name": "Hadda Kebab",
+   "lat": 52.321181,
+   "lon": 21.087276,
+   "hours": "Mo-Sa 10:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8648311923",
+   "name": "Itran Kebab",
+   "lat": 52.264413,
+   "lon": 21.170091,
+   "addr": "Aleja Generała Antoniego Chruściela „Montera” 102A",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8653277641",
+   "name": "Dhaka Kebab",
+   "lat": 52.110559,
+   "lon": 20.647824,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8717721434",
+   "name": "Black Diamond Kebab",
+   "lat": 50.854046,
+   "lon": 19.962269,
+   "addr": "Henryka Sienkiewicza 31, Włoszczowa",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8745903905",
+   "name": "Zahir Kebab",
+   "lat": 52.241479,
+   "lon": 20.99462,
+   "hours": "Mo-Th 10:00-01:00; Fr-Sa 10:00-04:00; Su 12:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8746368216",
+   "name": "Zarin Kebab",
+   "lat": 52.241705,
+   "lon": 20.991959,
+   "addr": "Aleja „Solidarności” 84",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8764474662",
+   "name": "Malik Kebab",
+   "lat": 52.108859,
+   "lon": 20.63989,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8769629218",
+   "name": "Memo's Doner",
+   "lat": 52.107552,
+   "lon": 20.622213,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n8777177143",
    "name": "Garni Kebab",
    "lat": 51.752578,
    "lon": 19.418951,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n8778829897",
+   "name": "Ramzes Kebap by Tendur",
+   "lat": 52.104493,
+   "lon": 20.634297,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3083,6 +7650,160 @@
    ]
   },
   {
+   "id": "n8816020726",
+   "name": "Rayan Kebab",
+   "lat": 50.884384,
+   "lon": 20.577537,
+   "addr": "Karbońska 3C, Kielce",
+   "hours": "Mo-Th,Sa 11:00-22:00; Fr 11:00-23:00; Su 12:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8829835365",
+   "name": "Kebab MIDO 24/7",
+   "lat": 50.660808,
+   "lon": 20.194532,
+   "addr": "2a",
+   "hours": "24/7",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8829874727",
+   "name": "ARda Kebab",
+   "lat": 50.850674,
+   "lon": 19.97425,
+   "addr": "Plac Majora Mieczysława Tarchalskiego 3, Włoszczowa",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8835731002",
+   "name": "Tadim Döner",
+   "lat": 52.233429,
+   "lon": 20.991231,
+   "addr": "Łucka 2/4/6",
+   "hours": "Su-Th 10:00-00:00; Fr-Sa 10:00-02:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8848080315",
+   "name": "Kemer Kebab",
+   "lat": 52.344189,
+   "lon": 21.123525,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8848167423",
+   "name": "Naya Doner",
+   "lat": 52.161479,
+   "lon": 21.038206,
+   "addr": "Wojciecha Bogumiła Jastrzębowskiego 24",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8853800305",
+   "name": "Atike Kebap",
+   "lat": 50.865708,
+   "lon": 20.648233,
+   "hours": "Mo-Sa 11:00-20:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8875437118",
+   "name": "Max Kebab",
+   "lat": 52.236936,
+   "lon": 20.913134,
+   "addr": "Generała Waleriana Czumy 1A",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8890564220",
+   "name": "Chupan Kebab",
+   "lat": 52.194601,
+   "lon": 20.983477,
+   "addr": "Białej Floty 2",
+   "hours": "10:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8892948218",
+   "name": "Fadi Kebab",
+   "lat": 52.227316,
+   "lon": 20.991262,
+   "addr": "Miedziana 1A",
+   "hours": "Mo-Fr 09:00-21:00; Sa-Su 11:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8908026119",
+   "name": "Kebab King",
+   "lat": 52.275695,
+   "lon": 21.055542,
+   "hours": "Mo-Th,Su 10:00-24:00; Fr-Sa 10:00-02:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8913219047",
+   "name": "U Formalskich",
+   "lat": 50.749589,
+   "lon": 20.619492,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8913227248",
+   "name": "Kebab",
+   "lat": 50.746755,
+   "lon": 20.617816,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n8919957618",
+   "name": "Spicy Kebab & Grill",
+   "lat": 52.243104,
+   "lon": 20.991932,
+   "addr": "Aleja Jana Pawła II 43A, Warszawa",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8937700344",
+   "name": "Turkish Kebab",
+   "lat": 52.310469,
+   "lon": 21.153205,
+   "addr": "Kolejowa 7, Zielonka",
+   "hours": "Mo-Sa 10:00-21:45; Su,PH 10:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n8939441038",
    "name": "Kebab Raffi",
    "lat": 49.985118,
@@ -3090,6 +7811,59 @@
    "addr": "Księdza Zygmunta Goliana 3A, Wieliczka",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n8946716603",
+   "name": "Antalya",
+   "lat": 52.245934,
+   "lon": 21.069837,
+   "hours": "Mo-Fr 10:00-21:00; Sa,Su 12:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n8951859653",
+   "name": "Delikatessen",
+   "lat": 52.232536,
+   "lon": 21.011256,
+   "addr": "Złota 11",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9006926717",
+   "name": "Abrakadabra",
+   "lat": 52.179302,
+   "lon": 21.557263,
+   "addr": "Tadeusza Kościuszki 15b, Mińsk Mazowiecki",
+   "hours": "Mo-Fr 09:00-21:00, Sa 10:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9023266873",
+   "name": "Tendur",
+   "lat": 52.173256,
+   "lon": 20.99931,
+   "addr": "Obrzeżna 3/U5, Warszawa",
+   "hours": "11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9023266875",
+   "name": "Chili Kebab",
+   "lat": 52.170047,
+   "lon": 20.997386,
+   "addr": "Obrzeżna 1",
+   "hours": "Mo-Sa 11:00-22:00; Su 12:00-21:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3103,6 +7877,16 @@
    ]
   },
   {
+   "id": "n9049391424",
+   "name": "Sila Kebab",
+   "lat": 52.154335,
+   "lon": 20.793008,
+   "hours": "10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n9049540534",
    "name": "Kebaber",
    "lat": 50.050394,
@@ -3110,6 +7894,17 @@
    "hours": "Mo-Su 09:00-24:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n9082560888",
+   "name": "Moon Kebab",
+   "lat": 52.229472,
+   "lon": 21.000214,
+   "addr": "Chmielna 98",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3151,6 +7946,64 @@
    ]
   },
   {
+   "id": "n9201990722",
+   "name": "Mama Kebab",
+   "lat": 52.237753,
+   "lon": 21.051364,
+   "hours": "Mo-Fr 09:00-02:00; Sa-Su 09:00-03:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9203462167",
+   "name": "Berlin Doner Kebap",
+   "lat": 52.095557,
+   "lon": 21.022058,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9210450030",
+   "name": "Kebab Bites",
+   "lat": 50.864879,
+   "lon": 20.637512,
+   "hours": "Mo-Sa 11:30-21:30; Su 12:00-21:30",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n9216604317",
+   "name": "Istanbul Kebab",
+   "lat": 52.243022,
+   "lon": 20.993181,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9261329010",
+   "name": "Lukma Kebab",
+   "lat": 52.206072,
+   "lon": 20.971617,
+   "addr": "Karola Dickensa 14",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9334204525",
+   "name": "Khan Kebab",
+   "lat": 52.103492,
+   "lon": 20.626182,
+   "addr": "Henryka Sienkiewicza, Grodzisk Mazowiecki",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n9337820008",
    "name": "Surti Kebab",
    "lat": 50.068,
@@ -3168,6 +8021,47 @@
    "hours": "Mo-Sa 10:00-22:00; Su 12:00-22:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n9355386953",
+   "name": "Kebab",
+   "lat": 52.125811,
+   "lon": 20.955113,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9356561768",
+   "name": "Argana Kebab",
+   "lat": 52.15535,
+   "lon": 20.921342,
+   "addr": "Aleja Krakowska 31c, Raszyn",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9378527116",
+   "name": "Spicy Kebab & Grill",
+   "lat": 52.324787,
+   "lon": 21.106204,
+   "addr": "Aleja Marszałka Józefa Piłsudskiego 87, Marki",
+   "hours": "Mo-Su 10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9389065517",
+   "name": "Pars Kebab",
+   "lat": 52.232688,
+   "lon": 20.960473,
+   "addr": "Wolska 78/80, Warszawa",
+   "hours": "10:30-22:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3191,6 +8085,34 @@
    ]
   },
   {
+   "id": "n9527777964",
+   "name": "BM KinG Kebab",
+   "lat": 50.871581,
+   "lon": 20.632508,
+   "hours": "Su-Th 09:00-04:00; Fr-Sa 09:00-06:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n9581502441",
+   "name": "Kular Kebab",
+   "lat": 52.230041,
+   "lon": 20.902094,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9597794147",
+   "name": "Relax Kebab",
+   "lat": 52.407782,
+   "lon": 21.174888,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n9600759296",
    "name": "Fast Food Corner & Kebab",
    "lat": 50.01667,
@@ -3202,12 +8124,52 @@
    ]
   },
   {
+   "id": "n9602849216",
+   "name": "Kravga Kebab & Toast",
+   "lat": 52.192018,
+   "lon": 20.907827,
+   "addr": "Ryżowa 38, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9606409340",
+   "name": "Smako",
+   "lat": 52.233819,
+   "lon": 20.998616,
+   "addr": "Aleja Jana Pawła II 18, Warszawa",
+   "hours": "Mo-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 12:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n9609115073",
    "name": "Kebab Hej",
    "lat": 49.67569,
    "lon": 19.602184,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n9613010517",
+   "name": "Kebab King",
+   "lat": 52.234097,
+   "lon": 21.034207,
+   "addr": "Aleja 3 Maja 3B",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9626549312",
+   "name": "Anatolia",
+   "lat": 52.187637,
+   "lon": 20.890618,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3222,6 +8184,38 @@
    ]
   },
   {
+   "id": "n9646455617",
+   "name": "Bar Lila Kebab Kuchnia Azjatycka",
+   "lat": 52.237452,
+   "lon": 20.943974,
+   "addr": "Batalionu AK „Parasol” 5/7, Warszawa",
+   "hours": "Mo-Su 10:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9646717217",
+   "name": "Tasbih Kebab",
+   "lat": 52.130616,
+   "lon": 21.065385,
+   "addr": "Kabacki Dukt 18",
+   "hours": "11:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9654024924",
+   "name": "Berliner Döner",
+   "lat": 52.245439,
+   "lon": 21.085891,
+   "addr": "Grochowska 204, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n9660586009",
    "name": "Kebab u Pajdy",
    "lat": 49.994004,
@@ -3230,6 +8224,15 @@
    "hours": "Mo-Su 11:00-21:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n9686732017",
+   "name": "Goc Kebab",
+   "lat": 52.162993,
+   "lon": 20.805897,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3251,12 +8254,44 @@
    ]
   },
   {
+   "id": "n9739957462",
+   "name": "Eliza kebab",
+   "lat": 52.380116,
+   "lon": 20.630856,
+   "hours": "Mo-Su 08:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n9770385617",
    "name": "Jamra",
    "lat": 50.050194,
    "lon": 19.961514,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n9776393520",
+   "name": "Dervish Kebab",
+   "lat": 52.202185,
+   "lon": 21.047343,
+   "addr": "Polkowska 11, Warszawa",
+   "hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9779850003",
+   "name": "Kulab Kebab",
+   "lat": 52.221795,
+   "lon": 20.930189,
+   "addr": "Jana Kazimierza 66",
+   "hours": "Mo-Fr 10:00-24:00; Sa-Su 11:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3269,6 +8304,35 @@
    ]
   },
   {
+   "id": "n9795682401",
+   "name": "Mufasa Gemüse",
+   "lat": 52.248561,
+   "lon": 21.063513,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9813032841",
+   "name": "Ocak",
+   "lat": 52.205151,
+   "lon": 21.031986,
+   "addr": "Belwederska 13, Warszawa",
+   "hours": "11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9870515052",
+   "name": "Shahi Kebab & Grill",
+   "lat": 52.081661,
+   "lon": 21.240035,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n9899790570",
    "name": "Moza Kebab",
    "lat": 50.010758,
@@ -3277,6 +8341,59 @@
    "hours": "Mo-Su 09:00-23:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "n9917378880",
+   "name": "Bey Kebab",
+   "lat": 52.225547,
+   "lon": 20.99371,
+   "addr": "Aleje Jerozolimskie 113/115",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9917735917",
+   "name": "Kebab King",
+   "lat": 52.179587,
+   "lon": 20.994347,
+   "addr": "Marynarska 21",
+   "hours": "Su-Fr 09:00-23:00; Sa 10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9929923607",
+   "name": "Hayat Kebab",
+   "lat": 52.163222,
+   "lon": 20.992798,
+   "addr": "Kłobucka 8B",
+   "hours": "Mo-Fr 10:00-23:00; Sa-Su 11:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9929924833",
+   "name": "Hisar Kebab",
+   "lat": 52.162418,
+   "lon": 20.994416,
+   "addr": "Jurajska 4",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9942350329",
+   "name": "Mado Kebab",
+   "lat": 52.231421,
+   "lon": 20.91535,
+   "addr": "Powstańców Śląskich 44, Warszawa",
+   "hours": "09:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3299,12 +8416,111 @@
    ]
   },
   {
+   "id": "n9949838160",
+   "name": "Enfes",
+   "lat": 52.238584,
+   "lon": 20.988545,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "n9950801620",
    "name": "Badis Kebab",
    "lat": 51.663633,
    "lon": 19.332988,
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "n9952896532",
+   "name": "Chupan Kebab",
+   "lat": 52.20353,
+   "lon": 20.926862,
+   "addr": "Popularna 51",
+   "hours": "Mo-Fr 10:00-24:00; Sa 11:00-24:00; Su 11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9964723434",
+   "name": "Fresh",
+   "lat": 52.220086,
+   "lon": 21.01298,
+   "addr": "Jana i Jędrzeja Śniadeckich 23",
+   "hours": "09:00+",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9970345219",
+   "name": "Kebab Saray",
+   "lat": 50.871261,
+   "lon": 20.622924,
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "n9972783440",
+   "name": "Kebab Habibi",
+   "lat": 51.981743,
+   "lon": 21.218835,
+   "hours": "Mo-Fr 10:30-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9972944147",
+   "name": "Elegance",
+   "lat": 52.23117,
+   "lon": 20.978082,
+   "addr": "Karolkowa 28A",
+   "hours": "11:00+",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9979856157",
+   "name": "Kebab Nasz",
+   "lat": 51.981845,
+   "lon": 21.216296,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9980296870",
+   "name": "Taksim",
+   "lat": 52.236067,
+   "lon": 21.011451,
+   "addr": "Świętokrzyska 18",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9987001897",
+   "name": "Kebab King",
+   "lat": 52.104339,
+   "lon": 20.624671,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "n9988813817",
+   "name": "Smakowy Kebab",
+   "lat": 52.249165,
+   "lon": 21.098694,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3327,6 +8543,16 @@
    ]
   },
   {
+   "id": "w1044473461",
+   "name": "Aria Kebab",
+   "lat": 52.288533,
+   "lon": 20.941008,
+   "hours": "Mo-Fr 06:00-19:00; Sa 07:00-14:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w1089809254",
    "name": "Ali Baba",
    "lat": 50.077202,
@@ -3335,6 +8561,55 @@
    "hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w1102714118",
+   "name": "Foodbox Kebab",
+   "lat": 52.131216,
+   "lon": 21.223215,
+   "hours": "Mo-Sa 11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1104026928",
+   "name": "Istambuł kebab",
+   "lat": 52.342402,
+   "lon": 20.882953,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1116626662",
+   "name": "Kebab King",
+   "lat": 52.179668,
+   "lon": 21.003754,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1147358506",
+   "name": "Chupan Kebab",
+   "lat": 52.223792,
+   "lon": 20.928016,
+   "addr": "Połczyńska 4",
+   "hours": "Mo-Sa 10:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1149520418",
+   "name": "Kebab 7 Star",
+   "lat": 51.862211,
+   "lon": 20.867399,
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3349,12 +8624,50 @@
    ]
   },
   {
+   "id": "w1159157748",
+   "name": "Arianos Döner Kebab",
+   "lat": 52.231914,
+   "lon": 21.105759,
+   "hours": "Mo-Sa 10:00-21:00; Su 10:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1169653263",
+   "name": "Hayat Kebab",
+   "lat": 52.315285,
+   "lon": 21.158984,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w1223153591",
    "name": "Kebab u Pajdy",
    "lat": 49.997828,
    "lon": 19.427187,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w1226438538",
+   "name": "Pewna Kura",
+   "lat": 50.852663,
+   "lon": 20.81963,
+   "addr": "Targowa 181, Górno",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "w1231936429",
+   "name": "AmAm Kebab",
+   "lat": 52.144573,
+   "lon": 20.848626,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3435,6 +8748,26 @@
    ]
   },
   {
+   "id": "w128522485",
+   "name": "Fenicja",
+   "lat": 52.147199,
+   "lon": 21.043307,
+   "addr": "Dereniowa 10D, Warszawa",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1315082124",
+   "name": "Kebab King",
+   "lat": 52.191891,
+   "lon": 20.952646,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w132573934",
    "name": "Zahir Kebab",
    "lat": 51.772717,
@@ -3465,6 +8798,15 @@
    ]
   },
   {
+   "id": "w1354903955",
+   "name": "ZakroKebab",
+   "lat": 52.438382,
+   "lon": 20.612337,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w1367181510",
    "name": "Kebab King Bar",
    "lat": 50.010742,
@@ -3472,6 +8814,34 @@
    "addr": "Erazma Jerzmanowskiego 44D, Kraków",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w1368679529",
+   "name": "Berlin Doner Kebap",
+   "lat": 52.135741,
+   "lon": 20.892058,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w136927685",
+   "name": "Nawab Kebab",
+   "lat": 52.276345,
+   "lon": 21.058063,
+   "addr": "Zamiejska 28A, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1370947997",
+   "name": "Sadaż Kebab",
+   "lat": 52.355705,
+   "lon": 21.257359,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3486,6 +8856,15 @@
    ]
   },
   {
+   "id": "w1373083570",
+   "name": "Am Am Kebab",
+   "lat": 52.09192,
+   "lon": 20.803568,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w1377735204",
    "name": "Burger Kebab",
    "lat": 49.968374,
@@ -3495,12 +8874,48 @@
    ]
   },
   {
+   "id": "w1380430473",
+   "name": "Am Am Kebab",
+   "lat": 52.190304,
+   "lon": 20.855495,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1383059379",
+   "name": "Bafra Kebab",
+   "lat": 52.143767,
+   "lon": 20.718983,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1387061859",
+   "name": "Ave! Kebab & Burger",
+   "lat": 52.185221,
+   "lon": 20.840413,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w1389268784",
    "name": "Kebab",
    "lat": 50.060814,
    "lon": 20.006569,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w1391904689",
+   "name": "Armageddon Kebab",
+   "lat": 50.87678,
+   "lon": 20.738982,
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -3521,6 +8936,35 @@
    "hours": "Mo-Fr 10:00-21:00, Sa 09:00-21:00",
    "areas": [
     "a62b794"
+   ]
+  },
+  {
+   "id": "w1408425304",
+   "name": "Bafra Kebab",
+   "lat": 52.58805,
+   "lon": 20.830395,
+   "addr": "Warszawska 128, Nasielsk",
+   "hours": "Mo-Fr 10:00-21:00; Sa 11:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1410410469",
+   "name": "Leon Strong Kebab & Grill",
+   "lat": 52.155974,
+   "lon": 20.804135,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w1413013070",
+   "name": "Kebab",
+   "lat": 52.447556,
+   "lon": 20.86093,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3553,12 +8997,30 @@
    ]
   },
   {
+   "id": "w1485824492",
+   "name": "Haps Kebab",
+   "lat": 52.165325,
+   "lon": 20.792162,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w148627746",
    "name": "Mustafa",
    "lat": 50.032842,
    "lon": 19.96958,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w1491677732",
+   "name": "Bafra Kebab",
+   "lat": 51.994012,
+   "lon": 21.209205,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3580,6 +9042,26 @@
    ]
   },
   {
+   "id": "w1526512045",
+   "name": "Bafra Kebab",
+   "lat": 50.882254,
+   "lon": 20.583781,
+   "hours": "Mo-Sa 10:00-21:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "w1531260255",
+   "name": "Kebabownia",
+   "lat": 52.390994,
+   "lon": 20.731215,
+   "hours": "Mo-Fr 10:00-18:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w1534817573",
    "name": "Kebab",
    "lat": 51.803481,
@@ -3589,12 +9071,32 @@
    ]
   },
   {
+   "id": "w1545461329",
+   "name": "Max Kebab",
+   "lat": 52.28583,
+   "lon": 21.031919,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w1546132135",
    "name": "U Szwagra",
    "lat": 50.056078,
    "lon": 19.928592,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w1551316435",
+   "name": "NaBoo Kraft Kebab",
+   "lat": 52.101305,
+   "lon": 20.804867,
+   "addr": "Pruszkowska 38, Nadarzyn",
+   "hours": "Mo-Sa 12:00-21:00, Su 12:00-20:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3657,6 +9159,26 @@
    ]
   },
   {
+   "id": "w200282719",
+   "name": "Avanti Pizzeria & Kebab",
+   "lat": 52.178724,
+   "lon": 21.565724,
+   "addr": "Józefa Piłsudskiego 9, Mińsk Mazowiecki",
+   "hours": "Mo-Th 12:00-21:30; Fr-Sa 12:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w204105663",
+   "name": "Kebab",
+   "lat": 52.41842,
+   "lon": 20.729923,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w208333070",
    "name": "Zbójnik",
    "lat": 50.152955,
@@ -3664,6 +9186,27 @@
    "addr": "Krakowska, Jaworzno",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w221325319",
+   "name": "Efes Kebap Grillowany",
+   "lat": 52.184019,
+   "lon": 21.559083,
+   "addr": "11 Listopada 5, Mińsk Mazowiecki",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w225437129",
+   "name": "Antalya Kebap",
+   "lat": 50.895532,
+   "lon": 20.664746,
+   "addr": "51D, Kielce",
+   "hours": "Mo-Fr 09:30-21:30; Sa 09:30-21:30; Su 11:00-21:30",
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -3685,6 +9228,17 @@
    "hours": "Mo-Fr 10:00-24:00; Sa-Su 11:00-24:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w233091933",
+   "name": "Aydin",
+   "lat": 50.882605,
+   "lon": 20.585274,
+   "addr": "Edmunda Massalskiego 8B, Kielce",
+   "hours": "Mo-Sa 10:00-21:00; Su off",
+   "areas": [
+    "a51e439"
    ]
   },
   {
@@ -3720,12 +9274,33 @@
    ]
   },
   {
+   "id": "w248342098",
+   "name": "Zaryan Kebab",
+   "lat": 52.153239,
+   "lon": 21.030379,
+   "addr": "Stanisława Herbsta 11, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w253114969",
    "name": "Kebab",
    "lat": 50.000452,
    "lon": 20.2723,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w256716107",
+   "name": "Sedo Kebab",
+   "lat": 52.21389,
+   "lon": 20.978493,
+   "addr": "Grójecka 68A, Warszawa",
+   "hours": "10:00-23:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3736,6 +9311,28 @@
    "addr": "Strzelców 21E, Kraków",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w277178697",
+   "name": "Eshfa",
+   "lat": 52.27109,
+   "lon": 20.944713,
+   "addr": "Władysława Broniewskiego 85A, Warszawa",
+   "hours": "Mo-Sa 10:00-23:00; Su 10:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w279654883",
+   "name": "Kebab Super King",
+   "lat": 52.240434,
+   "lon": 20.994202,
+   "addr": "Aleja Jana Pawła II 33A, Warszawa",
+   "hours": "11:00-24:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3750,12 +9347,61 @@
    ]
   },
   {
+   "id": "w285120097",
+   "name": "SKILL",
+   "lat": 52.242784,
+   "lon": 21.071047,
+   "addr": "Kinowa 19",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w288224242",
+   "name": "Kaya Kebab",
+   "lat": 52.265444,
+   "lon": 20.968868,
+   "addr": "Braci Załuskich 1A, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w294300061",
+   "name": "Superjedzonko",
+   "lat": 52.427592,
+   "lon": 21.437459,
+   "addr": "Tadeusza Kościuszki 28, Tłuszcz",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w294578002",
    "name": "House Of Kebab",
    "lat": 50.052227,
    "lon": 19.943085,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w295437447",
+   "name": "Aayat Kebab",
+   "lat": 52.223518,
+   "lon": 21.020193,
+   "addr": "Piękna 9A, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w298521125",
+   "name": "Kebab Bar",
+   "lat": 52.314677,
+   "lon": 20.963411,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3778,6 +9424,15 @@
    ]
   },
   {
+   "id": "w311407096",
+   "name": "Insaf Kebab",
+   "lat": 52.157075,
+   "lon": 20.789831,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w321426271",
    "name": "Rooster Kebab",
    "lat": 50.043917,
@@ -3797,6 +9452,38 @@
    "hours": "Mo-Th 09:00-00:00; Fr-Sa 09:00-02:00; Su 10:00-02:00; PH off",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w327300741",
+   "name": "Bar azjatycki i kebab",
+   "lat": 52.282826,
+   "lon": 20.972503,
+   "addr": "Klaudyny 26, Warszawa",
+   "hours": "Mo-Fr 10:00-22:00; Sa,Su 10:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w330112476",
+   "name": "Kebab Pod Piramidami",
+   "lat": 52.193798,
+   "lon": 20.61757,
+   "addr": "Stefana Okrzei 8, Błonie",
+   "hours": "11:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w336139021",
+   "name": "Al-Falah Kebab",
+   "lat": 52.24753,
+   "lon": 20.954397,
+   "addr": "Obozowa 60, Warszawa",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3832,6 +9519,33 @@
    ]
   },
   {
+   "id": "w351697908",
+   "name": "Mahir Kebab",
+   "lat": 50.850662,
+   "lon": 19.97427,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "w352106825",
+   "name": "Masum Kebab",
+   "lat": 50.642641,
+   "lon": 20.283079,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "w353161772",
+   "name": "Szef Donald",
+   "lat": 50.847893,
+   "lon": 20.623476,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "w353922583",
    "name": "MEAH Kebab",
    "lat": 50.098463,
@@ -3839,6 +9553,28 @@
    "addr": "Kuźnicy Kołłątajowskiej 2A, Kraków",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w355330389",
+   "name": "Kebab King",
+   "lat": 52.38569,
+   "lon": 20.926665,
+   "addr": "Zegrzyńska 15, Jabłonna",
+   "hours": "Mo-Th,Su 09:00-24:00;Sa-Su 09:00-24:00;Sa-Su 00:00-02:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w358939283",
+   "name": "Przystanek Kebab",
+   "lat": 52.589873,
+   "lon": 20.805026,
+   "addr": "Warszawska 4, Nasielsk",
+   "hours": "Mo,Fr,Sa,Su 11:00-21:00; Tu-Th 11:00-20:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3850,6 +9586,67 @@
    "hours": "Mo-Su 10:00-24:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w363612584",
+   "name": "The Golden Star - Kebab & Restauracja",
+   "lat": 51.98134,
+   "lon": 21.215292,
+   "hours": "off",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w367431441",
+   "name": "Sadiq kebab",
+   "lat": 52.334849,
+   "lon": 20.962884,
+   "hours": "Mo-Sa 09:00-21:00; Su 09:00-19:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w381420713",
+   "name": "Kebab Antalya",
+   "lat": 52.236569,
+   "lon": 21.106395,
+   "hours": "Mo-Fr 10:30-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w381668292",
+   "name": "Kebab",
+   "lat": 52.217352,
+   "lon": 20.978915,
+   "addr": "Kopińska 10B, Warszawa",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w386024567",
+   "name": "Iskander Kebab",
+   "lat": 52.168025,
+   "lon": 20.800755,
+   "addr": "Tadeusza Kościuszki 58B, Pruszków",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w388361701",
+   "name": "Dhaka Kebab",
+   "lat": 52.08235,
+   "lon": 20.992385,
+   "addr": "Słoneczna 76, Stara Iwiczna",
+   "hours": "24/7",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3884,6 +9681,35 @@
    ]
   },
   {
+   "id": "w413996004",
+   "name": "Amir",
+   "lat": 52.428789,
+   "lon": 20.718377,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w416670060",
+   "name": "Shahi Kebab & Grill",
+   "lat": 52.066337,
+   "lon": 21.021289,
+   "addr": "Henryka Sienkiewicza 31, Piaseczno",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w430213760",
+   "name": "Mahi Kebab",
+   "lat": 51.86324,
+   "lon": 20.867712,
+   "hours": "Mo-Fr 08:00-17:00, Sa 08:00-13:00; Su off",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w431685082",
    "name": "Kebab Ke-Bari-Bab",
    "lat": 50.228876,
@@ -3891,6 +9717,47 @@
    "addr": "Krakowska 20, Skała",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w436150626",
+   "name": "Minar Kebab",
+   "lat": 52.206154,
+   "lon": 21.047747,
+   "hours": "10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w443461083",
+   "name": "Afghan Kebab",
+   "lat": 52.223213,
+   "lon": 21.351616,
+   "addr": "Józefa Bema 5, Halinów",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w446547293",
+   "name": "Circle K",
+   "lat": 51.913178,
+   "lon": 20.696768,
+   "addr": "56",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w457538634",
+   "name": "Onur Rest & Kebab & Cafe",
+   "lat": 52.121998,
+   "lon": 20.725972,
+   "addr": "Jana Pawła II 2, Podkowa Leśna",
+   "hours": "11:00-21:00",
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -3943,6 +9810,56 @@
    ]
   },
   {
+   "id": "w496635048",
+   "name": "Salam Kebab",
+   "lat": 50.812487,
+   "lon": 20.265764,
+   "addr": "Plac Tadeusza Kościuszki 30, Małogoszcz",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "w53760167",
+   "name": "Kemet kebab grill",
+   "lat": 52.193132,
+   "lon": 21.013438,
+   "addr": "Antoniego Malczewskiego 44",
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w551679972",
+   "name": "Kebab House",
+   "lat": 52.242289,
+   "lon": 20.913876,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w564792180",
+   "name": "Assala",
+   "lat": 52.275271,
+   "lon": 20.874161,
+   "hours": "08:00-20:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w604926401",
+   "name": "Avanti Pizzeria Kebab",
+   "lat": 52.184283,
+   "lon": 21.559599,
+   "addr": "11 Listopada 8, Mińsk Mazowiecki",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w637290296",
    "name": "Moza Kebab",
    "lat": 50.04188,
@@ -3971,6 +9888,15 @@
    ]
   },
   {
+   "id": "w699058165",
+   "name": "Kebab",
+   "lat": 52.023087,
+   "lon": 21.124676,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w702067995",
    "name": "Lav",
    "lat": 50.086503,
@@ -3989,6 +9915,16 @@
    ]
   },
   {
+   "id": "w705710468",
+   "name": "Kebab Sułtan",
+   "lat": 52.644115,
+   "lon": 20.944622,
+   "addr": "Widok 2, Winnica",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w705917433",
    "name": "Kebab",
    "lat": 50.082537,
@@ -3999,6 +9935,28 @@
    ]
   },
   {
+   "id": "w712114418",
+   "name": "Zamil Kebab & Grill",
+   "lat": 52.201645,
+   "lon": 20.979314,
+   "addr": "Pruszkowska 15, Warszawa",
+   "hours": "Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00; Su 10:00-01:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w723827088",
+   "name": "Restauracja-Pizzeria Tropka",
+   "lat": 52.068108,
+   "lon": 20.426052,
+   "addr": "Jana Skrowaczewskiego 6, Żyrardów",
+   "hours": "Mo-Su 12:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w727148985",
    "name": "Kebabish",
    "lat": 50.014889,
@@ -4006,6 +9964,25 @@
    "hours": "Mo off; Tu-Su 11:00-20:00",
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w749187098",
+   "name": "Kardamon",
+   "lat": 52.24561,
+   "lon": 21.084363,
+   "addr": "Zakole 3",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w759990152",
+   "name": "Foodtruck Kebab",
+   "lat": 51.873933,
+   "lon": 20.866254,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -4064,6 +10041,26 @@
    ]
   },
   {
+   "id": "w810885508",
+   "name": "Toco. Bar. Dymecka M.",
+   "lat": 51.972008,
+   "lon": 20.519506,
+   "addr": "Henryka Sienkiewicza 50, Mszczonów",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w828284128",
+   "name": "Kebab",
+   "lat": 52.085056,
+   "lon": 20.548701,
+   "addr": "Warszawska, Jaktorów",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
    "id": "w83115765",
    "name": "Rato kebab",
    "lat": 50.073553,
@@ -4074,12 +10071,82 @@
    ]
   },
   {
+   "id": "w834242784",
+   "name": "Shawarma House",
+   "lat": 52.235038,
+   "lon": 20.993412,
+   "hours": "11:00-22:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w846940735",
+   "name": "Saray",
+   "lat": 50.746712,
+   "lon": 20.617827,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
+   "id": "w849169298",
+   "name": "Saray Kebab",
+   "lat": 50.892015,
+   "lon": 20.659981,
+   "hours": "Mo-Su 10:00-22:00",
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "w870576623",
    "name": "Zohaib",
    "lat": 50.084149,
    "lon": 20.020415,
    "areas": [
     "a1"
+   ]
+  },
+  {
+   "id": "w911435860",
+   "name": "u Karolka",
+   "lat": 52.441356,
+   "lon": 21.289322,
+   "addr": "Warszawska 110, Wola Rasztowska",
+   "hours": "Mo-Su 09:00-21:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w917337106",
+   "name": "Zaib Kebab",
+   "lat": 52.261588,
+   "lon": 21.031109,
+   "addr": "Dąbrowszczaków 10C, Warszawa",
+   "hours": "10:00-23:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w917606726",
+   "name": "Dubai",
+   "lat": 52.227921,
+   "lon": 21.001589,
+   "hours": "Mo-Fr 04:00-24:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w938042641",
+   "name": "7 Star Kebab",
+   "lat": 52.054357,
+   "lon": 21.007026,
+   "areas": [
+    "a20877d"
    ]
   },
   {
@@ -4102,6 +10169,15 @@
    ]
   },
   {
+   "id": "w969808923",
+   "name": "Kebab",
+   "lat": 50.747236,
+   "lon": 20.631743,
+   "areas": [
+    "a51e439"
+   ]
+  },
+  {
    "id": "w977814706",
    "name": "DANIS KEBAB",
    "lat": 49.864447,
@@ -4109,7 +10185,37 @@
    "areas": [
     "a1"
    ]
+  },
+  {
+   "id": "w984009183",
+   "name": "Layla",
+   "lat": 52.190269,
+   "lon": 20.95894,
+   "hours": "Mo-Su 09:00-01:00",
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w993221397",
+   "name": "Osmania",
+   "lat": 52.240535,
+   "lon": 21.028253,
+   "areas": [
+    "a20877d"
+   ]
+  },
+  {
+   "id": "w993974306",
+   "name": "Tandir Kebab",
+   "lat": 52.212345,
+   "lon": 20.956674,
+   "addr": "Aleje Jerozolimskie 179, Warszawa",
+   "hours": "Mo-Sa 10:00-22:00; Su 12:00-18:00",
+   "areas": [
+    "a20877d"
+   ]
   }
  ],
- "osmBaseTimestamp": "2026-12-11T22:21:19Z"
+ "osmBaseTimestamp": "2026-12-22T13:56:21Z"
 }
